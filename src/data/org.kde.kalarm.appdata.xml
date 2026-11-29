@@ -57,7 +57,7 @@
   <summary xml:lang="ar">مجدوِل المنبّهات الشخصيّ</summary>
   <summary xml:lang="bg">Настройки на персонална  аларма</summary>
   <summary xml:lang="bs">Raspoređivač osobnih alarma</summary>
-  <summary xml:lang="ca">Planificador personal per a alarmes</summary>
+  <summary xml:lang="ca">Planificador personal d'alarmes</summary>
   <summary xml:lang="ca-valencia">Planificador personal per a alarmes</summary>
   <summary xml:lang="cs">Osobní plánovač upomínek</summary>
   <summary xml:lang="de">Persönliche Termin-Erinnerung</summary>
@@ -109,7 +109,7 @@
     <p>KAlarm is a personal alarm message, command and email scheduler application by KDE</p>
     <p xml:lang="ar">منبّهك هو مجدوِل رسائل وأوامر وبريد إلكترونيّ شخصيّ بواسطة كِيدِي</p>
     <p xml:lang="bg">Диспечер на персонални алармени съобщения, команди и поща от KDE</p>
-    <p xml:lang="ca">El KAlarm és una aplicació de planificació personal per a alarmes de missatge, ordres i correu electrònic, creat per la comunitat KDE</p>
+    <p xml:lang="ca">El KAlarm és una aplicació de planificació personal d'alarmes de missatges, ordres i correus electrònics, creat per la comunitat KDE</p>
     <p xml:lang="ca-valencia">KAlarm és una aplicació de planificació personal per a alarmes de missatge, ordres i correu electrònic, creat per la comunitat KDE</p>
     <p xml:lang="cs">KAlarm je osobní plánovač upomínek, příkazů a e-mailů od KDE</p>
     <p xml:lang="de">KAlarm ist ein Planer für Erinnerungsnachrichten sowie für termingesteuerten E-Mail-Versand und Befehlsausführungen von KDE</p>
