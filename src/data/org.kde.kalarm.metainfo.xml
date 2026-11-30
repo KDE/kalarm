@@ -9,6 +9,7 @@
   <name xml:lang="bg">KAlarm</name>
   <name xml:lang="bs">KAlarm</name>
   <name xml:lang="ca">KAlarm</name>
+  <name xml:lang="ca-valencia">KAlarm</name>
   <name xml:lang="cs">KAlarm</name>
   <name xml:lang="da">KAlarm</name>
   <name xml:lang="de">KAlarm</name>
@@ -43,6 +44,9 @@
   <name xml:lang="sk">KAlarm</name>
   <name xml:lang="sl">KAlarm</name>
   <name xml:lang="sr">К‑аларм</name>
+  <name xml:lang="sr-Latn">K‑alarm</name>
+  <name xml:lang="sr-ijekavian">К‑аларм</name>
+  <name xml:lang="sr-ijekavianlatin">K‑alarm</name>
   <name xml:lang="sv">Kalarm</name>
   <name xml:lang="ta">கேயலாரம்</name>
   <name xml:lang="tr">KAlarm</name>
@@ -54,6 +58,7 @@
   <summary xml:lang="bg">Настройки на персонална  аларма</summary>
   <summary xml:lang="bs">Raspoređivač osobnih alarma</summary>
   <summary xml:lang="ca">Planificador personal d'alarmes</summary>
+  <summary xml:lang="ca-valencia">Planificador personal per a alarmes</summary>
   <summary xml:lang="cs">Osobní plánovač upomínek</summary>
   <summary xml:lang="de">Persönliche Termin-Erinnerung</summary>
   <summary xml:lang="el">Προσωπικός χρονοπρογραμματιστής συναγερμών</summary>
@@ -86,6 +91,9 @@
   <summary xml:lang="sk">Osobný plánovač alarmov</summary>
   <summary xml:lang="sl">Osebni planer alarmov</summary>
   <summary xml:lang="sr">Лични распоређивач аларма</summary>
+  <summary xml:lang="sr-Latn">Lični raspoređivač alarma</summary>
+  <summary xml:lang="sr-ijekavian">Лични распоређивач аларма</summary>
+  <summary xml:lang="sr-ijekavianlatin">Lični raspoređivač alarma</summary>
   <summary xml:lang="sv">Personlig alarmschemaläggning</summary>
   <summary xml:lang="ta">அலார செயலி</summary>
   <summary xml:lang="tr">Kişisel Alarm Zamanlayıcısı</summary>
@@ -102,6 +110,7 @@
     <p xml:lang="ar">منبّهك هو مجدوِل رسائل وأوامر وبريد إلكترونيّ شخصيّ بواسطة كِيدِي</p>
     <p xml:lang="bg">Диспечер на персонални алармени съобщения, команди и поща от KDE</p>
     <p xml:lang="ca">El KAlarm és una aplicació de planificació personal d'alarmes de missatges, ordres i correus electrònics, creat per la comunitat KDE</p>
+    <p xml:lang="ca-valencia">KAlarm és una aplicació de planificació personal per a alarmes de missatge, ordres i correu electrònic, creat per la comunitat KDE</p>
     <p xml:lang="cs">KAlarm je osobní plánovač upomínek, příkazů a e-mailů od KDE</p>
     <p xml:lang="de">KAlarm ist ein Planer für Erinnerungsnachrichten sowie für termingesteuerten E-Mail-Versand und Befehlsausführungen von KDE</p>
     <p xml:lang="el">Το KAlarm είναι μία εφαρμογή προσωπικού χρονοπρογραμματιστή συναγερμών, εντολών και αλληλογραφίας από το KDE</p>
@@ -141,6 +150,7 @@
     <p xml:lang="bg">Функции:</p>
     <p xml:lang="bs">Svojstva:</p>
     <p xml:lang="ca">Característiques:</p>
+    <p xml:lang="ca-valencia">Característiques:</p>
     <p xml:lang="cs">Vlastnosti:</p>
     <p xml:lang="da">Funktioner:</p>
     <p xml:lang="de">Funktionen:</p>
@@ -175,6 +185,9 @@
     <p xml:lang="sk">Funkcie:</p>
     <p xml:lang="sl">Zmožnosti:</p>
     <p xml:lang="sr">Могућности:</p>
+    <p xml:lang="sr-Latn">Mogućnosti:</p>
+    <p xml:lang="sr-ijekavian">Могућности:</p>
+    <p xml:lang="sr-ijekavianlatin">Mogućnosti:</p>
     <p xml:lang="sv">Funktioner:</p>
     <p xml:lang="ta">அம்சங்கள்:</p>
     <p xml:lang="tr">Özellikler:</p>
@@ -187,6 +200,7 @@
       <li xml:lang="ar">عرض المنبّهات باستخدام رسالتك النّصّيّة، أو النّصّ الذي يولّده أمر ما، أو ملفّ نصّيّ/صورة.</li>
       <li xml:lang="bg">Показване аларми със собствено текстово съобщение, текст, генериран от команда, или текстов или графичен файл.</li>
       <li xml:lang="ca">Mostra les alarmes usant el vostre propi missatge de text, el text generat per una ordre, un fitxer de text o imatge.</li>
+      <li xml:lang="ca-valencia">Mostra les alarmes utilitzant el vostre propi missatge de text, el text generat per una ordre, un fitxer de text o imatge.</li>
       <li xml:lang="cs">Upomínky lze zobrazit s vlastní textovou zprávou, textem vygenerovaným příkazem,nebo textovým či obrazovým souborem.</li>
       <li xml:lang="de">Erinnerungen mit eigenen Texten, Ausgaben von Befehlen sowie Text- oder Bilddateien anzeigen.</li>
       <li xml:lang="el">Εμφάνιση συναγερμών με το δικό σας κείμενο μηνύματος, το κείμενο παράγεται από μια εντολή ή ένα αρχείο κειμένου ή εικόνας.</li>
@@ -217,6 +231,9 @@
       <li xml:lang="sk">Zobrazí budíky pomocou vašej vlastnej textovej správy, text generovaný príkazom alebo text alebo súbor obrázku.</li>
       <li xml:lang="sl">Prikaz alarmov z vašim besedilom, z besedilom, ki ga je ustvaril ukaz ali z besedilno oz. slikovno datoteko.</li>
       <li xml:lang="sr">Приказ аларма са ручно задатим текстом, текстом као излазом наредбе, или текстуалног фајла или слике.</li>
+      <li xml:lang="sr-Latn">Prikaz alarma sa ručno zadatim tekstom, tekstom kao izlazom naredbe, ili tekstualnog fajla ili slike.</li>
+      <li xml:lang="sr-ijekavian">Приказ аларма са ручно задатим текстом, текстом као излазом наредбе, или текстуалног фајла или слике.</li>
+      <li xml:lang="sr-ijekavianlatin">Prikaz alarma sa ručno zadatim tekstom, tekstom kao izlazom naredbe, ili tekstualnog fajla ili slike.</li>
       <li xml:lang="sv">Visar alarm med dina egna textmeddelanden, text skapad av ett kommando samt en text- eller bildfil.</li>
       <li xml:lang="ta">விருப்பமான உரையையோ, குறிப்பிட்ட கட்டளையின் விளைவையோ, ஓர் கோப்பின் உள்ளடக்கத்தையோ அலாரங்களில் காட்டலாம்.</li>
       <li xml:lang="tr">Alarmları kendi metin iletinizle, bir komut tarafından üretilen metinle veya metin veya görsel dosyasıyla gösterin.</li>
@@ -227,6 +244,7 @@
       <li xml:lang="ar">المنبّهات الصّوتيّة باستخدام ملفّ صوت</li>
       <li xml:lang="bg">Аларма с прослушване на звуков файл</li>
       <li xml:lang="ca">Alarma audible usant un fitxer de so</li>
+      <li xml:lang="ca-valencia">Alarma audible utilitzant un fitxer de so</li>
       <li xml:lang="cs">Zvuková upomínka pomocí zvukového souboru</li>
       <li xml:lang="de">Akustische Erinnerung mit einer Audiodatei</li>
       <li xml:lang="el">Ηχητικός συναγερμός με χρήση αρχείου ήχου</li>
@@ -257,6 +275,9 @@
       <li xml:lang="sk">Zvukový budík pomocou zvukového súboru</li>
       <li xml:lang="sl">Zvočni alarm z uporabo zvočne datoteke</li>
       <li xml:lang="sr">Чујни аларм путем звучног фајла.</li>
+      <li xml:lang="sr-Latn">Čujni alarm putem zvučnog fajla.</li>
+      <li xml:lang="sr-ijekavian">Чујни аларм путем звучног фајла.</li>
+      <li xml:lang="sr-ijekavianlatin">Čujni alarm putem zvučnog fajla.</li>
       <li xml:lang="sv">Hörbart alarm genom att använda en ljudfil</li>
       <li xml:lang="ta">தனிப்பயன் ஒலிக்கோப்பைப் பயன்படுத்தும் ஓசை அலாரம்</li>
       <li xml:lang="tr">Bir ses dosyasıyla sesli alarm</li>
@@ -267,6 +288,7 @@
       <li xml:lang="ar">تكرار التّنبيهات بأساس سنويّ، أو شهريّ، أو أسبوعيّ، أو يوميّ أو حتّى ساعيّ ودقيقاتيّ، أو ضبطها لتُحفّز في كلّ ولوج لك.</li>
       <li xml:lang="bg">Повтаряща се аларма за часове/минути, ежедневно, седмично, месечно или годишно, или я настройте да се задейства всеки път, когато влезете в системата.</li>
       <li xml:lang="ca">Alarma repetida en una hora/minut, cada dia, setmanal, mensual o anual, o establir activar-la cada vegada que accediu al sistema.</li>
+      <li xml:lang="ca-valencia">Alarma repetida en una hora/minut, cada dia, setmanal, mensual o anual, o establir activar-la cada vegada que accediu al sistema.</li>
       <li xml:lang="cs">Opakovanou upomínku lze nastavit na hodinu/minutu, den, týden, měsíc nebo rok,nebo tak, aby se spouštěla při každém přihlášení.</li>
       <li xml:lang="de">Erinnerung wiederholen nach Stunden/Minuten, täglich, wöchentlich, monatlich oder jährlich, oder stellen Sie sie so ein, dass sie immer angezeigt wird, wenn Sie sich anmelden.</li>
       <li xml:lang="el">Επαναληπτικός συναγερμός σε ώρες/λεπτά, ή σε ημερήσια, εβδομαδιαία, μηνιαία ή ετήσια βάση ή με ρύθμιση να ενεργοποιείται με κάθε είσοδο στο σύστημα.</li>
@@ -297,6 +319,9 @@
       <li xml:lang="sk">Opakovaný budík na hodinovej/minútovej, dennej, týždennej, mesačnej alebo ročnej báze, alebo nastavenie na spustenie zakaždým, ako sa prihlásite.</li>
       <li xml:lang="sl">Ponavljanje alarma vsako uro/minuto, tedensko, mesečno ali letno, lahko pa nastavite, da se sproži ob vsaki prijavi.</li>
       <li xml:lang="sr">Понављајући аларм, на сат/минут, дневно, седмично, месечно или годишње, као и при сваком пријављивању корисника.</li>
+      <li xml:lang="sr-Latn">Ponavljajući alarm, na sat/minut, dnevno, sedmično, mesečno ili godišnje, kao i pri svakom prijavljivanju korisnika.</li>
+      <li xml:lang="sr-ijekavian">Понављајући аларм, на сат/минут, дневно, седмично, месечно или годишње, као и при сваком пријављивању корисника.</li>
+      <li xml:lang="sr-ijekavianlatin">Ponavljajući alarm, na sat/minut, dnevno, sedmično, mesečno ili godišnje, kao i pri svakom prijavljivanju korisnika.</li>
       <li xml:lang="sv">Upprepade alarm baserat på timmar/minuter, dagar, veckor, månader eller år, samt inställning för att aktivera det vid varje inloggning.</li>
       <li xml:lang="ta">மணிநேர, நிமிட, நாளாந்த, வாராந்த, மாதாந்த, அல்லது வருடாந்த அடிப்படையிலோ, நுழையும் ஒவ்வொரு முறையுமோ, அலாரங்களை மீளநிகழ செய்யலாம்.</li>
       <li xml:lang="tr">Saatlik/dakikalık, günlük, haftalık, aylık veya yıllık yineleyen alarmlar veya her oturum açtığınızda tetiklenecek biçimde ayarlayın.</li>
@@ -307,6 +332,7 @@
       <li xml:lang="ar">عرض ألوان المنبّهات وتخصيص الخطّ</li>
       <li xml:lang="bg">Персонализиране на цвета и шрифта на алармата</li>
       <li xml:lang="ca">Mostra les alarmes amb un color i lletra personalitzats</li>
+      <li xml:lang="ca-valencia">Mostra les alarmes amb un color i lletra personalitzats</li>
       <li xml:lang="cs">Přizpůsobení barvy a písma upomínek</li>
       <li xml:lang="de">Anpassung der Farben und Schriften für Erinnerungen</li>
       <li xml:lang="el">Εμφάνιση προσαρμογής χρώματος και γραμματοσειράς συναγερμών</li>
@@ -337,6 +363,9 @@
       <li xml:lang="sk">Nastavenie farby a písma zobrazeného budíka</li>
       <li xml:lang="sl">Prilagoditev barve alarmov in pisav</li>
       <li xml:lang="sr">Прилагођавање боја и фонтова аларма.</li>
+      <li xml:lang="sr-Latn">Prilagođavanje boja i fontova alarma.</li>
+      <li xml:lang="sr-ijekavian">Прилагођавање боја и фонтова аларма.</li>
+      <li xml:lang="sr-ijekavianlatin">Prilagođavanje boja i fontova alarma.</li>
       <li xml:lang="sv">Inställning av färg och teckensnitt för visade alarm</li>
       <li xml:lang="tr">Alarm rengi ve yazı tipi özelleştirmesini göster</li>
       <li xml:lang="uk">можливість визначення кольору та шрифту тексту нагадування;</li>
@@ -346,6 +375,7 @@
       <li xml:lang="ar">دعم مختلف تقاويم المنبّهات، والذي يتيح لك (مثلًا) مشاركة المنبّهات بين الحاسوب المحمول والحاسوب المكتبيّ.</li>
       <li xml:lang="bg">Поддръжка на няколко календара за аларми, което например ви позволява да споделяте аларми между лаптоп и настолен компютър.</li>
       <li xml:lang="ca">Permet múltiples calendaris d'alarma, amb els quals serà possible compartir les alarmes entre un ordinador portàtil i l'ordinador de sobretaula.</li>
+      <li xml:lang="ca-valencia">Permet múltiples calendaris d'alarma, amb els quals serà possible compartir les alarmes entre un ordinador portàtil i l'ordinador de sobretaula.</li>
       <li xml:lang="cs">Podpora více kalendářů upomínek, což vám například umožňuje sdíletupomínky mezi notebookem a stolním počítačem.</li>
       <li xml:lang="de">Unterstützt mehrere Kalender für Erinnerungen, damit können Sie zum Beispiel Erinnerungen zwischen einem Laptop- und einem Desktoprechner abgleichen.</li>
       <li xml:lang="el">Υποστήριξη για πολλαπλά ημερολόγια συναγερμών, το οποίο για παράδειγμα σάς επιτρέπει να μοιράζεστε συναγερμούς μεταξύ ενός υπολογιστή γραφείου και ενός φορητού.</li>
@@ -362,7 +392,7 @@
       <li xml:lang="ia">Supporto per calendarios de alarma multiple, que per exemplo te habilitate a compartir alarmas inter un computator laptop o desktop.</li>
       <li xml:lang="id">Dukungan untuk kalender multi alarm, misalnya memungkinkan kamu untuk berbagi alarm antara laptop dan komputer desktop.</li>
       <li xml:lang="it">Supporto per più calendari di avvisi, permettendoti di condividere gli allarmi tra un portatile ed un computer desktop.</li>
-      <li xml:lang="ka">აქვს ერთზე მეტი განგაშის კალენდრის მხარდაჭერა, რომელიც, მაგალითად, საშუალებას გაძლევთ, განგაშების სინქრონიზაცია მოახდინოთ ლეპტოპსა და სახლის კომპიუტერს შორის.</li>
+      <li xml:lang="ka">მრავალი განგაშის კალენდრის მხარდაჭერა, რაც, მაგალითად, საშუალებას გაძლევთ გააზიაროთ სიგნალიზაცია ლეპტოპსა და დესკტოპ კომპიუტერს შორის.</li>
       <li xml:lang="ko">두 대 이상의 컴퓨터와 동기화할 수 있는 등의 다중 알람 달력 지원.</li>
       <li xml:lang="lv">Vairāku signālu kalendāru atbalsts, lai varat, piemēram, kopīgot signālus starp savu portatīvu datoru un galda datoru.</li>
       <li xml:lang="nb">Støtte for flere varslingskalendere, slik kan du for eksempel dele varslinger mellom en bærbar og en skrivebordsmaskin.</li>
@@ -376,6 +406,9 @@
       <li xml:lang="sk">Podpora pre viaceho kalendárov budíkov, ktoré napríklad umožnia zdieľanie budíkov medzi prenosný, a stolným počítačom.</li>
       <li xml:lang="sl">Podpora več koledarjem z alarmi, kar na primer omogoča, da si lahko delite alarme med namiznim in prenosnim računalnikom.</li>
       <li xml:lang="sr">Подршка за више алармних календара, што на пример омогућава дељење аларма између преносног и стоног рачунара.</li>
+      <li xml:lang="sr-Latn">Podrška za više alarmnih kalendara, što na primer omogućava deljenje alarma između prenosnog i stonog računara.</li>
+      <li xml:lang="sr-ijekavian">Подршка за више алармних календара, што на пример омогућава дељење аларма између преносног и стоног рачунара.</li>
+      <li xml:lang="sr-ijekavianlatin">Podrška za više alarmnih kalendara, što na primer omogućava deljenje alarma između prenosnog i stonog računara.</li>
       <li xml:lang="sv">Stöd för flera alarmkalendrar, som exempelvis gör det möjligt att dela alarm mellan en bärbar dator och en skrivbordsdator.</li>
       <li xml:lang="tr">Birden çok alarm takvimi desteği; örneğin dizüstü ve masaüstü bilgisayar arasında alarm paylaşımına olanak tanır.</li>
       <li xml:lang="uk">підтримка роботи з декількома календарями нагадувань, що, наприклад, уможливлює використання єдиного календаря на ноутбуці і робочій станції.</li>
@@ -405,6 +438,7 @@
       <caption xml:lang="ar">نافذة ضبط منبهك مع  رسائل تنبيه إختبارية</caption>
       <caption xml:lang="bg">Прозорец за конфигуриране на KAlarm с аларма със съобщение за тестване</caption>
       <caption xml:lang="ca">Finestra de configuració del KAlarm amb una alarma de missatge de prova</caption>
+      <caption xml:lang="ca-valencia">Finestra de configuració de KAlarm amb una alarma de missatge de prova</caption>
       <caption xml:lang="cs">Okno nastavení programu KAlarm s upomínkou obsahující testovací zprávu</caption>
       <caption xml:lang="de">Der Einrichtungsdialog von KAlarm mit dem Test einer Erinnerungsnachricht</caption>
       <caption xml:lang="el">Παράθυρο διαμόρφωσης KAlarm με ένα δοκιμαστικό μήνυμα συναγερμού.</caption>
@@ -451,6 +485,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -475,11 +510,12 @@
           <li xml:lang="ar">إظهار زر «تأجيل» في نافذة رسالة التنبيه عند عرضها فوق تطبيقات X11 التي تعمل بوضع ملء الشاشة.</li>
           <li xml:lang="bg">Показване на бутон „Отлагане“ в прозореца със съобщение за алармата, когато се извежда върху X11 приложения в цял екран.</li>
           <li xml:lang="ca">Mostra el botó d'ajornament a la finestra de missatge d'alarma visualitzades sobre aplicacions a pantalla completa a l'X11.</li>
+          <li xml:lang="ca-valencia">Mostra el botó d'ajornament a la finestra de missatge d'alarma visualitzades sobre aplicacions a pantalla completa a X11.</li>
           <li xml:lang="cs">Zobrazit tlačítko Odložit v okně s hlášením upomínky, pokud je toto okno zobrazeno nad aplikacemi X11 v režimu celé obrazovky.</li>
           <li xml:lang="es">Mostrar el botón «Diferir» en la ventana del mensaje de la alarma cuando se muestra sobre aplicaciones de X11 a pantalla completa.</li>
           <li xml:lang="fr">Afficher le bouton « Rejeter » dans les fenêtres de messages d'alarme lors de leurs affichages au dessus d'applications en plein écran sous X11.</li>
           <li xml:lang="it">Mostra il pulsante Rinvia nella finestra di messaggio di avviso quando viene mostrata sopra le applicazioni a con decorazione normale sopra applicazioni X11 a tutto schermo.</li>
-          <li xml:lang="ka">მოცილების ღილაკის ჩვენება განგაშის შეტყობინებაში, როცა ის X11-ის სრულეკრანიანი აპლიკაციების ზემოდანაა ნაჩვენები.</li>
+          <li xml:lang="ka">აჩვენეთ გადადება ღილაკი განგაშის შეტყობინების ფანჯარაში, როდესაც ნაჩვენებია X11 სრულ ეკრანზე აპლიკაციებზე.</li>
           <li xml:lang="lv">Signālu ziņojumos rādīt atlikšanas pogu, kad lodziņš atveras virs X11 pilnekrāna programmām.</li>
           <li xml:lang="nl">Toon de knop Uitstellen in het alarmmeldingenvensters bij weergeven over toepassingen met volledig scherm in X11.</li>
           <li xml:lang="pt-BR">Exibir o botão "Adiar" na janela de mensagem de alarme quando esta for exibida sobre aplicativos em tela cheia no X11.</li>
@@ -500,6 +536,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -524,6 +561,7 @@
           <li xml:lang="ar">إصلاح مشكلة تعطل التطبيق عند استبعاد أيام العطلات من التنبيهات.</li>
           <li xml:lang="bg">Поправка на срив, когато алармата изключва празнични дни.</li>
           <li xml:lang="ca">Corregeix una fallada quan l'alarma exclou festius.</li>
+          <li xml:lang="ca-valencia">Corregix una fallada quan l'alarma exclou festius.</li>
           <li xml:lang="cs">Opravena chyba, která způsobovala pád aplikace, když byla upomínka nastavena tak, aby vynechávala svátky.</li>
           <li xml:lang="es">Se ha corregido un error cuando la alarma excluye días festivos.</li>
           <li xml:lang="fi">Korjattu kaatuminen hälytyksen sivuuttaessa vapaapäiviä.</li>
@@ -546,13 +584,14 @@
           <li xml:lang="ar">إصلاح مشكلة عدم انطلاق المنبهات المتخطاة ما لم يعاد تشغيل تطبيق منبهك.</li>
           <li xml:lang="bg">Поправка на пропуснатите аларми, които не се активират, освен ако KAlarm не бъде рестартирана.</li>
           <li xml:lang="ca">Corregeix que les alarmes omeses no s'activen a menys que es reiniciï el KAlarm.</li>
+          <li xml:lang="ca-valencia">Corregix que les alarmes omeses no s'activen a menys que es reinicie KAlarm.</li>
           <li xml:lang="cs">Opraven problém, kdy přeskočené upomínky nefungovaly, dokud nebyl KAlarm restartován.</li>
           <li xml:lang="es">Se ha corregido el fallo que evitaba que las alarmas omitidas no se activaran a menos que KAlarm se reiniciara.</li>
           <li xml:lang="fi">Korjattu se, etteivät ohitetut hälytykset käynnistyneet, ellei KAlarmia käynnistetty uudelleen.</li>
           <li xml:lang="fr">Correction des alarmes ignorées ne se déclenchant que si KAlarm était redémarré.</li>
           <li xml:lang="ia">Corrige alarmas saltate que non se activa a minus que KAlarm sia reinitiate.</li>
           <li xml:lang="it">Corretto il problema degli avvisi saltati, che non si attivavano a meno che non si riavviasse KAlarm.</li>
-          <li xml:lang="ka">გასწორდა შეცდომა, როცა განგაშები არ ტრიგერდებოდა, სანამ KAlarm არ გაიტვირთებოდა.</li>
+          <li xml:lang="ka">გამოასწორეთ გამოტოვებული სიგნალები, რომლებიც არ ირთვება, თუ KAlarm არ გადატვირთვულია.</li>
           <li xml:lang="lv">Labota izlaisto signālu neieslēgšanās, kad „KAlarm“ nav pārstartēts.</li>
           <li xml:lang="nl">Probleem opgelost waarbij overgeslagen alarmen niet afgingen tenzij KAlarm opnieuw werd opgestart.</li>
           <li xml:lang="pt-BR">Correção de alarmes ignorados que não disparavam a menos que o KAlarm fosse reiniciado.</li>
@@ -575,6 +614,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -599,6 +639,7 @@
           <li xml:lang="ar">توفير إمكانية تخطي التكرارات/التكرارات الفرعية القليلة التالية للتنبيه.</li>
           <li xml:lang="bg">Предоставяне на възможност за пропускане на следващите няколко появявания/повторения на алармата.</li>
           <li xml:lang="ca">Proporciona una facilitat per ometre les pròximes recurrències/subrepeticions d'una alarma.</li>
+          <li xml:lang="ca-valencia">Proporciona una facilitat per a ometre les pròximes recurrències/subrepeticions d'una alarma.</li>
           <li xml:lang="cs">Zavedena funkce, která umožňuje přeskočit několik následujících opakování/částečných opakování upomínky.</li>
           <li xml:lang="es">Proporcionar la opción de omitir las siguientes repeticiones o subrepeticiones de una alarma.</li>
           <li xml:lang="fi">Tarjotaan mahdollisuus ohittaa hälytyksen muutama seuraava toisto- tai alitoistokerta.</li>
@@ -620,6 +661,7 @@
           <li xml:lang="ar">توفير خيار في مربع حوار ”تحرير التنبيهات“ لتجاوز حظر الإشعارات أو عرضها فوق تطبيقات X11 التي تعمل بوضع ملء الشاشة.</li>
           <li xml:lang="bg">Предоставяне на опция в диалоговия прозорец "Редактиране на аларма" за заобикаляне на забрана за известия или за показване над X11 приложения на цял екран.</li>
           <li xml:lang="ca">Proporciona una opció de diàleg d'edició d'alarma per a anul·lar la inhibició de notificacions o mostrar-les a través d'aplicacions de pantalla completa d'X11.</li>
+          <li xml:lang="ca-valencia">Proporciona una opció de diàleg d'edició d'una alarma per a anul·lar la inhibició de notificacions o mostrar-les a través d'aplicacions de pantalla completa d'X11.</li>
           <li xml:lang="cs">Přidána možnost v dialogovém okně pro úpravu upomínky, která umožňuje přepsat potlačení upozornění nebo zobrazit upozornění přes aplikace X11 běžící na celé obrazovce.</li>
           <li xml:lang="es">Proporcionar en el diálogo de edición de alarmas una opción para anular la inhibición de la notificación o mostrar sobre las aplicaciones de X11 a pantalla completa.</li>
           <li xml:lang="fi">Tarjotaan hälytinmuokkainvalintaa ilmoituksen eston ohittamiseksi tai ilmoituksen näyttämiseksi X11-kokoruutusovelluksen yllä.</li>
@@ -641,6 +683,7 @@
           <li xml:lang="ar">لا تُظهر خيارات ”الإلغاء المتأخر“ و”التذكير“ في مربع حوار ”تحرير التنبيه“ إلا إذا كانت مفعّلة.</li>
           <li xml:lang="bg">Показване само на опции за Късно прекъсване/напомняне в диалоговия прозорец Редактиране на аларма, когато те са активирани.</li>
           <li xml:lang="ca">Mostra només les opcions de cancel·lació retardada/recordatori en el diàleg d'edició d'alarma quan estiguin habilitades.</li>
+          <li xml:lang="ca-valencia">Mostra només les opcions de cancel·lació retardada/recordatori en el diàleg d'edició d'una alarma quan estiguen habilitades.</li>
           <li xml:lang="cs">V dialogovém okně pro úpravu upomínky se zobrazí možnosti pozdního zrušení a připomenutí pouze v případě, že jsou povoleny.</li>
           <li xml:lang="es">Mostrar solo las opciones para cancelación tardía y recordatorio en el diálogo de edición de alarmas cuando están activadas.</li>
           <li xml:lang="fi">Näytetään hälytysmuokkaimessa valinnat myöhäiselle perumiselle ja muistutukselle vain, kun ne ovat käytettävissä.</li>
@@ -662,6 +705,7 @@
           <li xml:lang="ar">تصحيح حسابات وقت التكرار الفرعي في حالة ”التاريخ فقط“.</li>
           <li xml:lang="bg">Коригиране на изчисленията на времето за под-повторения при аларми само с дата, без фиксиран час.</li>
           <li xml:lang="ca">Corregeix els càlculs d'hora de subrepetició de només data.</li>
+          <li xml:lang="ca-valencia">Corregix els càlculs prompte de subrepetició de només data.</li>
           <li xml:lang="cs">Opraven výpočet času dílčího opakování pouze na základě data.</li>
           <li xml:lang="es">Corregir los cálculos de tiempo de subrepetición que solo tienen en cuenta la fecha.</li>
           <li xml:lang="fi">Korjattu se, että alitoiston aikalaskenta koski vain päivämäärää.</li>
@@ -684,13 +728,14 @@
           <li xml:lang="ar">تحسين تصميم عنصر ”الإلغاء المتأخر“ والعناصر الأخرى الموجودة أسفل مربع حوار ”تحرير التنبيه“.</li>
           <li xml:lang="bg">Подобряване на подредбата на елементите за отмяна при закъснение и другите компоненти в долната част на прозореца за редактиране на аларма.</li>
           <li xml:lang="ca">Millora la disposició de la cancel·lació retardada i altres ginys a la part inferior del diàleg d'edició d'alarma.</li>
+          <li xml:lang="ca-valencia">Millora la disposició de la cancel·lació retardada i altres ginys a la part inferior del diàleg d'edició d'una alarma.</li>
           <li xml:lang="cs">Vylepšené uspořádání widgetů pro pozdní zrušení a dalších widgetů v dolní části dialogového okna pro úpravu upomínky.</li>
           <li xml:lang="es">Mejorar la disposición de los elementos gráficos de cancelación tardía y de otros elementos gráficos en la parte inferior del diálogo de edición de alarmas.</li>
           <li xml:lang="fi">Parannettu myöhäisen perumisen ja muiden sovelmien asettelua hälytysmuokkaimen alalaidassa.</li>
           <li xml:lang="fr">Amélioration de la disposition des composants graphiques de retard de suppression et autres en bas de la boite de dialogue « Modifier l'alarme ».</li>
           <li xml:lang="ia">Meliorar le disposition del widgets de cancellation tardive e altere widgets  al basso del dialogo de modification de alarma.</li>
           <li xml:lang="it">Miglioramento della disposizione dell'annullamento per il ritardo ed altri oggetti in basso nella finestra di modifica avviso.</li>
-          <li xml:lang="ka">გაუმჯობესდა მოგვიანებით გაუქმების და სხვა ვიჯეტების განლაგება განგაშის ჩასწორების დიალოგში.</li>
+          <li xml:lang="ka">გააუმჯობესეთ late-cancel და სხვა ვიჯეტების განლაგება Edit Alarm დიალოგის ქვედა ნაწილში.</li>
           <li xml:lang="lv">Uzlabots vēlas atcelšanas un citu logdaļu izkārtojums signāla rediģēšanas lodziņa apakšdaļā.</li>
           <li xml:lang="nl">Verbeter de lay-out van de widgets voor het annuleren indien te laat en andere widgets onderaan het dialoogvenster 'Alarm bewerken'.</li>
           <li xml:lang="pt-BR">Melhoria do layout do botão de cancelamento tardio e de outros widgets na parte inferior da caixa de diálogo para editar alarme.</li>
@@ -710,6 +755,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -734,6 +780,7 @@
           <li xml:lang="ar">إصلاح مشكلة تشغيل ملفات الصوت بمستوى صوت غير صحيح عند استخدام VLC.</li>
           <li xml:lang="bg">Поправена е грешка в звука, когато се възпроизвеждат звукови файлове с грешна сила на звука при използване на VLC.</li>
           <li xml:lang="ca">Corregeix els fitxers de so que es reprodueixen a un volum incorrecte quan s'utilitza el VLC.</li>
+          <li xml:lang="ca-valencia">Corregix els fitxers de so que es reproduïxen a un volum incorrecte quan s'utilitza VLC.</li>
           <li xml:lang="cs">Opravena chyba, kvůli které se zvukové soubory při přehrávání v programu VLC přehrávaly s nesprávnou hlasitostí.</li>
           <li xml:lang="es">Se ha corregido el fallo de los archivos de sonido que se reproducían con el volumen incorrecto al usar VLC.</li>
           <li xml:lang="fi">korjattu äänitiedostojen soiminen väärällä äänenvoimakkuudella VLC:tä käytettäessä</li>
@@ -741,7 +788,7 @@
           <li xml:lang="he">תיקון בעיה שקובצי שמע התנגנו בעוצמת השמע השגויה בעת שימוש ב־VLC.</li>
           <li xml:lang="ia">Corrige files de sono que es reproducite al volumine errate quando  il es usante VLC.</li>
           <li xml:lang="it">Correzione della riproduzione di file audio con il volume sbagliato quando viene usato VLC.</li>
-          <li xml:lang="ka">გასწორდა ხმოვანი ფაილების არასწორი ხმის დონით დაკვრა VLC-ის გამოყენებისას.</li>
+          <li xml:lang="ka">გამოასწორეთ ხმოვანი ფაილების დაკვრა არასწორ ხმაზე VLC-ის გამოყენებისას.</li>
           <li xml:lang="lv">Novērsta skaņas datņu atskaņošana nepareizā skaļumā, lietojot VLC.</li>
           <li xml:lang="nl">Geluidsbestanden repareren die worden afgespeeld op het verkeerde volume bij gebruik van VLC.</li>
           <li xml:lang="pt-BR">Corrigido problema de reprodução de arquivos de áudio com volume incorreto ao usar o VLC.</li>
@@ -761,6 +808,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -785,6 +833,7 @@
           <li xml:lang="ar">أُصلح التعليق عند تقييم المنبّهات المتكررة (تاريخ فقط) عندما يكون وقت بداية اليوم غير صفري.</li>
           <li xml:lang="bg">Поправено е засичане при оценката на повтарящи се аларми само за дата, когато началният час на деня е различен от нула.</li>
           <li xml:lang="ca">Corregeix un penjament en avaluar les alarmes de només data recurrents quan l'hora d'inici del dia no és zero.</li>
+          <li xml:lang="ca-valencia">Corregix un penjament en avaluar les alarmes de només data recurrents quan l'hora d'inici del dia no és zero.</li>
           <li xml:lang="cs">Opravena chyba, která způsobovala zaseknutí při vyhodnocování opakujících se upomínek založených pouze na datu, pokud čas začátku dne nebyl nulový.</li>
           <li xml:lang="es">Se ha corregido el problema del bloqueo al evaluar alarmas repetitivas de solo fecha cuando la hora de inicio del día no es cero.</li>
           <li xml:lang="fi">korjattu jumittunut toistuvien vain päiväys -hälytysten laskenta, kun päivän alkuaika oli ei-nolla</li>
@@ -807,6 +856,7 @@
           <li xml:lang="ar">أُصلح التعليق عند تقييم وقت التكرار التالي للمناطق الزمنية ذات التوقيت الصيفي.</li>
           <li xml:lang="bg">Поправено е замръзване при оценката на времето за следващо повторение за часови зони с лятно часово време.</li>
           <li xml:lang="ca">Corregeix un penjament avaluant l'hora de recurrència següent per als fusos horaris amb hora d'estiu.</li>
+          <li xml:lang="ca-valencia">Corregix un penjament avaluant l'hora de recurrència següent per als fusos horaris amb hora d'estiu.</li>
           <li xml:lang="cs">Opraveno zaseknutí při výpočtu času dalšího opakování u časových pásem s letním časem.</li>
           <li xml:lang="es">Se ha corregido el problema del bloqueo al evaluar la hora de la siguiente repetición para las zonas horarias con horario de verano.</li>
           <li xml:lang="fi">korjattu jumittunut seuraavan toistoajan laskenta kesäajan aikavyöhykkeille</li>
@@ -834,6 +884,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -858,6 +909,7 @@
           <li xml:lang="ar">مُنعت حوارات تأجيل المنبّه المتعددة لنفس الحدث.</li>
           <li xml:lang="bg">Предотвратяване на множество диалогови прозорци за отлагане на аларми за едно и също събитие.</li>
           <li xml:lang="ca">Evita diàlegs múltiples d'ajornament d'alarma per al mateix esdeveniment.</li>
+          <li xml:lang="ca-valencia">Evita diàlegs múltiples d'ajornament d'alarma per al mateix esdeveniment.</li>
           <li xml:lang="cs">Zabráněno zobrazení více dialogových oken „Odložit upomínku“ pro stejnou událost.</li>
           <li xml:lang="es">Evitar múltiples diálogos de aplazamiento de alarmas para el mismo evento.</li>
           <li xml:lang="fi">estetään useampi hälytyksen viivästysikkuna samalla tapahtumalle</li>
@@ -880,6 +932,7 @@
           <li xml:lang="ar">عدم إظهار زري تحرير إذا كان التأجيل معطلًا لمنبّه إخطار.</li>
           <li xml:lang="bg">Ако „Отлагане“ е деактивирано за аларма за известие, не се показват два бутона „Редактиране“.</li>
           <li xml:lang="ca">Si l'ajornament està desactivat per a una alarma de notificació, no es mostren dos botons d'edició.</li>
+          <li xml:lang="ca-valencia">Si l'ajornament està desactivat per a una alarma de notificació, no es mostren dos botons d'edició.</li>
           <li xml:lang="cs">Pokud je u upozornění deaktivována funkce „Odložit“, nezobrazují se dvě tlačítka „Upravit“.</li>
           <li xml:lang="es">Si la opción de aplazamiento está desactivada para una alarma de notificación, no se mostrarán dos botones de edición.</li>
           <li xml:lang="fi">kun viivästys on poistettu ilmoitushälytyksessä käytöstä, ei näytetä kahta muokkauspainiketta</li>
@@ -906,6 +959,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -930,6 +984,7 @@
           <li xml:lang="ar">إذا كُبت التكرار بسبب وقت العمل/العطلات/الاستثناءات، تُكبت تكراراته الفرعية أيضًا.</li>
           <li xml:lang="bg">Ако дадено повторение е прекъснато от работно време/празници/изключение, се прекъсват неговите повторения.</li>
           <li xml:lang="ca">Si se suprimeix una recurrència per horari de treball/festius/excepció, suprimeix les seves subrepeticions.</li>
+          <li xml:lang="ca-valencia">Si se suprimix una recurrència per horari de treball/festius/excepció, suprimix les seues subrepeticions.</li>
           <li xml:lang="cs">Pokud je opakování potlačeno pracovní dobou, svátky nebo výjimkou, potlačuje se i jeho vnořené opakování.</li>
           <li xml:lang="es">Si una repetición se suprime por tiempo de trabajo/vacaciones/excepción, se suprimen sus subrepeticiones.</li>
           <li xml:lang="fi">jos työaika/vapaa/poikkeus estää toiston, estetään sen alitoistot</li>
@@ -951,6 +1006,7 @@
           <li xml:lang="ar">تحسينات وإصلاحات لعلل حسابات التكرار/وقت العمل/العطلات.</li>
           <li xml:lang="bg">Подобрения и корекции на грешки в изчисленията за повторяемост/работно време/празници.</li>
           <li xml:lang="ca">Millores i correccions d'errors als càlculs de recurrència/horari laboral/festius.</li>
+          <li xml:lang="ca-valencia">Millores i esmenes d'errors als càlculs de recurrència/horari laboral/festius.</li>
           <li xml:lang="cs">Vylepšení a opravy chyb ve výpočtech opakujících se událostí, pracovní doby a svátků.</li>
           <li xml:lang="es">Mejoras y corrección de fallos para los cálculos de repetición, horario de trabajo y festivos.</li>
           <li xml:lang="fi">parannuksia ja viankorjauksia toiston/työajan/vapaiden laskentaan</li>
@@ -973,6 +1029,7 @@
           <li xml:lang="ar">أُصلح تنسيق رسائل المستخدم التي كانت تظهر وسوم HTML.</li>
           <li xml:lang="bg">Поправено е форматирането на потребителски съобщения, които показваха HTML тагове.</li>
           <li xml:lang="ca">Corregeix el format dels missatges d'usuari que mostren etiquetes HTML.</li>
+          <li xml:lang="ca-valencia">Corregix el format dels missatges d'usuari que mostren etiquetes HTML.</li>
           <li xml:lang="cs">Opraveno formátování uživatelských zpráv, ve kterých se zobrazovaly HTML tagy.</li>
           <li xml:lang="es">Se ha corregido el formato de los mensajes de usuario que mostraban etiquetas HTML.</li>
           <li xml:lang="fi">korjattu HTML-tunnisteisten käyttäjäviestien muotoilu</li>
@@ -995,6 +1052,7 @@
           <li xml:lang="ar">مُيّز بين التكرارات الفرعية اليومية والدقيقاتية في تقويم المنبّهات.</li>
           <li xml:lang="bg">Разграничете ежедневните и минутните подповторения в календара на алармите.</li>
           <li xml:lang="ca">Distingeix entre les subrepeticions diàries i per minuts en el calendari d'alarmes.</li>
+          <li xml:lang="ca-valencia">Distingix entre les subrepeticions diàries i per minuts en el calendari d'alarmes.</li>
           <li xml:lang="cs">V kalendáři upomínek se rozlišuje mezi denními a minutovými vnořenými opakováními.</li>
           <li xml:lang="es">Distinguir entre subrepeticiones diarias y detalladas en el calendario de alarmas.</li>
           <li xml:lang="fi">erotetaan hälytyskalenterissa päivittäiset ja minuutittaiset alitoistot</li>
@@ -1017,6 +1075,7 @@
           <li xml:lang="ar">تُوسم التقاويم كـ 'KeepFormat' فقط إذا رفض المستخدم تحديثها.</li>
           <li xml:lang="bg">Маркиране на календарите като „Запазен формат“ само ако потребителят откаже да ги актуализира.</li>
           <li xml:lang="ca">Només marca els calendaris com a «KeepFormat» si l'usuari rebutja actualitzar-los.</li>
+          <li xml:lang="ca-valencia">Només marca els calendaris com a «KeepFormat» si l'usuari rebutja actualitzar-los.</li>
           <li xml:lang="cs">Kalendáře označeny jako „KeepFormat“ pouze v případě, že uživatel odmítne jejich aktualizaci.</li>
           <li xml:lang="es">Marcar los calendarios como «mantener formato» solo si el usuario declina actualizarlos.</li>
           <li xml:lang="fi">merkitään kalenteri ”KeepFormat” vain, jos käyttäjä torjuu sen päivittämisen</li>
@@ -1045,6 +1104,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -1069,6 +1129,7 @@
           <li xml:lang="ar">إذا أُلغي المنبّه متأخرًا، لا يُزال الحدث إذا كان هناك تكرار فرعي لا يزال مستحقًا.</li>
           <li xml:lang="bg">Ако алармата е отменена късно, да не се премахва събитието, ако все още има повторение.</li>
           <li xml:lang="ca">Si una alarma està cancel·lada tard, no elimina l'esdeveniment si encara hi ha pendent una subrepetició.</li>
+          <li xml:lang="ca-valencia">Si una alarma està cancel·lada tard, no elimina l'esdeveniment si encara hi ha pendent una subrepetició.</li>
           <li xml:lang="cs">Pokud je upomínka zrušena na poslední chvíli, neodstraňuje se událost, pokud má ještě nastat vnořené opakování.</li>
           <li xml:lang="es">Si una alarma se cancela tarde, no eliminar el evento si aún queda alguna subrepetición pendiente.</li>
           <li xml:lang="fi">jos hälytys on peruttu myöhään, ei poista tapahtumaa, jos alitoisto on yhä voimassa</li>
@@ -1090,6 +1151,7 @@
           <li xml:lang="ar">أُصلحت الحلقة اللانهائية عند تحفيز المنبّهات، إذا كانت للقراءة فقط أو كان التقويم غير قابل للكتابة.</li>
           <li xml:lang="bg">Поправен е безкраен цикъл при задействане на аларми, ако са само за четене или ако календарът е без разрешение за запис.</li>
           <li xml:lang="ca">Corregeix un bucle infinit quan s'activen les alarmes, si són de només lectura o si el calendari no es pot escriure.</li>
+          <li xml:lang="ca-valencia">Corregix un bucle infinit quan s'activen les alarmes, si són de només lectura o si el calendari no es pot escriure.</li>
           <li xml:lang="cs">Opravena nekonečná smyčka, ke které docházelo při spuštění upomínek, pokud byly pouze pro čtení nebo pokud kalendář nebyl zapisovatelný.</li>
           <li xml:lang="es">Se ha corregido un bucle sin retorno cuando se activan las alarmas, si son de solo lectura o si el calendario no permite escritura.</li>
           <li xml:lang="fi">korjattu päättymätön silmukka hälytyksen käynnistyessä, jos se on vain luku tai kalenteri ei kirjoitettavissa</li>
@@ -1112,6 +1174,7 @@
           <li xml:lang="ar">في حوار التحرير، لا يُعرض تحذير الدقة العالية إذا كان وقت البدء قبل الوقت الحالي.</li>
           <li xml:lang="bg">В диалоговия прозорец за редактиране не се показва спешно предупреждение за точност, ако началният час е преди сегашния.</li>
           <li xml:lang="ca">En el diàleg d'edició, no es mostra un avís d'alta precisió si el temps d'inici és abans d'ara.</li>
+          <li xml:lang="ca-valencia">En el diàleg d'edició, no es mostra un avís d'alta precisió si el temps d'inici és abans d'ara.</li>
           <li xml:lang="cs">V dialogovém okně pro úpravy se nezobrazují varování o vyšší přesnosti, pokud je čas zahájení v minulosti.</li>
           <li xml:lang="es">En el diálogo de edición, no mostrar una advertencia de alta precisión si la hora de inicio es anterior a ahora.</li>
           <li xml:lang="fi">muokkausikkunassa ei näytetä hyvin tarkkaa varoitusta, jos aloitusaika on ennen tätä hetkeä</li>
@@ -1140,6 +1203,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -1164,6 +1228,7 @@
           <li xml:lang="ar">أُزيلت المساحات الزائدة في حوار التفضيلات.</li>
           <li xml:lang="bg">Премахване на излишните разстояния в диалоговия прозорец „Настройки“.</li>
           <li xml:lang="ca">Elimina l'espaiat excessiu al diàleg de preferències.</li>
+          <li xml:lang="ca-valencia">Elimina l'espaiat excessiu al diàleg de preferències.</li>
           <li xml:lang="cs">Odstraněny nadbytečné mezery v dialogovém okně Nastavení.</li>
           <li xml:lang="es">Se ha eliminado el espacio excesivo del diálogo de preferencias.</li>
           <li xml:lang="fi">poistettu ylimääräinen tyhjä asetusikkunasta</li>
@@ -1191,6 +1256,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -1215,6 +1281,7 @@
           <li xml:lang="ar">مُنعت نوافذ الرسائل من أخذ تركيز لوحة المفاتيح عند ظهورها.</li>
           <li xml:lang="bg">Предотвратяване на фокусирането на клавиатурата върху прозорците със съобщения при изскачане.</li>
           <li xml:lang="ca">Evita que les finestres de missatges prenguin el focus del teclat quan apareguin.</li>
+          <li xml:lang="ca-valencia">Evita que les finestres de missatges prenguen el focus del teclat quan apareguen.</li>
           <li xml:lang="cs">Zabráněno tomu, aby se okna se zprávami při zobrazení dostala do popředí.</li>
           <li xml:lang="es">Impedir que las ventanas de mensajes capturen el foco del teclado cuando se muestran.</li>
           <li xml:lang="fi">estetään viesti-ikkunaa viemästä näppäimistökohdistusta ponnahtaessaan näkyviin</li>
@@ -1244,6 +1311,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -1268,6 +1336,7 @@
           <li xml:lang="ar">نُفذت الخلفيات الصوتية كملحقات للسماح للمستخدم باختيارها.</li>
           <li xml:lang="bg">Имплементират се аудио бекендове като плъгини, за да се позволи избор от потребителя.</li>
           <li xml:lang="ca">Implementa els dorsals d'àudio com a connectors per a permetre la selecció de l'usuari.</li>
+          <li xml:lang="ca-valencia">Implementa els dorsals d'àudio com a connectors per a permetre la selecció de l'usuari.</li>
           <li xml:lang="cs">Implementovány zvukové podpůrné vrstvy jako moduly, aby si je uživatel mohl vybrat.</li>
           <li xml:lang="es">Implementar los motores de sonido como complementos para permitir la selección del usuario.</li>
           <li xml:lang="fi">toteutettu äänitaustajärjestelmät liitännäisinä, jotta käyttäjä voi valita</li>
@@ -1290,6 +1359,7 @@
           <li xml:lang="ar">نُظف مظهر صندوق تدوير الوقت في بعض الأنماط، مثل Oxygen.</li>
           <li xml:lang="bg">Външен вид на полето за въртене на времето за почистване в някои стилове, например Oxygen.</li>
           <li xml:lang="ca">Neteja l'aparença del botó de selecció de valors en alguns estils, p. ex. Oxygen.</li>
+          <li xml:lang="ca-valencia">Neteja l'aparença del botó de selecció de valors en alguns estils, p. ex., Oxygen.</li>
           <li xml:lang="cs">Upraven vzhled rozevíracího seznamu v některých šablonách, např. Oxygen.</li>
           <li xml:lang="es">Se ha simplificado el aspecto de los controles numéricos en algunos estilos, como Oxygen.</li>
           <li xml:lang="fi">siistittiin aikapyörösäätimen ulkoasua joissakin tyyleissä, esim. Oxygenissä</li>
@@ -1316,6 +1386,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -1340,6 +1411,7 @@
           <li xml:lang="ar">أُصلح خروج منبّهك قبل تنفيذ استعادة الجلسة.</li>
           <li xml:lang="bg">Поправено е затваряне на KAlarm преди изпълнение на възстановяване на сесията.</li>
           <li xml:lang="ca">Corregeix la sortida del KAlarm abans d'executar la restauració de la sessió.</li>
+          <li xml:lang="ca-valencia">Corregix l'eixida de KAlarm abans d'executar la restauració de la sessió.</li>
           <li xml:lang="cs">Opraven problém, kdy se KAlarm ukončí před provedením obnovení sezení.</li>
           <li xml:lang="es">Se ha corregido el problema que hacía que KAlarm se cerrara antes de ejecutar la restauración de la sesión.</li>
           <li xml:lang="fi">korjattu KAlarmin päättyminen ennen istunnonpalautusta</li>
@@ -1367,6 +1439,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -1391,6 +1464,7 @@
           <li xml:lang="ar">أُصلح إظهار صينية النظام لأيقونة فارغة لمنبّهك تحت بيئة XFCE.</li>
           <li xml:lang="bg">Поправена е грешка в системната област, показваща празна икона на KAlarm под XFCE.</li>
           <li xml:lang="ca">Corregeix la safata del sistema que mostra la icona del KAlarm en blanc al XFCE.</li>
+          <li xml:lang="ca-valencia">Corregix la safata del sistema que mostra la icona de KAlarm en blanc al XFCE.</li>
           <li xml:lang="cs">Oprava problému, kdy se v systémové liště pod XFCE zobrazuje prázdná ikona KAlarm.</li>
           <li xml:lang="es">Se ha corregido el icono de KAlarm en blanco en la bandeja del sistema de XFCE.</li>
           <li xml:lang="fi">korjattu XFCE:ssä tyhjä ilmoitusalueen KAlarm-kuvake</li>
@@ -1417,6 +1491,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -1441,6 +1516,7 @@
           <li xml:lang="ar">تُعرض نوافذ المنبّهات المزخرفة العادية فوق تطبيقات ملء الشاشة على X11.</li>
           <li xml:lang="bg">Показване на нормални декорирани прозорци на аларми върху приложения на цял екран на X11.</li>
           <li xml:lang="ca">Mostra les finestres d'alarma normals decorades sobre aplicacions de pantalla completa a l'X11.</li>
+          <li xml:lang="ca-valencia">Mostra les finestres d'alarma normals decorades sobre aplicacions de pantalla completa a X11.</li>
           <li xml:lang="cs">V X11 se zobrazuje standardní okno s upomínkami nad aplikacemi v režimu celé obrazovky.</li>
           <li xml:lang="es">Mostrar ventanas de alarma decoradas normales sobre aplicaciones a pantalla completa en X11.</li>
           <li xml:lang="fi">näytetään X11:ssä tavallinen koristeltu hälytysikkuna koko näytön sovelluksen yllä</li>
@@ -1463,6 +1539,7 @@
           <li xml:lang="ar">أُصلح عدم عمل وظائف Akonadi.</li>
           <li xml:lang="bg">Поправка на неработеща функционалност на Akonadi.</li>
           <li xml:lang="ca">Corregeix una funcionalitat de l'Akonadi que no funcionava.</li>
+          <li xml:lang="ca-valencia">Corregix una funcionalitat d'Akonadi que no funcionava.</li>
           <li xml:lang="cs">Oprava nefunkčnosti se službou Akonadi.</li>
           <li xml:lang="es">Se ha corregido la funcionalidad de Akonadi.</li>
           <li xml:lang="fi">korjattu Akonadi-toimintojen toimimattomuus</li>
@@ -1485,6 +1562,7 @@
           <li xml:lang="ar">جُعل الخفوت يعمل في كل مرة يُشغل فيها منبّه صوتي مكرر.</li>
           <li xml:lang="bg">Постепенно отзвучаване всеки път, когато се възпроизведе повтарящ се звуков сигнал.</li>
           <li xml:lang="ca">Fa que l'esvaïment funcioni cada vegada que es reprodueix una alarma sonora repetida.</li>
+          <li xml:lang="ca-valencia">Fa que l'esvaïment funcione cada vegada que es reproduïx una alarma sonora repetida.</li>
           <li xml:lang="cs">Přechod nastaven tak, aby se spouštěl pokaždé, když zazní opakovaný zvukový signál.</li>
           <li xml:lang="es">Activar el efecto de desvanecimiento cada vez que se reproduzca una alarma sonora repetida.</li>
           <li xml:lang="fi">saatiin häivytys toimimaan joka kerta, kun toistuva äänihälytys soi</li>
@@ -1506,6 +1584,7 @@
           <li xml:lang="ar">أُصلح خطأ حوار تحرير المنبّه عند ضبط الوقت إذا كانت المنطقة الزمنية للمستخدم هي UTC.</li>
           <li xml:lang="bg">Поправена е грешката при задаване на часа в диалоговия прозорец за редактиране на аларма, ако часовата зона на потребителя е UTC.</li>
           <li xml:lang="ca">Corregeix l'error del diàleg d'edició d'alarma establint l'hora si el fus horari de l'usuari és UTC.</li>
+          <li xml:lang="ca-valencia">Corregix l'error del diàleg d'edició d'una alarma establint l'hora si el fus horari de l'usuari és UTC.</li>
           <li xml:lang="cs">Opravena chyba v dialogovém okně „Upravit upomínku“ při nastavování času, pokud je časové pásmo uživatele UTC.</li>
           <li xml:lang="es">Se ha corregido el error del diálogo Editar alarma al configurar la hora si la zona horaria del usuario es UTC.</li>
           <li xml:lang="fi">korjattiin hälytyksen muokkausikkunan virhe asetettaessa aikaa, kun käyttäjän aikavyöhyke oli UTC</li>
@@ -1528,6 +1607,7 @@
           <li xml:lang="ar">أُصلح البناء على FreeBSD عند استخدام صوت MPV.</li>
           <li xml:lang="bg">Поправка на компилацията на FreeBSD, ако се използва MPV аудио.</li>
           <li xml:lang="ca">Corregeix la construcció en el FreeBSD si s'utilitza àudio del MPV.</li>
+          <li xml:lang="ca-valencia">Corregix la construcció en la FreeBSD si s'utilitza àudio del MPV.</li>
           <li xml:lang="cs">Oprava sestavení na FreeBSD při použití zvukového formátu MPV.</li>
           <li xml:lang="es">Se ha corregido el problema de compilación en FreeBSD si se usa sonido MPV.</li>
           <li xml:lang="fi">korjattu koostaminen FreeBSD:ssä käytettäessä MPV-ääntä</li>
@@ -1555,6 +1635,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -1579,6 +1660,7 @@
           <li xml:lang="ar">تُعرض كافة خيارات وضع التشغيل في حوار التفضيلات.</li>
           <li xml:lang="bg">Показване на всички опции за режим на изпълнение в диалоговия прозорец „Предпочитания“.</li>
           <li xml:lang="ca">Mostra totes les opcions del mode d'execució al diàleg de preferències.</li>
+          <li xml:lang="ca-valencia">Mostra totes les opcions del mode d'execució al diàleg de preferències.</li>
           <li xml:lang="cs">V dialogovém okně Nastavení zobrazeny všechny možnosti režimu spuštění.</li>
           <li xml:lang="es">Mostrar todas las opciones del modo de ejecución en el diálogo de preferencias.</li>
           <li xml:lang="fi">näytetään asetusikkunassa kaikki suoritustilavalinnat</li>
@@ -1601,6 +1683,7 @@
           <li xml:lang="ar">وُفر خيار بناء لاستخدام VLC أو MPV لتشغيل الأصوات.</li>
           <li xml:lang="bg">Предоставя вградена възможност за използване на VLC или MPV за възпроизвеждане на звуци.</li>
           <li xml:lang="ca">Proporciona una opció de construcció per a utilitzar el VLC o el MPV per a reproduir sons.</li>
+          <li xml:lang="ca-valencia">Proporciona una opció de construcció per a utilitzar VLC o el MPV per a reproduir sons.</li>
           <li xml:lang="cs">Přidána možnost nastavení, která umožní přehrávání zvuků pomocí VLC nebo MPV.</li>
           <li xml:lang="es">Se proporciona una opción de compilación para usar VLC o MPV para reproducir sonido.</li>
           <li xml:lang="fi">tarjotaan koostettaessa äänentoistoon VLC:n tai MPV:n valintaa</li>
@@ -1623,6 +1706,7 @@
           <li xml:lang="ar">حُوّل إلى تغييرات Qt 6.5 QDateTime/QTimeZone.</li>
           <li xml:lang="bg">Конвертиране на промените в QDateTime/QTimeZone в Qt 6.5.</li>
           <li xml:lang="ca">Converteix els canvis QDateTime/QTimeZone a les a Qt 6.5.</li>
+          <li xml:lang="ca-valencia">Convertix els canvis QDateTime/QTimeZone a les a Qt 6.5.</li>
           <li xml:lang="cs">Přizpůsobení změnám v QDateTime a QTimeZone v Qt 6.5.</li>
           <li xml:lang="es">Convertir a los cambios de QDateTime/QTimeZone de Qt 6.5.</li>
           <li xml:lang="fi">muunnos Qt 6.5:n QDateTime/QTimeZone-muutoksiin</li>
@@ -1651,6 +1735,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -1675,6 +1760,7 @@
           <li xml:lang="ar">أُصلح الانهيار في حال كانت مؤقتات منبّهات النواة مدعومة.</li>
           <li xml:lang="bg">Поправен е сривът, ако се поддържат таймери за аларми на ядрото.</li>
           <li xml:lang="ca">Corregeix una fallada si es permeten temporitzadors d'alarma del nucli.</li>
+          <li xml:lang="ca-valencia">Corregix una fallada si es permeten temporitzadors d'alarma del nucli.</li>
           <li xml:lang="cs">Oprava pádu v případě, že jsou podporovány časovače alarmů jádra.</li>
           <li xml:lang="es">Se ha corregido un fallo de la aplicación si existe compatibilidad con los temporizadores de alarmas del kernel.</li>
           <li xml:lang="fi">korjattu kaatuminen, jos ytimen hälytysajastimia tuetaan</li>
@@ -1697,6 +1783,7 @@
           <li xml:lang="ar">أُصلح عدم عمل "الاستيقاظ من التعليق" عند استخدام استيقاظ RTC.</li>
           <li xml:lang="bg">Поправен е проблемът, при който „Събуждане от режим на задържане“ не работи при използване на RTC събуждане.</li>
           <li xml:lang="ca">Corregeix el despertar des de la suspensió que no funcionava quan s'utilitza el despertar del RTC.</li>
+          <li xml:lang="ca-valencia">Corregix el despertar des de la suspensió que no funcionava quan s'utilitza el despertar de RTC.</li>
           <li xml:lang="cs">Opravena chyba, kvůli které se zařízení po probuzení z režimu spánku neprobudilo při použití probuzení pomocí RTC.</li>
           <li xml:lang="es">Se ha corregido «Despertar de suspensión» no funcional cuando se usa despertar RTC.</li>
           <li xml:lang="fi">korjattiin se, ettei herätys valmiustilasta toiminut RTC-herätystä käytettäessä</li>
@@ -1719,6 +1806,7 @@
           <li xml:lang="ar">تُعرض أي رسالة خطأ صوتية فورًا عند استخدام زر "جرب" أثناء تحرير منبّه.</li>
           <li xml:lang="bg">Показване на незабавно всяко аудио съобщение за грешка, когато използвате бутона „Опит“ по време на редактиране на аларма.</li>
           <li xml:lang="ca">Mostra qualsevol missatge d'error d'àudio immediatament quan s'utilitza el botó Prova mentre s'edita una alarma.</li>
+          <li xml:lang="ca-valencia">Mostra qualsevol missatge d'error d'àudio immediatament quan s'utilitza el botó Prova mentre s'edita una alarma.</li>
           <li xml:lang="cs">Při použití tlačítka „Zkusit“ během úpravy upomínky se okamžitě zobrazí jakákoli zvuková chybová zpráva.</li>
           <li xml:lang="es">Mostrar todos los mensajes de error de sonido inmediatamente cuando se usa el botón «Probar» mientras se edita una alarma.</li>
           <li xml:lang="fi">näytetään äänivirheviestit </li>
@@ -1740,6 +1828,7 @@
           <li xml:lang="ar">أُصلح الفشل في تشغيل ملفات الصوت باستخدام VLC على بعض الأنظمة.</li>
           <li xml:lang="bg">Поправен е проблем с възпроизвеждането на звукови файлове чрез VLC на някои системи.</li>
           <li xml:lang="ca">Corregeix la fallada en reproduir fitxers de so utilitzant el VLC en alguns sistemes.</li>
+          <li xml:lang="ca-valencia">Corregix la fallada en reproduir fitxers de so utilitzant VLC en alguns sistemes.</li>
           <li xml:lang="cs">Opravena chyba, kvůli které se na některých systémech nepodařilo přehrát zvukové soubory v přehrávači VLC.</li>
           <li xml:lang="es">Se ha corregido un fallo al reproducir archivos de sonido cuando se usa VLC en algunos sistemas.</li>
           <li xml:lang="fi">korjattu äänitiedostojen soimattomuus VLC:tä käytettäessä joissakin järjestelmissä</li>
@@ -1767,6 +1856,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -1791,6 +1881,7 @@
           <li xml:lang="ar">أُصلحت المنبّهات الصوتية المكررة التي كانت تعمل لمرة واحدة فقط.</li>
           <li xml:lang="bg">Поправено е повтарящите се аудио аларми, които се възпроизвеждат само веднъж.</li>
           <li xml:lang="ca">Corregeix que les alarmes d'àudio que es repeteixen només es reprodueixin una vegada.</li>
+          <li xml:lang="ca-valencia">Corregix que les alarmes d'àudio que es repetixen només es reproduïsquen una vegada.</li>
           <li xml:lang="cs">Opravena chyba, kvůli které se opakující zvukové upomínky přehrávaly pouze jednou.</li>
           <li xml:lang="es">Se ha solucionado el problema de las alarmas de sonido repetitivas que solo se reproducen una vez.</li>
           <li xml:lang="fi">korjattu toistuvien äänihälytysten soiminen vain kerran</li>
@@ -1818,6 +1909,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -1842,6 +1934,7 @@
           <li xml:lang="ar">استُخدم VLC بدلًا من libcanberra لتشغيل الأصوات.</li>
           <li xml:lang="bg">Използване на VLC вместо libcanberra за възпроизвеждане на звуци.</li>
           <li xml:lang="ca">Utilitza el VLC en lloc de la «libcanberra» per a reproduir sons.</li>
+          <li xml:lang="ca-valencia">Utilitza VLC en lloc de la «libcanberra» per a reproduir sons.</li>
           <li xml:lang="cs">K přehrávání zvuků se používá VLC místo knihovny libcanberra.</li>
           <li xml:lang="es">Usar VLC en lugar de libcanberra para reproducir sonidos.</li>
           <li xml:lang="fi">käytetään äänentoistoon VLC:tä libcanberran sijaan</li>
@@ -1870,6 +1963,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -1894,6 +1988,7 @@
           <li xml:lang="ar">أُصلح الانهيار بعد تحرير منبّه جديد إذا كان تدقيق الإملاء مفعلًا.</li>
           <li xml:lang="bg">Поправен е сривът след редактиране на нова аларма, ако е активирана проверката на правописа.</li>
           <li xml:lang="ca">Corregeix una fallada després d'editar una alarma nova si la verificació ortogràfica està activada.</li>
+          <li xml:lang="ca-valencia">Corregix una fallada després d'editar una alarma nova si la verificació ortogràfica està activada.</li>
           <li xml:lang="cs">Opravena chyba, která způsobovala pád aplikace po úpravě nové upomínky, pokud byla zapnutá kontrola pravopisu.</li>
           <li xml:lang="es">Se ha corregido un fallo de la aplicación tras editar una nueva alarma cuando estaba activada la comprobación ortográfica.</li>
           <li xml:lang="fi">korjattu kaatuminen uuden hälytyksen muokkauksen jälkeen, kun oikeinkirjoituksen tarkistus on käytössä</li>
@@ -1923,6 +2018,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -1947,6 +2043,7 @@
           <li xml:lang="ar">تُعرض رسالة خطأ في حال حدوث خطأ أثناء محاولة تشغيل ملف صوتي.</li>
           <li xml:lang="bg">Показване на съобщение за грешка, ако възникне грешка при опит за възпроизвеждане на аудио файл.</li>
           <li xml:lang="ca">Mostra un missatge d'error si hi ha un error intentant reproduir un fitxer d'àudio.</li>
+          <li xml:lang="ca-valencia">Mostra un missatge d'error si hi ha un error intentant reproduir un fitxer d'àudio.</li>
           <li xml:lang="cs">V případě chyby při pokusu o přehrání zvukového souboru se zobrazí chybová zpráva.</li>
           <li xml:lang="es">Mostrar un mensaje de error si se produce un error al intentar reproducir un archivo de sonido.</li>
           <li xml:lang="fi">näytetään virheviesti, jos yritettäessä toistaa äänitiedostoa sattuu virhe</li>
@@ -1974,6 +2071,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -1998,6 +2096,7 @@
           <li xml:lang="ar">استُخدم libcanberra بدلًا من Phonon لتشغيل الأصوات، لضمان سلامة الخيوط (thread safety).</li>
           <li xml:lang="bg">Използване на libcanberra вместо Phonon за възпроизвеждане на звуци, за безопасност на нишките.</li>
           <li xml:lang="ca">Utilitza la «libcanberra» en lloc del Phonon per a reproduir sons, per a la seguretat dels fils.</li>
+          <li xml:lang="ca-valencia">Utilitza la «libcanberra» en lloc de Phonon per a reproduir sons, per a la seguretat dels fils.</li>
           <li xml:lang="cs">K přehrávání zvuků použita místo Phononu knihovna libcanberra, aby byla zajištěna bezpečnost mezi vlákny.</li>
           <li xml:lang="es">Usar libcanberra en lugar de Phonon para reproducir sonidos, para seguridad del hilo.</li>
           <li xml:lang="fi">käytetään äänentoistoon libcanberraa Phononin sijaan säieturvallisuuden vuoksi</li>
@@ -2020,6 +2119,7 @@
           <li xml:lang="ar">في حوار تحرير المنبّه، سُمح بالحفظ إذا بُدلت حالة خانة اختيار "ضبط مستوى الصوت".</li>
           <li xml:lang="bg">В диалоговия прозорец „Редактиране на аларма“ позволяване на запазването, ако е поставена отметка в квадратчето „Задаване на сила на звука“.</li>
           <li xml:lang="ca">Al diàleg d'edició d'alarma, permet desar si la casella de selecció estableix el volum està activada.</li>
+          <li xml:lang="ca-valencia">En el diàleg d'edició d'una alarma, permet guardar si la casella de selecció establix el volum està activada.</li>
           <li xml:lang="cs">V dialogovém okně Upravit upomínku povoleno uložení, pokud je zaškrtnuto políčko nastavení hlasitosti.</li>
           <li xml:lang="es">En el diálogo de edición de alarma, permitir guardar si la casilla «Establecer volumen» está activada.</li>
           <li xml:lang="fi">hälytyksen muokkausikkunassa sallitaan tallennus, jos Aseta äänenvoimakkuus -valintaruutu on valittu</li>
@@ -2046,6 +2146,7 @@
         <p xml:lang="ar">وصف الإصدارة</p>
         <p xml:lang="bg">Описание на изданието</p>
         <p xml:lang="ca">Descripció de la versió</p>
+        <p xml:lang="ca-valencia">Descripció de la versió</p>
         <p xml:lang="cs">Popis vydání</p>
         <p xml:lang="es">Descripción de la versión</p>
         <p xml:lang="fi">Julkaisun kuvaus</p>
@@ -2070,6 +2171,7 @@
           <li xml:lang="ar">حُوّل إلى Qt6 / أطر عمل كِيدِي 6.</li>
           <li xml:lang="bg">Конвертиране в Qt6 / KDE Frameworks 6.</li>
           <li xml:lang="ca">Converteix a les Qt6 / KDE Frameworks 6.</li>
+          <li xml:lang="ca-valencia">Convertix a les Qt6 / Frameworks de KDE 6.</li>
           <li xml:lang="cs">Převedeno na Qt6 / KDE Frameworks 6.</li>
           <li xml:lang="es">Adaptación a Qt6/KDE Frameworks 6.</li>
           <li xml:lang="fi">muunnos Qt6:een / KDE Frameworks 6:een</li>
@@ -2093,6 +2195,7 @@
           <li xml:lang="ar">فُعّل الاستيقاظ من التعليق لعدة منبّهات إذا كانت مؤقتات منبّهات نواة المستخدم مدعومة (لينكس فقط).</li>
           <li xml:lang="bg">Активиране на събуждане от временно спиране за множество аларми, ако се поддържат таймери за аларми на потребителското ядро (само за Linux).</li>
           <li xml:lang="ca">Activa l'activació des de la suspensió per a alarmes múltiples si es permeten temporitzadors d'alarma d'usuari del nucli (només Linux).</li>
+          <li xml:lang="ca-valencia">Activa l'activació des de la suspensió per a alarmes múltiples si es permeten temporitzadors d'alarma d'usuari del nucli (només Linux).</li>
           <li xml:lang="cs">Povolit probuzení z režimu spánku při více upomínkách, pokud jsou podporovány uživatelské časovače jádra (pouze Linux).</li>
           <li xml:lang="es">Activar la función de despertar de la suspensión para múltiples alarmas si se admiten temporizadores de alarma del kernel de usuario (solo en Linux).</li>
           <li xml:lang="fi">mahdollistetaan useammille hälytyksille herätys valmiustilasta, jos ytimen hälytysajastimet ovat tuettuja (vain Linux)</li>
@@ -2114,6 +2217,7 @@
           <li xml:lang="ar">ضُبطت وحدات التذكير والإلغاء المتأخر بناءً على اختيار "التاريخ فقط" في حوار تحرير قالب المنبّه.</li>
           <li xml:lang="bg">Задаване на мерни единици за напомняне и късно отменяне в зависимост от избора само на дата в диалоговия прозорец „Редактиране на шаблон за аларма“.</li>
           <li xml:lang="ca">Estableix unitats per als recordatoris i el cancel·lat amb retard depenent de la selecció de només la data al diàleg d'edició de plantilla d'alarma.</li>
+          <li xml:lang="ca-valencia">Establix unitats per als recordatoris i el cancel·lat amb retard depenent de la selecció de només la data en el diàleg d'edició de plantilla d'alarma.</li>
           <li xml:lang="cs">Nastaveny jednotky pro připomenutí a zrušení v případě zpoždění v závislosti na výběru pouze data v dialogovém okně šablony upomínky.</li>
           <li xml:lang="es">Definir las unidades para el recordatorio y la cancelación tardía según la selección de fecha en el diálogo «Editar plantilla de alarma».</li>
           <li xml:lang="fi">asetetaan hälytysmallin muokkausikkunassa muistutuksen ja myöhäisen perumisen yksiköt vain päiväys -valinnan mukaan</li>
@@ -2135,13 +2239,14 @@
           <li xml:lang="ar">أُزيل ترحيل ضبط تقويم KResources ما قبل Akonadi.</li>
           <li xml:lang="bg">Премахване на мигрирането на конфигурации на календара от преди Akonadi KResources.</li>
           <li xml:lang="ca">Elimina la migració de la configuració dels calendaris KResources pre-Akonadi.</li>
+          <li xml:lang="ca-valencia">Elimina la migració de la configuració dels calendaris KResources pre-Akonadi.</li>
           <li xml:lang="cs">Odstraněna migrace nastavení kalendáře z KResources z doby před zavedením Akonadi.</li>
           <li xml:lang="es">Se ha eliminado la migración de la configuración del calendario de KResources anterior a Akonadi.</li>
           <li xml:lang="fi">poistettiin kalenteriasetuksista Akonadia edeltävien K-resurssien siirtäminen</li>
           <li xml:lang="fr">Supprimer la migration de la configuration pré-Akonadi pour l'agenda de KResources.</li>
           <li xml:lang="ia">Remove migration de configuration de calendario de KResources pre-Akonadi.</li>
           <li xml:lang="it">Rimossa la migrazione della configurazione di calendari di tipo KResources precedenti ad Akonadi.</li>
-          <li xml:lang="ka">Akonadi-მდელი KResources-ის კალენდრის კონფიგურაციის მიგრაციის ამოღება.</li>
+          <li xml:lang="ka">წაიშალა Akonadi-მდელი KResources კალენდრის კონფიგურაციის მიგრაცია.</li>
           <li xml:lang="lv">Noņemta konfigurācija „KResources“ kalendāriem pirms „Akonadi“.</li>
           <li xml:lang="nl">Verwijder de migratie van de KResources-kalenderconfiguratie van vóór Akonadi.</li>
           <li xml:lang="pt-BR">Remove a migração da configuração de calendário KResources pré-Akonadi.</li>
