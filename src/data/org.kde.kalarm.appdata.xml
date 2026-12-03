@@ -473,6 +473,7 @@
     <binary>kalarm</binary>
   </provides>
   <releases>
+    <release version="3.14.0" date="2026-12-10"/>
     <release version="3.13.2" date="2026-11-05">
       <description>
         <p>Release description</p>
