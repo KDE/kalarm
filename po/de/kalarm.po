@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: kalarm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-24 03:43+0000\n"
-"PO-Revision-Date: 2026-05-12 22:28+0200\n"
+"PO-Revision-Date: 2026-11-29 16:03+0100\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -42,13 +42,13 @@ msgctxt "@info"
 msgid "No mail transport configured for email identity <resource>%1</resource>"
 msgstr ""
 "Für die E-Mail-Identität <resource>%1</resource> ist keine Versandart "
-"eingerichtet."
+"eingerichtet"
 
 #: akonadiplugin/sendakonadimail.cpp:105
 #, kde-format
 msgctxt "@info"
 msgid "Emails may not have been sent"
-msgstr "E-Mails wurden möglicherweise nicht gesendet."
+msgstr "E-Mails wurden möglicherweise nicht gesendet"
 
 #: akonadiplugin/sendakonadimail.cpp:106 undo.cpp:408
 #, kde-format
@@ -63,8 +63,8 @@ msgid ""
 "Enter the length of time (in hours and minutes) after the current time to "
 "schedule the alarm."
 msgstr ""
-"Geben Sie die Zeitspanne, relativ zur aktuellen Uhrzeit, an, zu der die "
-"Erinnerung fällig werden soll."
+"Geben Sie die Zeitspanne (in Stunden und Minuten) ab dem aktuellen Zeitpunkt "
+"ein, zu der die Erinnerung fällig werden soll."
 
 #: alarmtimewidget.cpp:69
 #, kde-format
@@ -73,8 +73,9 @@ msgid ""
 "If a recurrence is configured, the start date/time will be adjusted to the "
 "first recurrence on or after the entered date/time."
 msgstr ""
-"Wenn eine Wiederholung eingestellt ist, werden Datum und Uhrzeit des Beginns "
-"an die erste Wiederholung der angegebenen Uhrzeit angepasst."
+"Wenn eine Wiederholung eingestellt ist, werden Startdatum und -zeit auf die "
+"erste Wiederholung am oder nach dem eingegebenen Datum bzw. der eingegebenen "
+"Uhrzeit angepasst."
 
 #: alarmtimewidget.cpp:72
 #, kde-format
@@ -100,7 +101,7 @@ msgstr "Zeitpunkt:"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Reschedule the alarm to the specified date and time."
-msgstr "Verlegt die Erinnerung auf den angegebenen Zeitpunkt."
+msgstr "Die Erinnerung auf den angegebenen Zeitpunkt verlegen."
 
 #: alarmtimewidget.cpp:95
 #, kde-format
@@ -114,8 +115,7 @@ msgstr ""
 msgctxt "@info:whatsthis"
 msgid "<para>Enter the date to schedule the alarm.</para><para>%1</para>"
 msgstr ""
-"<para>Geben Sie das gewünschte Datum für die Erinnerung ein.</para><para>%1</"
-"para>"
+"<para>Geben Sie das Datum für die Erinnerung ein.</para><para>%1</para>"
 
 #: alarmtimewidget.cpp:116
 #, kde-kuit-format
@@ -137,7 +137,7 @@ msgstr "Keine Zeit festgelegt"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set only a date (without a time) for the alarm"
-msgstr "Nur ein Datum (ohne Uhrzeit) für die Erinnerung einstellen"
+msgstr "Nur ein Datum (ohne Uhrzeit) für die Erinnerung festlegen"
 
 #: alarmtimewidget.cpp:134
 #, kde-format
@@ -147,14 +147,14 @@ msgid ""
 "trigger at the first opportunity on the selected date."
 msgstr ""
 "Aktivieren Sie diese Einstellung, um nur ein Datum (ohne Uhrzeit) für die "
-"Erinnerung festzulegen. Die Erinnerung wird dann bei der ersten Gelegenheit "
-"am Fälligkeitstag ausgelöst."
+"Erinnerung festzulegen. Die Erinnerung wird bei der ersten Gelegenheit am "
+"Fälligkeitstag ausgelöst."
 
 #: alarmtimewidget.cpp:138
 #, kde-format
 msgctxt "@option:radio Defer for time interval"
 msgid "Defer for:"
-msgstr "Aufschieben um:"
+msgstr "Verschieben um:"
 
 #: alarmtimewidget.cpp:138 editdlg.cpp:342
 #, kde-format
@@ -167,8 +167,8 @@ msgstr "Zeit ab jetzt:"
 msgctxt "@info:whatsthis"
 msgid "Reschedule the alarm for the specified time interval after now."
 msgstr ""
-"Verschiebt die Erinnerung um eine bestimmte Zeitspanne relativ zur aktuellen "
-"Zeit."
+"Die Erinnerung um eine bestimmte Zeitspanne relativ zur aktuellen Zeit "
+"verschieben."
 
 #: alarmtimewidget.cpp:140
 #, kde-format
@@ -242,7 +242,7 @@ msgstr "Zeitzone …"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Choose a time zone for this alarm"
-msgstr "Eine Zeitzone für diese Erinnerung auswählen"
+msgstr "Wählen Sie eine Zeitzone für diese Erinnerung aus"
 
 #: alarmtimewidget.cpp:214
 #, kde-format
@@ -264,7 +264,7 @@ msgstr "Zeitzone:"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select the time zone to use for this alarm."
-msgstr "Die Zeitzone für diese Erinnerung auswählen."
+msgstr "Wählen Sie die Zeitzone für diese Erinnerung aus."
 
 #: alarmtimewidget.cpp:314 alarmtimewidget.cpp:341
 #, kde-format
@@ -282,13 +282,13 @@ msgstr "Ungültiges Datum"
 #, kde-format
 msgctxt "@info"
 msgid "Alarm date has already expired"
-msgstr "Das Fälligkeitsdatum der Erinnerung wurde bereits überschritten."
+msgstr "Das Fälligkeitsdatum der Erinnerung wurde bereits überschritten"
 
 #: alarmtimewidget.cpp:367
 #, kde-format
 msgctxt "@info"
 msgid "Alarm time has already expired"
-msgstr "Die Uhrzeit der Fälligkeit wurde bereits überschritten."
+msgstr "Die Uhrzeit der Fälligkeit wurde bereits überschritten"
 
 #: audioplugin/audioplayer_mpv.cpp:53 audioplugin/audioplayer_vlc.cpp:48
 #, kde-format
@@ -308,7 +308,7 @@ msgctxt "@info"
 msgid ""
 "<para>Error playing audio file <filename>%1</filename></para><para>%2</para>"
 msgstr ""
-"<para>Fehler beim Wiedergeben der Klangdatei <filename>%1</filename></"
+"<para>Fehler beim Wiedergeben der Audiodatei <filename>%1</filename></"
 "para><para>%2</para>"
 
 #: audioplugin/audioplayer_mpv.cpp:147
@@ -322,7 +322,7 @@ msgstr "Die Audiolautstärke kann nicht festgelegt werden: %1"
 msgctxt "@info"
 msgid "<para>Error opening audio file: <filename>%1</filename></para>"
 msgstr ""
-"<para>Fehler beim Öffnen der Klangdatei: <filename>%1</filename></para>"
+"<para>Fehler beim Öffnen der Audiodatei: <filename>%1</filename></para>"
 
 #: audioplugin/audioplayer_vlc.cpp:116
 #, kde-format
@@ -335,7 +335,7 @@ msgstr "Das Audio-Wiedergabeprogamm kann nicht initialisiert werden"
 msgctxt "@info"
 msgid "<para>Error playing audio file: <filename>%1</filename></para>"
 msgstr ""
-"<para>Fehler beim Wiedergeben der Klangdatei: <filename>%1</filename></para>"
+"<para>Fehler beim Wiedergeben der Audiodatei: <filename>%1</filename></para>"
 
 #: autostart/autostart.cpp:49
 #, kde-format
@@ -405,13 +405,13 @@ msgstr "Geburtstag: "
 #, kde-format
 msgctxt "@title:group"
 msgid "Alarm Text"
-msgstr "Text für Erinnerung"
+msgstr "Erinnerungstext"
 
 #: birthdaydlg.cpp:83 prefdlg.cpp:2025
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Prefix:"
-msgstr "Vorangestellt:"
+msgstr "Präfix:"
 
 #: birthdaydlg.cpp:90
 #, kde-format
@@ -427,7 +427,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Suffix:"
-msgstr "Angehängt:"
+msgstr "Suffix:"
 
 #: birthdaydlg.cpp:101
 #, kde-format
@@ -455,13 +455,12 @@ msgid ""
 "dragging the mouse over the list, or by clicking the mouse while pressing "
 "Ctrl or Shift.</para>"
 msgstr ""
-"<para>Bitte die Geburtstage auswählen, an die erinnert werden soll.<nl/"
-">Diese Liste zeigt alle im <application>KDE-Adressbuch</application> "
-"gespeicherten Geburtstage an, außer denen, für die schon eine Erinnerung "
-"eingestellt ist.</para><para>Sie können gleichzeitig mehrere Geburtstage "
-"auswählen, indem Sie die Maus über die Einträge in der Liste ziehen oder mit "
-"der Maustaste klicken und dabei die Umschalt- oder Strg-Taste gedrückt "
-"halten.</para>"
+"<para>Wählen Sie die Geburtstage aus, an die erinnert werden soll.<nl/>Diese "
+"Liste zeigt alle im <application>KDE-Adressbuch</application> gespeicherten "
+"Geburtstage an, außer denen, für die bereits eine Erinnerung existiert.</"
+"para><para>Sie können mehrere Geburtstage gleichzeitig auswählen, indem Sie "
+"die Maus über die Einträge in der Liste ziehen oder mit der Maustaste "
+"klicken und dabei die Umschalt- oder Strg-Taste gedrückt halten.</para>"
 
 #: birthdaydlg.cpp:141
 #, kde-format
@@ -609,7 +608,7 @@ msgstr "Den Erinnerungs-Dialog mit einer Vorlage-Einstellung anzeigen"
 #: commandoptions.cpp:191
 #, kde-format
 msgid "File to display"
-msgstr "Datei, die angezeigt werden soll"
+msgstr "Anzuzeigende Datei"
 
 #: commandoptions.cpp:195
 #, kde-format
@@ -1043,12 +1042,12 @@ msgid ""
 "alarms due within a set period of time, enter the time period in minutes.</"
 "p><p>Enter 0 to always show the system tray icon.</p>"
 msgstr ""
-"<p>Geben Sie hier den Wert -1 ein, dann wird das Symbol von KAlarm in der "
-"Kontrollleiste automatisch ausgeblendet, wenn es keine aktiven Erinnerungen "
-"gibt. </p><p>Um das Kontrollleistensymbol automatisch auszublenden, wenn in "
-"einem bestimmten Zeitraume kein Erinnerungen fällig sind, geben Sie diesen "
-"Zeitraum in Minuten an.</p><p>Mit dem Wert 0 wird das Kontrollleistensymbol "
-"immer angezeigt.</p>"
+"<p>Geben Sie hier den Wert „-1“ ein, um das Symbol von KAlarm in der "
+"Kontrollleiste automatisch auszublenden, wenn es keine aktiven Erinnerungen "
+"gibt.</p><p>Um das Kontrollleistensymbol automatisch auszublenden, wenn in "
+"einem bestimmten Zeitraum keine Erinnerungen fällig sind, geben Sie diesen "
+"Zeitraum in Minuten an.</p><p>Mit dem Wert „0“ wird das "
+"Kontrollleistensymbol immer angezeigt.</p>"
 
 #. i18n: ectx: label, entry (NoAutoHideSystemTrayDesktops), group (General)
 #: data/kalarmconfig.kcfg:136
@@ -1085,8 +1084,8 @@ msgid ""
 "should always be set true if RunMode=Auto, else false.</p>"
 msgstr ""
 "<p>KAlarm bei jeder Anmeldung in KDE automatisch starten.</p><p>Diese "
-"Einstellung sollte bei „RunMode=Auto“ immer eingeschaltet sein, außer wenn "
-"Sie KAlarm nicht mehr verwenden möchten.</p>"
+"Einstellung sollte bei „RunMode=Auto“ immer aktiviert sein, außer wenn Sie "
+"KAlarm nicht mehr verwenden möchten.</p>"
 
 #. i18n: ectx: label, entry (Base_RunMode), group (General)
 #: data/kalarmconfig.kcfg:146
@@ -1190,13 +1189,12 @@ msgid ""
 msgstr ""
 "<p>Legen Sie die Platzierung für Erinnerungsfenster und die Verzögerung in "
 "Sekunden, bevor die Knöpfe in dem Fenster aktiviert werden, fest.\n"
-"<ul><li>0 = Das Fenster wird möglichst weit vom Cursor entfernt platziert "
-"und es gibt keine Aktivierungsverzögerung.</li>\n"
-"<li>> 0 = Das Fenster wird in der Bildschirmmitte platziert und die "
-"Aktivierungsverzögerung wird mit den angegebenen Sekunden eingeschaltet.</"
-"li>\n"
-"<li>-1 = Keine besondere Platzierung und keine Aktivierungsverzögerung.</"
-"li></ul></p>\n"
+"<ul><li>0: Das Fenster wird möglichst weit vom Cursor entfernt platziert und "
+"es gibt keine Aktivierungsverzögerung.</li>\n"
+"<li>> 0: Das Fenster wird in der Bildschirmmitte platziert und die "
+"Aktivierung der Knöpfe um die angegebenen Sekunden verzögert.</li>\n"
+"<li>-1: Keine besondere Platzierung und keine Aktivierungsverzögerung.</li></"
+"ul></p>\n"
 " "
 
 #. i18n: ectx: label, entry (TooltipAlarmCount), group (General)
@@ -2355,6 +2353,8 @@ msgctxt "@info:tooltip"
 msgid ""
 "The next time the alarm will trigger, when it will resume normal activation."
 msgstr ""
+"Wann die Erinnerung das nächste Mal ausgelöst wird, wenn sie normale "
+"Aktivierung wieder aufnimmt."
 
 #: editdlg.cpp:288
 #, kde-format
@@ -2586,6 +2586,9 @@ msgid ""
 "Check to always execute the alarm when it is due, regardless of notification "
 "inhibition or active full screen applications"
 msgstr ""
+"Wenn diese Einstellung aktiv ist, wird die Erinnerung immer ausgelöst, wenn "
+"sie fällig ist – unabhängig von der Benachrichtigungsunterdrückung oder "
+"aktiven Anwendungen im Vollbildmodus"
 
 #: editdlg.cpp:1621
 #, kde-format
@@ -2594,6 +2597,9 @@ msgid ""
 "Check to always execute the alarm when it is due, regardless of notification "
 "inhibition or active full screen applications."
 msgstr ""
+"Wenn diese Einstellung aktiv ist, wird die Erinnerung immer ausgeführt, wenn "
+"sie fällig ist – unabhängig von unterdrückten Benachrichtigungen oder "
+"Anwendungen im Vollbildmodus."
 
 #: editdlgtypes.cpp:75
 #, kde-format
@@ -3583,8 +3589,8 @@ msgid ""
 "<para>Alarms are currently disabled.</para><para>Do you want to enable "
 "alarms now?</para>"
 msgstr ""
-"<para>Erinnerungen sind momentan deaktiviert.</para><para>Möchten Sie die "
-"Erinnerungen jetzt einschalten?</para>"
+"<para>Erinnerungen sind momentan deaktiviert.</para><para>Möchten Sie "
+"Erinnerungen jetzt aktivieren?</para>"
 
 #: functions.cpp:1700
 #, kde-format
@@ -3694,8 +3700,8 @@ msgid ""
 "Calendars</interface> to check or change calendar statuses."
 msgstr ""
 "Erinnerungen können weder erstellt noch aktualisiert werden, da kein "
-"beschreibbarer aktiver Kalender für Erinnerungen eingeschaltet ist.<nl/><nl/"
-">Um das zu ändern, verwenden Sie <interface>Ansicht -> Kalender anzeigen</"
+"beschreibbarer aktiver Kalender für Erinnerungen aktiviert ist.<nl/><nl/>Um "
+"das zu ändern, verwenden Sie <interface>Ansicht → Kalender anzeigen</"
 "interface>, um den Status von Kalendern zu überprüfen oder zu ändern."
 
 #: kalarmapp.cpp:1480
@@ -3717,7 +3723,7 @@ msgid ""
 msgstr ""
 "Erinnerungen werden in der Voreinstellung archiviert, aber das ist nur bei "
 "beschreibbaren Kalendern für abgelaufene Erinnerungen möglich.<nl/><nl/>Um "
-"das zu ändern, verwenden Sie <interface>Ansicht -> Kalender anzeigen</"
+"das zu ändern, verwenden Sie <interface>Ansicht → Kalender anzeigen</"
 "interface>, um den Status von Kalendern zu überprüfen oder zu ändern."
 
 #: kalarmapp.cpp:1516
@@ -3732,7 +3738,7 @@ msgid ""
 msgstr ""
 "Erinnerungen werden in der Voreinstellung archiviert, aber das ist nur bei "
 "beschreibbaren Kalendern für abgelaufene Erinnerungen als Standard.<nl/><nl/"
-">Um das zu ändern, verwenden Sie <interface>Ansicht -> Kalender anzeigen</"
+">Um das zu ändern, verwenden Sie <interface>Ansicht → Kalender anzeigen</"
 "interface>, wählen einen Kalender für abgelaufene Erinnerungen und "
 "aktivieren Sie <interface>Als Standard für abgelaufene Erinnerungen "
 "verwenden</interface>"
@@ -6852,38 +6858,34 @@ msgstr ""
 #, kde-format
 msgid "Checking for existing KAlarm calendars to migrate."
 msgstr ""
+"Überprüfen auf existierende KAlarm-Kalender, die migriert werden sollen."
 
 #: resources/fileresourcedatamodel.cpp:412
 #, kde-format
 msgid " – Waiting for Akonadi to start."
-msgstr ""
+msgstr " – Auf Akonadi-Start wird gewartet."
 
 #: resources/fileresourcedatamodel.cpp:415
 #, kde-format
 msgid " – Finding KAlarm Akonadi resources."
-msgstr ""
+msgstr " – Akonadi-Ressourcen für KAlarm werden gesucht."
 
 #: resources/fileresourcedatamodel.cpp:418
-#, fuzzy, kde-format
-#| msgid "Path to KAlarm calendar file."
+#, kde-format
 msgid "Migrating existing KAlarm calendars."
-msgstr "Pfad zur KAlarm-Kalenderdatei."
+msgstr "Existierende KAlarm-Kalender werden migriert."
 
 #: resources/fileresourcedatamodel.cpp:433
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Calendar Configuration"
+#, kde-format
 msgctxt "@title:window"
 msgid "Calendar migration"
-msgstr "Einstellungen für Kalender"
+msgstr "Kalender-Migration"
 
 #: resources/fileresourcedatamodel.cpp:450
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Cancel if late"
+#, kde-format
 msgctxt "@action:button"
 msgid "Cancel migration"
-msgstr "Ignorieren bei Überfälligkeit"
+msgstr "Migration abbrechen"
 
 #: resources/fileresourcedatamodel.cpp:451
 #, kde-format
@@ -6892,6 +6894,8 @@ msgid ""
 "Stop attempting to migrate calendars.\n"
 "New calendars will be created if necessary."
 msgstr ""
+"Den Versuch abbrechen, Kalender zu migrieren.\n"
+"Bei Bedarf werden neue Kalender erstellt."
 
 #: resources/migration/dirresourceimportdialog.cpp:34
 #, kde-format
@@ -7109,8 +7113,8 @@ msgid ""
 msgstr ""
 "Wählen Sie die Datei für diese Ressource.\n"
 "Die Datei darf noch nicht existieren.\n"
-"Ist die Adresse eine entfernte Datei, dann funktioniert die Überwachung für "
-"solche Dateien nicht."
+"Wird die Adresse einer entfernten Datei angegeben, funktioniert die "
+"Überwachung auf Dateiänderungen nicht."
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, nameText)
 #: resources/migration/dirresourceimportdialog_type.ui:109
@@ -8249,10 +8253,10 @@ msgid ""
 "displayed.</para><para>If checked, the pre-alarm command is also executed "
 "before a deferred alarm is displayed.</para>"
 msgstr ""
-"<para>Ist dies abgeschaltet, wird der Befehl nur ausgeführt, eher die "
-"Erinnerung richtig angezeigt wird.</para><para>Ist diese Einstallung "
-"aktiviert, wird die Vorab-Aktion auch vor der Anzeige einer verschobenen "
-"Erinnerung ausgeführt.</para>"
+"<para>Ist diese Einstellung deaktiviert, wird der Befehl nur ausgeführt, "
+"bevor die eigentliche Erinnerung angezeigt wird.</para><para>Ist diese "
+"Einstellung aktiviert, wird die Vorab-Aktion auch vor der Anzeige einer "
+"verschobenen Erinnerung ausgeführt.</para>"
 
 #: specialactions.cpp:178
 #, kde-format
@@ -8294,11 +8298,11 @@ msgid ""
 "you defer the alarm, it is not executed until the alarm is finally "
 "acknowledged or closed.</para>"
 msgstr ""
-"<para>Geben Sie einen Befehl ein, der ausgeführt werden soll, nachdem die "
-"Erinnerung angezeigt wurde.</para><para>Der Befehl wird nicht ausgeführt, "
-"wenn eine Vorankündigung geschlossen wird. Wenn die Erinnerung verschoben "
-"wird, dann wird der Befehl erst ausgeführt, wenn die Erinnerung endgültig "
-"quittiert wurde.</para>"
+"<para>Geben Sie einen Befehl ein, der ausgeführt werden soll, nachdem das "
+"Erinnerungsfenster geschlossen wurde.</para><para>Beachten Sie, dass der "
+"Befehl nicht ausgeführt wird, wenn eine Vorankündigung geschlossen wird. "
+"Wenn die Erinnerung verschoben wird,  wird der Befehl erst ausgeführt, wenn "
+"die Erinnerung endgültig quittiert wurde.</para>"
 
 #: templatedlg.cpp:49
 #, kde-format
