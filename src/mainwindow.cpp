@@ -36,6 +36,7 @@
 
 #include <KCalendarCore/MemoryCalendar>
 #include <KCalendarCore/MimeData>
+#include <kconfig_version.h>
 using namespace KCalendarCore;
 
 #include <KAboutData>
@@ -220,7 +221,11 @@ MainWindow::~MainWindow()
         else
             theApp()->trayWindow()->removeWindow(this);
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    KSharedConfig::openConfig()->syncNow(); // save any new window size to disc
+#else
     KSharedConfig::openConfig()->sync();    // save any new window size to disc
+#endif
     theApp()->quitIf();
 }
 
@@ -396,7 +401,11 @@ void MainWindow::resourcesResized()
             config.writeEntry(SHOW_RESOURCES_KEY, mShowResources);
             if (mShowResources)
                 config.writeEntry(RESOURCES_WIDTH_KEY, mResourcesWidth);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+            config.syncNow();
+#else
             config.sync();
+#endif
         }
     }
 }
@@ -929,7 +938,11 @@ void MainWindow::slotAlarmListColumnsChanged()
 {
     KConfigGroup config(KSharedConfig::openConfig(), VIEW_GROUP);
     config.writeEntry(SHOW_COLUMNS, mListView->columnsVisible());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 }
 
 /******************************************************************************
@@ -945,7 +958,11 @@ void MainWindow::slotShowArchived()
     mListView->reset();
     KConfigGroup config(KSharedConfig::openConfig(), VIEW_GROUP);
     config.writeEntry(SHOW_ARCHIVED_KEY, mShowArchived);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 }
 
 /******************************************************************************
@@ -1083,7 +1100,11 @@ void MainWindow::slotToggleResourceSelector()
     if (mShowResources)
         config.writeEntry(RESOURCES_WIDTH_KEY, mResourcesWidth);
     config.writeEntry(DATE_NAVIGATOR_TOP, mDateNavigatorTop);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 }
 
 /******************************************************************************
@@ -1109,7 +1130,11 @@ void MainWindow::slotToggleDateNavigator()
     KConfigGroup config(KSharedConfig::openConfig(), VIEW_GROUP);
     config.writeEntry(SHOW_DATE_NAVIGATOR, mShowDateNavigator);
     config.writeEntry(DATE_NAVIGATOR_TOP, mDateNavigatorTop);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 }
 
 /******************************************************************************

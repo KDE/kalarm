@@ -16,9 +16,10 @@
 #include "lib/messagebox.h"
 #include "kalarmcalendar/kaevent.h"
 
+#include <KConfigGroup>
 #include <KLocalizedString>
 #include <KSharedConfig>
-#include <KConfigGroup>
+#include <kconfig_version.h>
 
 #include <QTimer>
 
@@ -162,7 +163,11 @@ void WakeFromSuspendDlg::useWakeClicked()
         const QStringList param{QString::number(event.resourceId()), event.id(), QString::number(triggerTime)};
         KConfigGroup config(KSharedConfig::openConfig(), QStringLiteral("General"));
         config.writeEntry("RtcWake", param);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        config.syncNow();
+#else
         config.sync();
+#endif
         Preferences::setWakeFromSuspendAdvance(static_cast<unsigned>(advance));
         close();
     }

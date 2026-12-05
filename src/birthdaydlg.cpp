@@ -21,12 +21,13 @@
 #include "lib/shellprocess.h"
 #include "akonadiplugin/akonadiplugin.h"
 
-#include <KLocalizedString>
+#include <KActionCollection>
 #include <KConfigGroup>
+#include <KLocalizedString>
+#include <KSharedConfig>
 #include <KStandardAction>
 #include <KStandardActions>
-#include <KActionCollection>
-#include <KSharedConfig>
+#include <kconfig_version.h>
 
 #include <QAction>
 #include <QGroupBox>
@@ -302,7 +303,11 @@ void BirthdayDlg::slotOk()
     KConfigGroup config(KSharedConfig::openConfig(), GENERAL_GROUP);
     config.writeEntry("BirthdayPrefix", mPrefix->text());
     config.writeEntry("BirthdaySuffix", mSuffix->text());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 
     mFlags = KAEvent::AnyTime;
     if (mSoundPicker->sound() == Preferences::Sound_Beep) mFlags |= KAEvent::Beep;

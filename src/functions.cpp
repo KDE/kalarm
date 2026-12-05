@@ -28,11 +28,12 @@
 #include "akonadiplugin/akonadiplugin.h"
 #include "kalarm_debug.h"
 
+#include <KCalendarCore/Duration>
 #include <KCalendarCore/Event>
 #include <KCalendarCore/ICalFormat>
-#include <KCalendarCore/Person>
-#include <KCalendarCore/Duration>
 #include <KCalendarCore/MemoryCalendar>
+#include <KCalendarCore/Person>
+#include <kconfig_version.h>
 using namespace KCalendarCore;
 #include <KIdentityManagementCore/IdentityManager>
 #include <KIdentityManagementCore/Identity>
@@ -1349,7 +1350,11 @@ QStringList checkRtcWakeConfig(bool checkEventExists)
     if (!params.isEmpty())
     {
         config.deleteEntry("RtcWake");   // delete the expired config entry
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        config.syncNow();
+#else
         config.sync();
+#endif
     }
     return {};
 }
@@ -1361,7 +1366,11 @@ void deleteRtcWakeConfig()
 {
     KConfigGroup config(KSharedConfig::openConfig(), GENERAL_GROUP);
     config.deleteEntry("RtcWake");
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 }
 
 /******************************************************************************
@@ -1794,7 +1803,11 @@ void setDontShowErrors(const EventId& eventId, const QStringList& tags)
         group.deleteEntry(id);
     else
         group.writeEntry(id, tags);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 /******************************************************************************
@@ -1813,7 +1826,11 @@ void setDontShowErrors(const EventId& eventId, const QString& tag)
     {
         tags += tag;
         group.writeEntry(id, tags);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        group.syncNow();
+#else
         group.sync();
+#endif
     }
 }
 

@@ -11,8 +11,9 @@
 #include "resources/resourcedatamodelbase.h"
 #include "resources/eventmodel.h"
 
-#include <KSharedConfig>
 #include <KConfigGroup>
+#include <KSharedConfig>
+#include <kconfig_version.h>
 
 #include <QHeaderView>
 #include <QMenu>
@@ -134,7 +135,11 @@ void AlarmListView::saveColumnsState()
 {
     KConfigGroup config(KSharedConfig::openConfig(), mConfigGroup);
     config.writeEntry("ListHead", header()->saveState());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 }
 
 /******************************************************************************

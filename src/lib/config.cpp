@@ -10,6 +10,7 @@
 
 #include <KConfigGroup>
 #include <KSharedConfig>
+#include <kconfig_version.h>
 
 #include <QApplication>
 #include <QScreen>
@@ -49,7 +50,11 @@ void writeWindowSize(const char* window, const QSize& size, int splitterWidth)
     config.writeEntry(QStringLiteral("Height %1").arg(desktopSize.height()), size.height());
     if (splitterWidth >= 0)
         config.writeEntry(QStringLiteral("Splitter %1").arg(desktopSize.width()), splitterWidth);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 }
 
 }

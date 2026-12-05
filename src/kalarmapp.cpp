@@ -33,14 +33,15 @@
 #include "kalarmcalendar/version.h"
 #include "kalarm_debug.h"
 
-#include <KLocalizedString>
+#include <KAboutData>
 #include <KConfig>
 #include <KConfigGui>
-#include <KAboutData>
+#include <KLocalizedString>
 #include <KSharedConfig>
+#include <KShell>
 #include <KStandardGuiItem>
 #include <KWindowSystem>
-#include <KShell>
+#include <kconfig_version.h>
 
 #include <QObject>
 #include <QTimer>
@@ -1253,7 +1254,11 @@ bool KAlarmApp::checkSystemTray()
         // restart with the correct default.
         KConfigGroup config(KSharedConfig::openConfig(), GENERAL_GROUP);
         config.writeEntry("NoSystemTray", mNoSystemTray);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        config.syncNow();
+#else
         config.sync();
+#endif
 
         // Update other settings
         slotShowInSystemTrayChanged();

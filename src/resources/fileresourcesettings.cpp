@@ -10,6 +10,7 @@
 
 #include <KConfig>
 #include <KConfigGroup>
+#include <kconfig_version.h>
 
 #include <QFileInfo>
 using namespace Qt::Literals::StringLiterals;
@@ -120,7 +121,11 @@ bool FileResourceSettings::readConfig()
         if (mConfigGroup->hasKey(KEY_CMDERRORS))
         {
             mConfigGroup->deleteEntry(KEY_CMDERRORS);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+            mConfigGroup->syncNow();
+#else
             mConfigGroup->sync();
+#endif
         }
     }
     else
@@ -186,14 +191,22 @@ bool FileResourceSettings::createConfig(KConfig* config, const QString& resource
     writeConfigUpdateFormat(false);
     writeConfigHash(false);
     writeConfigCommandErrors(false);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    mConfigGroup->syncNow();
+#else
     mConfigGroup->sync();
+#endif
     return true;
 }
 
 void FileResourceSettings::save() const
 {
     if (mConfigGroup)
-        mConfigGroup->sync();
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+      mConfigGroup->syncNow();
+#else
+      mConfigGroup->sync();
+#endif
 }
 
 bool FileResourceSettings::isValid() const
@@ -332,7 +345,11 @@ ResourceType::Changes FileResourceSettings::handleEnabledChange(CalEvent::Types 
     }
     changes |= handleStandardChange(oldStandard, false);
     if (mConfigGroup && sync)
-        mConfigGroup->sync();
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+      mConfigGroup->syncNow();
+#else
+      mConfigGroup->sync();
+#endif
     return changes;
 }
 
@@ -550,63 +567,99 @@ void FileResourceSettings::writeConfigDisplayName(bool sync)
 {
     mConfigGroup->writeEntry(KEY_NAME, mDisplayName);
     if (sync)
-        mConfigGroup->sync();
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+      mConfigGroup->syncNow();
+#else
+      mConfigGroup->sync();
+#endif
 }
 
 void FileResourceSettings::writeConfigAlarmTypes(bool sync)
 {
     mConfigGroup->writeEntry(KEY_ALARMTYPES, alarmTypesString(mAlarmTypes));
     if (sync)
-        mConfigGroup->sync();
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+      mConfigGroup->syncNow();
+#else
+      mConfigGroup->sync();
+#endif
 }
 
 void FileResourceSettings::writeConfigEnabled(bool sync)
 {
     mConfigGroup->writeEntry(KEY_ENABLED, alarmTypesString(mEnabled));
     if (sync)
-        mConfigGroup->sync();
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+      mConfigGroup->syncNow();
+#else
+      mConfigGroup->sync();
+#endif
 }
 
 void FileResourceSettings::writeConfigStandard(bool sync)
 {
     mConfigGroup->writeEntry(KEY_STANDARD, alarmTypesString(mStandard));
     if (sync)
-        mConfigGroup->sync();
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+      mConfigGroup->syncNow();
+#else
+      mConfigGroup->sync();
+#endif
 }
 
 void FileResourceSettings::writeConfigBackgroundColour(bool sync)
 {
     mConfigGroup->writeEntry(KEY_COLOUR, mBackgroundColour);
     if (sync)
-        mConfigGroup->sync();
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+      mConfigGroup->syncNow();
+#else
+      mConfigGroup->sync();
+#endif
 }
 
 void FileResourceSettings::writeConfigReadOnly(bool sync)
 {
     mConfigGroup->writeEntry(KEY_READONLY, mReadOnly);
     if (sync)
-        mConfigGroup->sync();
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+      mConfigGroup->syncNow();
+#else
+      mConfigGroup->sync();
+#endif
 }
 
 void FileResourceSettings::writeConfigKeepFormat(bool sync)
 {
     mConfigGroup->writeEntry(KEY_KEEPFORMAT, mKeepFormat);
     if (sync)
-        mConfigGroup->sync();
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+      mConfigGroup->syncNow();
+#else
+      mConfigGroup->sync();
+#endif
 }
 
 void FileResourceSettings::writeConfigUpdateFormat(bool sync)
 {
     mConfigGroup->writeEntry(KEY_UPDATEFORMAT, mUpdateFormat);
     if (sync)
-        mConfigGroup->sync();
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+      mConfigGroup->syncNow();
+#else
+      mConfigGroup->sync();
+#endif
 }
 
 void FileResourceSettings::writeConfigHash(bool sync)
 {
     mConfigGroup->writeEntry(KEY_HASH, mHash.toHex());
     if (sync)
-        mConfigGroup->sync();
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+      mConfigGroup->syncNow();
+#else
+      mConfigGroup->sync();
+#endif
 }
 
 void FileResourceSettings::writeConfigCommandErrors(bool sync)
@@ -628,7 +681,11 @@ void FileResourceSettings::writeConfigCommandErrors(bool sync)
     }
     mConfigGroup->writeEntry(KEY_CMDERRORS, cmdErrs);
     if (sync)
-        mConfigGroup->sync();
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+      mConfigGroup->syncNow();
+#else
+      mConfigGroup->sync();
+#endif
 }
 
 // vim: et sw=4:

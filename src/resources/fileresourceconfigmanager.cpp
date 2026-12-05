@@ -15,6 +15,7 @@
 
 #include <KConfig>
 #include <KConfigGroup>
+#include <kconfig_version.h>
 
 #include <QRegularExpression>
 
@@ -112,7 +113,11 @@ void FileResourceConfigManager::createResources(QObject* parent, bool ignoreKeep
                 }
             }
         }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        manager->mConfig->syncNow();
+#else
         manager->mConfig->sync();
+#endif
 
         // Allow any calendar updater instances to complete and auto-delete.
         FileResourceCalendarUpdater::waitForCompletion();
@@ -137,7 +142,11 @@ void FileResourceConfigManager::writeConfig()
 {
     // No point in writing unless the config has already been read!
     if (mInstance)
-        mInstance->mConfig->sync();
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+      mInstance->mConfig->syncNow();
+#else
+      mInstance->mConfig->sync();
+#endif
 }
 
 /******************************************************************************
@@ -196,7 +205,11 @@ bool FileResourceConfigManager::removeResource(Resource& resource)    //cppcheck
         {
             const QString configGroup = groupName(groupIndex);
             manager->mConfig->deleteGroup(configGroup);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+            manager->mConfig->syncNow();
+#else
             manager->mConfig->sync();
+#endif
             manager->mConfigGroups.remove(groupIndex);
             Resources::notifySettingsDestroyed(id);   // removing from mResources will destroy settings instance
             manager->mResources.remove(id);

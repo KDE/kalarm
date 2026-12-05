@@ -4,6 +4,7 @@
 
 #include <KConfigGroup>
 #include <KSharedConfig>
+#include <kconfig_version.h>
 using namespace Qt::StringLiterals;
 
 int main()
@@ -21,5 +22,9 @@ int main()
     if (noAutoStart && autoStart)
 	    generalGroup.writeEntry("AutoStart", false);
     generalGroup.deleteEntry("NoAutoStart");
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    return kalarmrc->syncNow() ? 0 : 1;
+#else
     return kalarmrc->sync() ? 0 : 1;
+#endif
 }

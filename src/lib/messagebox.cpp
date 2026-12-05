@@ -11,6 +11,7 @@
 #include <KConfigGroup>
 #include <KSharedConfig>
 #include <QMap>
+#include <kconfig_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 
@@ -120,7 +121,11 @@ void KAMessageBox::saveDontShowAgain(const QString& dontShowAgainName, bool yesn
         config.writeEntry(dontShowAgainName, QString::fromLatin1(dontShow ? yesnoResult : ""), flags);
     else
         config.writeEntry(dontShowAgainName, !dontShow, flags);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 }
 
 // vim: et sw=4:
