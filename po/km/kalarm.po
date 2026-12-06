@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kalarm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 01:06+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2012-12-26 10:26+0700\n"
 "Last-Translator: sutha <sutha@khmeros.info>\n"
 "Language-Team: Khmer <support@khmeros>\n"
@@ -397,20 +397,20 @@ msgstr "កម្មវិធី​ដែល​ត្រូវ​ចាប់ផ
 msgid "Command line arguments to pass to application"
 msgstr "អាគុយម៉ង់​បន្ទាត់​ពាក្យ​បញ្ជា"
 
-#: birthdaydlg.cpp:51
+#: birthdaydlg.cpp:52
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Birthdays From KAddressBook"
 msgstr "នាំចូល​ថ្ងៃ​កំណើត​ពី KAddressBook"
 
-#: birthdaydlg.cpp:65 editdlg.cpp:246
+#: birthdaydlg.cpp:66 editdlg.cpp:246
 #, fuzzy, kde-format
 #| msgid "Alarm types."
 msgctxt "@label:textbox"
 msgid "Alarm name:"
 msgstr "ប្រភេទ​សំឡេង​រោទ៍​"
 
-#: birthdaydlg.cpp:70 editdlg.cpp:254
+#: birthdaydlg.cpp:71 editdlg.cpp:254
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -418,7 +418,7 @@ msgid ""
 "be unique."
 msgstr ""
 
-#: birthdaydlg.cpp:77
+#: birthdaydlg.cpp:78
 #, fuzzy, kde-format
 #| msgctxt "@info/plain"
 #| msgid "Birthday: "
@@ -426,19 +426,19 @@ msgctxt "@info"
 msgid "Birthday: "
 msgstr "ថ្ងៃ​កំណើត ៖ "
 
-#: birthdaydlg.cpp:80
+#: birthdaydlg.cpp:81
 #, kde-format
 msgctxt "@title:group"
 msgid "Alarm Text"
 msgstr "អត្ថបទ​ការ​ជូនដំណឹង"
 
-#: birthdaydlg.cpp:83 prefdlg.cpp:2024
+#: birthdaydlg.cpp:84 prefdlg.cpp:2024
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Prefix:"
 msgstr "បុព្វបទ ៖"
 
-#: birthdaydlg.cpp:90
+#: birthdaydlg.cpp:91
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -448,13 +448,13 @@ msgstr ""
 "បញ្ចូល​អត្ថបទ​ដែលត្រូវលេចឡើង​នៅ​មុន​ឈ្មោះ​របស់​នរណាម្នាក់​ក្នុង​សារ​ការ​ជូនដំណឹង ដោយ​រួម​មាន​ដកឃ្លា​នៅពីក្រោយ​"
 "ចាំបាច់ ។"
 
-#: birthdaydlg.cpp:94
+#: birthdaydlg.cpp:95
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Suffix:"
 msgstr "បច្ច័យ ៖"
 
-#: birthdaydlg.cpp:101
+#: birthdaydlg.cpp:102
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -464,13 +464,13 @@ msgstr ""
 "បញ្ចូល​អត្ថបទ​ដែលត្រូវ​លេចឡើង​បន្ទាប់​ពី​ឈ្មោះ​នរណាម្នាក់​ក្នុង​សារ​ការ​ជូនដំណឹង ដោយ​រួមមាន​ចន្លោះ​នាំមុខ​"
 "ចាំបាច់ ។"
 
-#: birthdaydlg.cpp:105
+#: birthdaydlg.cpp:106
 #, kde-format
 msgctxt "@title:group"
 msgid "Select Birthdays"
 msgstr "ជ្រើស​ថ្ងៃ​កំណើត"
 
-#: birthdaydlg.cpp:135
+#: birthdaydlg.cpp:136
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -485,19 +485,19 @@ msgstr ""
 "ស្រាប់ ។</para><para>អ្នក​អាច​ជ្រើស​ថ្ងៃ​កំណើត​ម្ដង​បាន​ច្រើន ដោយ​អូស​កណ្ដុរ​លើ​បញ្ជី ឬ​ដោយ​ចុច​កណ្ដុរ​នៅ​ខណៈ​"
 "ពេល​ចុច បញ្ជា​(Ctrl) ឬ​ប្ដូរ​(Shift) ។</para>"
 
-#: birthdaydlg.cpp:141
+#: birthdaydlg.cpp:142
 #, kde-format
 msgctxt "@title:group"
 msgid "Alarm Configuration"
 msgstr "ការ​កំណត់​រចនា​សម្ព័ន្ធ​ការ​ជូនដំណឹង"
 
-#: birthdaydlg.cpp:161
+#: birthdaydlg.cpp:162
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Check to display a reminder in advance of or after the birthday."
 msgstr "ធីក ដើម្បី​បង្ហាញ​កម្មវិធី​រំលឹក​មុន ឬ​ក្រោយ​ថ្ងៃខួប​កំណើត ។"
 
-#: birthdaydlg.cpp:162
+#: birthdaydlg.cpp:163
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -508,20 +508,20 @@ msgstr ""
 "បញ្ចូល​ចំនួន​ថ្ងៃ​មុន ឬ​ក្រោយ​​ថ្ងៃខួប​​កំណើត​នីមួយៗ​ ដើម្បី​បង្ហាញ​កម្មវិធី​រំលឹក ។ វា​បន្ថែម​ពី​លើ​ម៉ោង​រោទ៍ ដែល​"
 "ត្រូវបាន​បង្ហាញ​នៅថ្ងៃ​ខួប​កំណើត ។"
 
-#: birthdaydlg.cpp:164
+#: birthdaydlg.cpp:165
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select whether the reminder should be triggered before or after the birthday."
 msgstr "ជ្រើស​ថា​តើ​គួរឲ្យ​កម្មវិធី​រំលឹក​ចាប់ផ្ដើម​មុន ឬ​ក្រោយ​ថ្ងៃ​ខួប​កំណើត​ដែរ​ឬ​ទេ ។"
 
-#: birthdaydlg.cpp:197 recurrenceedit.cpp:142
+#: birthdaydlg.cpp:198 recurrenceedit.cpp:142
 #, kde-format
 msgctxt "@action:button"
 msgid "Sub-Repetition"
 msgstr "ការ​ធ្វើ​ឡើងវិញ​រង"
 
-#: birthdaydlg.cpp:199
+#: birthdaydlg.cpp:200
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Set up an additional alarm repetition"
@@ -3426,13 +3426,13 @@ msgctxt "@title:window"
 msgid "Choose Alarm Font & Color"
 msgstr "ជ្រើស​ពុម្ពអក្សរ និង​ពណ៌​ការ​ជូនដំណឹង"
 
-#: functions.cpp:147
+#: functions.cpp:148
 #, kde-format
 msgctxt "@action"
 msgid "Stop Play"
 msgstr "ឈប់​ចាក់"
 
-#: functions.cpp:197
+#: functions.cpp:198
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Enable &Alarms"
@@ -3440,13 +3440,13 @@ msgctxt "@action"
 msgid "Enable Alarms"
 msgstr "បើក​ការជូនដំណឹង"
 
-#: functions.cpp:223
+#: functions.cpp:224
 #, kde-format
 msgctxt "@action"
 msgid "Spread Windows"
 msgstr "ពន្លាត​បង្អួច"
 
-#: functions.cpp:948
+#: functions.cpp:949
 #, fuzzy, kde-format
 #| msgctxt "@info/plain"
 #| msgid "Calendar Files"
@@ -3454,7 +3454,7 @@ msgctxt "@title:window"
 msgid "Import Calendar Files"
 msgstr "ឯកសារ​ប្រតិទិន"
 
-#: functions.cpp:1009
+#: functions.cpp:1010
 #, fuzzy, kde-format
 #| msgctxt "@info/plain"
 #| msgid "Calendar Files"
@@ -3462,61 +3462,61 @@ msgctxt "@item:inlistbox File type selection filter"
 msgid "Calendar Files"
 msgstr "ឯកសារ​ប្រតិទិន"
 
-#: functions.cpp:1010
+#: functions.cpp:1011
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Export Calendar"
 msgstr "ជ្រើស​នាំចេញ​ប្រតិទិន"
 
-#: functions.cpp:1035
+#: functions.cpp:1036
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Error loading calendar to append to:<nl/><filename>%1</filename>"
 msgstr "មិនអាច​ផ្ទុក​ប្រតិទិន​ឡើង​ទៅ <filename>%1</filename> បានទេ"
 
-#: functions.cpp:1074
+#: functions.cpp:1075
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Failed to save new calendar to:<nl/><filename>%1</filename>"
 msgstr "បរាជ័យ​ក្នុង​ការ​រក្សាទុក​ប្រតិទិន​ថ្មី​ទៅ <filename>%1</filename>"
 
-#: functions.cpp:1095
+#: functions.cpp:1096
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot upload new calendar to:<nl/><filename>%1</filename>"
 msgstr "មិនអាច​ផ្ទុក​ប្រតិទិន​ថ្មី​ទៅ​កាន់ <filename>%1</filename> បានទេ"
 
-#: functions.cpp:1114
+#: functions.cpp:1115
 #, kde-format
 msgctxt "@info"
 msgid "Unable to show alarms in KOrganizer"
 msgstr "មិន​អាច​បង្ហាញការជូនដំណឹង​​ក្នុង KOrganizer​ បានទេ"
 
-#: functions.cpp:1115
+#: functions.cpp:1116
 #, kde-format
 msgctxt "@info"
 msgid "Unable to show alarm in KOrganizer"
 msgstr "មិន​អាច​បង្ហាញ​ការ​ជូនដំណឹង​​ក្នុង KOrganizer បានទេ"
 
-#: functions.cpp:1118
+#: functions.cpp:1119
 #, kde-format
 msgctxt "@info"
 msgid "Unable to update alarm in KOrganizer"
 msgstr "មិន​អាច​ធ្វើ​បច្ចុប្បន្នភាព​ការ​ជូនដំណឹង​​ក្នុង KOrganizer​ បានទេ"
 
-#: functions.cpp:1121
+#: functions.cpp:1122
 #, kde-format
 msgctxt "@info"
 msgid "Unable to delete alarms from KOrganizer"
 msgstr "មិន​អាច​លុប​ការ​ជូនដំណឹង​​ពី KOrganizer បានទេ​"
 
-#: functions.cpp:1122
+#: functions.cpp:1123
 #, kde-format
 msgctxt "@info"
 msgid "Unable to delete alarm from KOrganizer"
 msgstr "មិន​អាច​លុប​ការ​ជូនដំណឹង​​ពី KOrganizer បានទេ"
 
-#: functions.cpp:1132
+#: functions.cpp:1133
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info"
 #| msgid "<para>%1</para><para>(Error communicating with KOrganizer)</para>"
@@ -3524,43 +3524,43 @@ msgctxt "@info"
 msgid "<para>%1</para><para>(Could not start KOrganizer)</para>"
 msgstr "<para>%1</para><para>(កំហុស​ក្នុង​ការ​ទាក់ទង​ជាមួយ KOrganizer)</para>"
 
-#: functions.cpp:1135
+#: functions.cpp:1136
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1</para><para>(KOrganizer not fully started)</para>"
 msgstr "<para>%1</para><para>(KOrganizer មិនបាន​ចាប់ផ្ដើម​ពេញលេញ​ទេ)</para>"
 
-#: functions.cpp:1138
+#: functions.cpp:1139
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1</para><para>(Error communicating with KOrganizer)</para>"
 msgstr "<para>%1</para><para>(កំហុស​ក្នុង​ការ​ទាក់ទង​ជាមួយ KOrganizer)</para>"
 
-#: functions.cpp:1388
+#: functions.cpp:1397
 #, kde-format
 msgctxt "info"
 msgid "The scheduled Wake from Suspend has been cancelled."
 msgstr "ការ​ជូន​ដំណឹង​​ពី​ការ​រោទ៍​ដែល​បាន​ផ្អាក​តាម​កាល​កំណត់​ត្រូវ​បាន​បោះបង់ ។"
 
-#: functions.cpp:1422
+#: functions.cpp:1431
 #, kde-format
 msgctxt "@info"
 msgid "Error obtaining authorization (%1)"
 msgstr "មាន​កំហុស​ក្នុង​ការ​ទទួល​យក​សេចក្ដី​អនុញ្ញាត (%1)"
 
-#: functions.cpp:1471
+#: functions.cpp:1480
 #, kde-format
 msgctxt "@info"
 msgid "You must enable a template calendar to save the template in"
 msgstr "អ្នក​ត្រូវតែ​អនុញ្ញាត​ប្រតិទិន​ពុម្ព​ដើម្បី​រក្សាទុក​ពុម្ព"
 
-#: functions.cpp:1695
+#: functions.cpp:1704
 #, kde-kuit-format
 msgctxt "@info Please set the 'From' email address..."
 msgid "<para>%1</para><para>Please set it in the Configuration dialog.</para>"
 msgstr "<para>%1</para><para>សូម​កំណត់​វា​នៅ​ក្នុង​ប្រអប់​កំណត់​រចនា​សម្ព័ន្ធ ។</para>"
 
-#: functions.cpp:1699
+#: functions.cpp:1708
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3570,86 +3570,86 @@ msgstr ""
 "<para>បច្ចុប្បន្ន ការ​ជូនដំណឹង​ត្រូវបាន​បិទ ។</para><para>តើ​អ្នក​ចង់​បើក​ការ​ជូន​ដំណឹង​ឥឡូវ​នេះ​ឬ ?</"
 "para>"
 
-#: functions.cpp:1700
+#: functions.cpp:1709
 #, kde-format
 msgctxt "@action:button"
 msgid "Enable"
 msgstr "បើក"
 
-#: functions.cpp:1700
+#: functions.cpp:1709
 #, kde-format
 msgctxt "@action:button"
 msgid "Keep Disabled"
 msgstr "ទុក​ឲ្យ​នៅ​បិទ"
 
-#: functions.cpp:2070
+#: functions.cpp:2087
 #, kde-format
 msgctxt "@info"
 msgid "Error saving alarms"
 msgstr "កំហុស​ក្នុង​ការ​រក្សាទុក​ការ​ជូនដំណឹង"
 
-#: functions.cpp:2071
+#: functions.cpp:2088
 #, kde-format
 msgctxt "@info"
 msgid "Error saving alarm"
 msgstr "កំហុស​ក្នុង​ការ​រក្សាទុក​ការ​ជូន​ដំណឹង"
 
-#: functions.cpp:2074
+#: functions.cpp:2091
 #, kde-format
 msgctxt "@info"
 msgid "Error deleting alarms"
 msgstr "កំហុស​ក្នុងការ​លុប​ការ​ជូនដំណឹង"
 
-#: functions.cpp:2075
+#: functions.cpp:2092
 #, kde-format
 msgctxt "@info"
 msgid "Error deleting alarm"
 msgstr "កំហុស​ក្នុង​ការ​លុប​ការ​ជូន​ដំណឹង"
 
-#: functions.cpp:2078
+#: functions.cpp:2095
 #, kde-format
 msgctxt "@info"
 msgid "Error saving reactivated alarms"
 msgstr "កំហុស​ក្នុង​ការ​រក្សាទុក​ធ្វើ​ឲ្យ​ការ​ជូនដំណឹង​សកម្ម​ម្ដង​ទៀត"
 
-#: functions.cpp:2079
+#: functions.cpp:2096
 #, kde-format
 msgctxt "@info"
 msgid "Error saving reactivated alarm"
 msgstr "កំហុស​ក្នុង​ការ​រក្សាទុក​ធ្វើ​ឲ្យ​ការ​ជូនដំណឹង​សកម្ម​ម្ដង​ទៀត"
 
-#: functions.cpp:2082
+#: functions.cpp:2099
 #, kde-format
 msgctxt "@info"
 msgid "Error saving alarm templates"
 msgstr "កំហុស​ក្នុង​ការ​រក្សាទុក​ពុម្ព​ការ​ជូនដំណឹង"
 
-#: functions.cpp:2083
+#: functions.cpp:2100
 #, kde-format
 msgctxt "@info"
 msgid "Error saving alarm template"
 msgstr "កំហុស​ក្នុង​ការ​រក្សាទុក​ពុម្ព​ការ​ជូនដំណឹង"
 
-#: kalarmapp.cpp:831
+#: kalarmapp.cpp:832
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Quitting will disable alarms (once any alarm message windows are closed)."
 msgstr "ការ​ចេញ នឹង​បិទ​ការ​ជូន​ដំណឹង (នៅពេល​ដែល​បិទ​បង្អួច​សារ​ជូនដំណឹង​មួយ​ចំនួន) ។"
 
-#: kalarmapp.cpp:841
+#: kalarmapp.cpp:842
 #, kde-format
 msgctxt "@info"
 msgid "Quitting will cancel the scheduled Wake from Suspend."
 msgstr "ការ​ចាកចេញ​នឹង​បោះបង់​ការ​ជូនដំណឹង​​ពី​ការ​រោទ៍​ដែល​បាន​ផ្អាក​តាម​ពេល​កំណត់ ។"
 
-#: kalarmapp.cpp:1058
+#: kalarmapp.cpp:1059
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Cannot create alarm: No default calendar is defined"
 msgstr ""
 
-#: kalarmapp.cpp:1072
+#: kalarmapp.cpp:1073
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info/plain"
 #| msgid "Error recreating alarm"
@@ -3657,13 +3657,13 @@ msgctxt "@info:shell"
 msgid "Error creating alarm"
 msgstr "កំហុស​ក្នុង​ការ​បង្កើត​​ការ​ជូនដំណឹង​ឡើងវិញ"
 
-#: kalarmapp.cpp:1128
+#: kalarmapp.cpp:1129
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "%1: Event <resource>%2</resource> not found, or not unique"
 msgstr "%1 រក​មិន​ឃើញ​ព្រឹត្តិការណ៍ <resource>%2</resource> ឬ​​មិន​មាន​តែ​មួយ"
 
-#: kalarmapp.cpp:1440
+#: kalarmapp.cpp:1445
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3672,13 +3672,13 @@ msgid ""
 "Calendars</interface> to check or change calendar statuses."
 msgstr ""
 
-#: kalarmapp.cpp:1480
+#: kalarmapp.cpp:1485
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "%1: Event <resource>%2</resource> not found, or not editable"
 msgstr "%1 ៖ រក​មិន​ឃើញ​ព្រឹត្តិការណ៍ <resource>%2</resource> ឬ​មិន​អាច​កែសម្រួល​បាន"
 
-#: kalarmapp.cpp:1508
+#: kalarmapp.cpp:1513
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3688,7 +3688,7 @@ msgid ""
 "statuses."
 msgstr ""
 
-#: kalarmapp.cpp:1516
+#: kalarmapp.cpp:1521
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3699,7 +3699,7 @@ msgid ""
 "interface>."
 msgstr ""
 
-#: kalarmapp.cpp:2473
+#: kalarmapp.cpp:2478
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid "Failed to execute command (shell access not authorized)"
@@ -3709,19 +3709,19 @@ msgid ""
 "(no terminal selected for command alarms)"
 msgstr "បាន​បរាជ័យ​ក្នុង​ការ​ប្រតិបត្តិ​ពាក្យ​បញ្ជា (កា​រ​ចូល​ដំណើរការ​សែល​មិន​ត្រូវ​បាន​អនុញ្ញាត)"
 
-#: kalarmapp.cpp:2626
+#: kalarmapp.cpp:2631
 #, kde-format
 msgctxt "@info"
 msgid "Error creating temporary script file"
 msgstr "កំហុស​ក្នុងការ​បង្កើត​ឯកសារ​ស្គ្រីប​បណ្ដោះ​អាសន្ន"
 
-#: kalarmapp.cpp:2722
+#: kalarmapp.cpp:2727
 #, kde-format
 msgctxt "@info"
 msgid "Pre-alarm action:"
 msgstr "អំពើ​មុន​ការជូនដំណឹង ៖"
 
-#: kalarmapp.cpp:2728
+#: kalarmapp.cpp:2733
 #, kde-format
 msgctxt "@info"
 msgid "Post-alarm action:"
@@ -4197,7 +4197,7 @@ msgstr "សារ​ការជូន​ដំណឹង​ផ្ទាល់ខ
 msgid "Copyright © 2001-%1, David Jarvie"
 msgstr "រក្សាសិទ្ធិ​ឆ្នាំ ២០០១-២០១២ ដោយ David Jarvie"
 
-#: mainwindow.cpp:442
+#: mainwindow.cpp:451
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4205,7 +4205,7 @@ msgid ""
 "corrupted)"
 msgstr "បរាជ័យ​ក្នុង​ការ​បង្កើត​ម៉ឺនុយ (ប្រហែល​ជា​បាត់ <filename>%1</filename> ឬ​ខូច)"
 
-#: mainwindow.cpp:462
+#: mainwindow.cpp:471
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "&Templates..."
@@ -4213,13 +4213,13 @@ msgctxt "@action"
 msgid "Templates..."
 msgstr "ពុម្ព..."
 
-#: mainwindow.cpp:466 templatedlg.cpp:74
+#: mainwindow.cpp:475 templatedlg.cpp:74
 #, kde-format
 msgctxt "@action"
 msgid "New"
 msgstr "ថ្មី"
 
-#: mainwindow.cpp:472
+#: mainwindow.cpp:481
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Create Tem&plate..."
@@ -4227,7 +4227,7 @@ msgctxt "@action"
 msgid "Create Template..."
 msgstr "បង្កើត​ពុម្ព..."
 
-#: mainwindow.cpp:476
+#: mainwindow.cpp:485
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "&Copy..."
@@ -4235,7 +4235,7 @@ msgctxt "@action"
 msgid "Copy..."
 msgstr "ចម្លង..."
 
-#: mainwindow.cpp:481 resourceselector.cpp:302
+#: mainwindow.cpp:490 resourceselector.cpp:302
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Edit..."
@@ -4243,7 +4243,7 @@ msgctxt "@action"
 msgid "Edit..."
 msgstr "កែសម្រួល..."
 
-#: mainwindow.cpp:486
+#: mainwindow.cpp:495
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Delete"
@@ -4251,13 +4251,13 @@ msgctxt "@action"
 msgid "Delete"
 msgstr "លុប"
 
-#: mainwindow.cpp:492
+#: mainwindow.cpp:501
 #, kde-format
 msgctxt "@action"
 msgid "Delete Without Confirmation"
 msgstr "លុប​ដោយ​គ្មាន​ការ​បញ្ជាក់"
 
-#: mainwindow.cpp:497
+#: mainwindow.cpp:506
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Reac&tivate"
@@ -4265,13 +4265,13 @@ msgctxt "@action"
 msgid "Reactivate"
 msgstr "ធ្វើ​ឲ្យ​សកម្ម​ឡើងវិញ"
 
-#: mainwindow.cpp:516
+#: mainwindow.cpp:525
 #, kde-format
 msgctxt "@action"
 msgid "Wake From Suspend..."
 msgstr "ជូន​ដំណឹង​​ពី​ការ​រោទ៍​ដែល​បាន​ផ្អាក..."
 
-#: mainwindow.cpp:528
+#: mainwindow.cpp:537
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Show Archived Alarms"
@@ -4279,7 +4279,7 @@ msgctxt "@action"
 msgid "Show Archived Alarms"
 msgstr "បង្ហាញ​ការ​ជូនដំណឹង​ដែល​ដាក់​ក្នុង​ប័ណ្ណសារ"
 
-#: mainwindow.cpp:533
+#: mainwindow.cpp:542
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Show in System &Tray"
@@ -4287,7 +4287,7 @@ msgctxt "@action"
 msgid "Show in System Tray"
 msgstr "បង្ហាញ​ក្នុង​ថាស​ប្រព័ន្ធ"
 
-#: mainwindow.cpp:537
+#: mainwindow.cpp:546
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Show &Calendars"
@@ -4295,13 +4295,13 @@ msgctxt "@action"
 msgid "Show Calendars"
 msgstr "បង្ហាញ​ប្រតិទិន"
 
-#: mainwindow.cpp:541
+#: mainwindow.cpp:550
 #, kde-format
 msgctxt "@action"
 msgid "Show Date Selector"
 msgstr ""
 
-#: mainwindow.cpp:554
+#: mainwindow.cpp:563
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Import &Alarms..."
@@ -4309,7 +4309,7 @@ msgctxt "@action"
 msgid "Import Alarms..."
 msgstr "នាំចូល​ការ​ជូនដំណឹង..."
 
-#: mainwindow.cpp:560
+#: mainwindow.cpp:569
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Import &Birthdays..."
@@ -4317,7 +4317,7 @@ msgctxt "@action"
 msgid "Import Birthdays..."
 msgstr "នាំចូល​ថ្ងៃ​កំណើត..."
 
-#: mainwindow.cpp:565
+#: mainwindow.cpp:574
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "E&xport Selected Alarms..."
@@ -4325,7 +4325,7 @@ msgctxt "@action"
 msgid "Export Selected Alarms..."
 msgstr "នាំចេញ​ការ​ជូន​ដំណឹង​ដែល​បាន​ជ្រើស..."
 
-#: mainwindow.cpp:569 resourceselector.cpp:320
+#: mainwindow.cpp:578 resourceselector.cpp:320
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "E&xport..."
@@ -4333,7 +4333,7 @@ msgctxt "@action"
 msgid "Export..."
 msgstr "នាំចេញ..."
 
-#: mainwindow.cpp:573
+#: mainwindow.cpp:582
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "&Refresh Alarms"
@@ -4341,27 +4341,27 @@ msgctxt "@action"
 msgid "Refresh Alarms"
 msgstr "ធ្វើ​ឲ្យ​ការជូនដំណឹង​ស្រស់"
 
-#: mainwindow.cpp:820
+#: mainwindow.cpp:829
 #, kde-format
 msgctxt "@info"
 msgid "Do you really want to delete the selected alarm?"
 msgid_plural "Do you really want to delete the %1 selected alarms?"
 msgstr[0] "តើ​អ្នក​ពិត​ជា​ចង់​លុប​ការ​ជូនដំណឹង​​ដែល​បាន​ជ្រើស %1 ​ឬ ?"
 
-#: mainwindow.cpp:822
+#: mainwindow.cpp:831
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Alarm"
 msgid_plural "Delete Alarms"
 msgstr[0] "លុប​កា​រជូន​ដំណឹង"
 
-#: mainwindow.cpp:823 recurrenceedit.cpp:318 templatedlg.cpp:93
+#: mainwindow.cpp:832 recurrenceedit.cpp:318 templatedlg.cpp:93
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete"
 msgstr "លុប"
 
-#: mainwindow.cpp:910
+#: mainwindow.cpp:919
 #, fuzzy, kde-format
 #| msgctxt "@item:inlistbox"
 #| msgid "Display Alarm"
@@ -4369,7 +4369,7 @@ msgctxt "@title:window"
 msgid "Skip Alarm"
 msgstr "បង្ហាញ​ការ​ជូនដំណឹង"
 
-#: mainwindow.cpp:911
+#: mainwindow.cpp:920
 #, fuzzy, kde-format
 #| msgctxt "@option:radio"
 #| msgid "Number of repetitions:"
@@ -4377,79 +4377,79 @@ msgctxt "@label:textbox"
 msgid "Number of activations to skip:"
 msgstr "ចំនួន​ការ​ធ្វើ​ឡើងវិញ ៖"
 
-#: mainwindow.cpp:942
+#: mainwindow.cpp:955
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide Archived Alarms"
 msgstr "លាក់​ការ​ជូនដំណឹង​ដែល​ដាក់​ក្នុង​ប័ណ្ណសារ"
 
-#: mainwindow.cpp:943
+#: mainwindow.cpp:956
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show Archived Alarms"
 msgstr "បង្ហាញ​ការ​ជូនដំណឹង​ដែល​ដាក់​ក្នុង​ប័ណ្ណសារ"
 
-#: mainwindow.cpp:1019
+#: mainwindow.cpp:1036
 #, kde-format
 msgctxt "@info"
 msgid "Import birthdays"
 msgstr "នាំចូល​ថ្ងៃ​កំណើត"
 
-#: mainwindow.cpp:1271
+#: mainwindow.cpp:1296
 #, kde-format
 msgctxt "@action Undo/Redo [action]"
 msgid "%1 %2"
 msgstr "%1 %2"
 
-#: mainwindow.cpp:1272
+#: mainwindow.cpp:1297
 #, kde-format
 msgctxt "@action Undo [action]: message"
 msgid "%1 %2: %3"
 msgstr "%1 %2 ៖ %3"
 
-#: mainwindow.cpp:1338
+#: mainwindow.cpp:1363
 #, kde-format
 msgid ""
 "<qt>This will hide the menu bar completely. You can show it again by typing "
 "%1.</qt>"
 msgstr ""
 
-#: mainwindow.cpp:1340
+#: mainwindow.cpp:1365
 #, kde-format
 msgid "Hide menu bar"
 msgstr ""
 
-#: mainwindow.cpp:1579
+#: mainwindow.cpp:1604
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Display Alarm"
 msgstr "បង្ហាញ​ការ​ជូនដំណឹង"
 
-#: mainwindow.cpp:1581
+#: mainwindow.cpp:1606
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Email Alarm"
 msgstr "ការ​ជូនដំណឹង​អ៊ីមែល"
 
-#: mainwindow.cpp:1583
+#: mainwindow.cpp:1608
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Command Alarm"
 msgstr "ការ​ជូនដំណឹង​ពាក្យ​បញ្ជា"
 
-#: mainwindow.cpp:1585
+#: mainwindow.cpp:1610
 #, kde-format
 msgctxt "@title:window"
 msgid "Alarm Type"
 msgstr "ប្រភេទ​ការ​ជូនដំណឹង"
 
-#: mainwindow.cpp:1586
+#: mainwindow.cpp:1611
 #, kde-format
 msgctxt "@info"
 msgid "Choose alarm type to create:"
 msgstr "ជ្រើស​ប្រភេទ​ការ​ជូនដំណឹង​ដែលត្រូវ​បង្កើត ៖"
 
-#: mainwindow.cpp:1720
+#: mainwindow.cpp:1745
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Enable"
@@ -4457,20 +4457,20 @@ msgctxt "@action"
 msgid "Enable"
 msgstr "បើក"
 
-#: mainwindow.cpp:1720
+#: mainwindow.cpp:1745
 #, fuzzy, kde-format
 #| msgid "Disabled"
 msgctxt "@action"
 msgid "Disable"
 msgstr "បិទ​"
 
-#: mainwindow.cpp:1779
+#: mainwindow.cpp:1804
 #, kde-format
 msgctxt "@action"
 msgid "Skip..."
 msgstr ""
 
-#: mainwindow.cpp:1779
+#: mainwindow.cpp:1804
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Cancel if late"
@@ -8737,19 +8737,19 @@ msgctxt "@info"
 msgid "Reactivate multiple alarms"
 msgstr "ធ្វើ​ឲ្យ​ការ​ជូនដំណឹង​ច្រើន​សកម្ម​ឡើងវិញ"
 
-#: wakedlg.cpp:40
+#: wakedlg.cpp:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Wake From Suspend"
 msgstr "ជូនដំណឹង​ពី​ការ​រោទ៍​ដែល​បាន​ផ្អាក"
 
-#: wakedlg.cpp:146
+#: wakedlg.cpp:147
 #, kde-format
 msgctxt "@info"
 msgid "Cannot schedule wakeup time for a date-only alarm"
 msgstr "មិន​អាច​កំណត់​ពេល​ជូនដំណឹង​អំពី​ការ​រោទ៍​តាម​តែ​កាលបរិច្ឆេទ​បាន​ទេ"
 
-#: wakedlg.cpp:150
+#: wakedlg.cpp:151
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info"
 #| msgid ""

@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kalarm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 01:06+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2026-09-02 07:15+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -363,19 +363,19 @@ msgstr "Program za zagon"
 msgid "Command line arguments to pass to application"
 msgstr "Argumenti ukazne vrstice za prenos v program"
 
-#: birthdaydlg.cpp:51
+#: birthdaydlg.cpp:52
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Birthdays From KAddressBook"
 msgstr "Uvozi rojstne dneve iz KAddressBook-a"
 
-#: birthdaydlg.cpp:65 editdlg.cpp:246
+#: birthdaydlg.cpp:66 editdlg.cpp:246
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Alarm name:"
 msgstr "Ime alarma:"
 
-#: birthdaydlg.cpp:70 editdlg.cpp:254
+#: birthdaydlg.cpp:71 editdlg.cpp:254
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -385,25 +385,25 @@ msgstr ""
 "Vnesite ime, ki vam bo pomagalo prepoznati ta alarm. Ime ni obvezno in ni "
 "nujno unikatno."
 
-#: birthdaydlg.cpp:77
+#: birthdaydlg.cpp:78
 #, kde-format
 msgctxt "@info"
 msgid "Birthday: "
 msgstr "Rojstni dan: "
 
-#: birthdaydlg.cpp:80
+#: birthdaydlg.cpp:81
 #, kde-format
 msgctxt "@title:group"
 msgid "Alarm Text"
 msgstr "Besedilo alarma"
 
-#: birthdaydlg.cpp:83 prefdlg.cpp:2024
+#: birthdaydlg.cpp:84 prefdlg.cpp:2024
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Prefix:"
 msgstr "Predpona:"
 
-#: birthdaydlg.cpp:90
+#: birthdaydlg.cpp:91
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -413,13 +413,13 @@ msgstr ""
 "Vnesite besedilo, ki se naj pojavi pred imenom osebe v sporočilu alarma, "
 "vključno s presledki na koncu."
 
-#: birthdaydlg.cpp:94
+#: birthdaydlg.cpp:95
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Suffix:"
 msgstr "Pripona:"
 
-#: birthdaydlg.cpp:101
+#: birthdaydlg.cpp:102
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -429,13 +429,13 @@ msgstr ""
 "Vnesite besedilo, ki se naj pojavi za imenom osebe v sporočilu alarma, "
 "vključno s presledki na začetku."
 
-#: birthdaydlg.cpp:105
+#: birthdaydlg.cpp:106
 #, kde-format
 msgctxt "@title:group"
 msgid "Select Birthdays"
 msgstr "Izberite rojstne dneve"
 
-#: birthdaydlg.cpp:135
+#: birthdaydlg.cpp:136
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -451,19 +451,19 @@ msgstr ""
 "rojstnih dni lahko izberete tako, da z miško povlečete po seznamu ali pa da "
 "ob kliku z miško držite pritisnjeno tipko Ctrl ali Shift.</para>"
 
-#: birthdaydlg.cpp:141
+#: birthdaydlg.cpp:142
 #, kde-format
 msgctxt "@title:group"
 msgid "Alarm Configuration"
 msgstr "Nastavitve alarma"
 
-#: birthdaydlg.cpp:161
+#: birthdaydlg.cpp:162
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Check to display a reminder in advance of or after the birthday."
 msgstr "Označite, da se bo pred ali po rojstnem dnevu prikazal opomnik."
 
-#: birthdaydlg.cpp:162
+#: birthdaydlg.cpp:163
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -474,20 +474,20 @@ msgstr ""
 "Vnesite število dni pred ali po vsakem rojstnem dnevu, ko se naj prikaže "
 "opomnik. To je dodatek k alarmu, ki se prikaže na rojstni dan."
 
-#: birthdaydlg.cpp:164
+#: birthdaydlg.cpp:165
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select whether the reminder should be triggered before or after the birthday."
 msgstr "Izberite, ali naj se opomnik prikaže pred ali po rojstnem dnevu."
 
-#: birthdaydlg.cpp:197 recurrenceedit.cpp:142
+#: birthdaydlg.cpp:198 recurrenceedit.cpp:142
 #, kde-format
 msgctxt "@action:button"
 msgid "Sub-Repetition"
 msgstr "Pod-ponavljanje"
 
-#: birthdaydlg.cpp:199
+#: birthdaydlg.cpp:200
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Set up an additional alarm repetition"
@@ -3308,135 +3308,135 @@ msgctxt "@title:window"
 msgid "Choose Alarm Font & Color"
 msgstr "Izberite pisavo in barvo alarma"
 
-#: functions.cpp:147
+#: functions.cpp:148
 #, kde-format
 msgctxt "@action"
 msgid "Stop Play"
 msgstr "Zaustavi predvajanje"
 
-#: functions.cpp:197
+#: functions.cpp:198
 #, kde-format
 msgctxt "@action"
 msgid "Enable Alarms"
 msgstr "Omogoči alarme"
 
-#: functions.cpp:223
+#: functions.cpp:224
 #, kde-format
 msgctxt "@action"
 msgid "Spread Windows"
 msgstr "Razpostavi okna"
 
-#: functions.cpp:948
+#: functions.cpp:949
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Calendar Files"
 msgstr "Uvozi koledarske datoteke"
 
-#: functions.cpp:1009
+#: functions.cpp:1010
 #, kde-format
 msgctxt "@item:inlistbox File type selection filter"
 msgid "Calendar Files"
 msgstr "Koledarske datoteke"
 
-#: functions.cpp:1010
+#: functions.cpp:1011
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Export Calendar"
 msgstr "Izberite koledar za izvoz"
 
-#: functions.cpp:1035
+#: functions.cpp:1036
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Error loading calendar to append to:<nl/><filename>%1</filename>"
 msgstr ""
 "Napaka med nalaganjem koledarja za dodajanje:<nl/><filename>%1</filename>"
 
-#: functions.cpp:1074
+#: functions.cpp:1075
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Failed to save new calendar to:<nl/><filename>%1</filename>"
 msgstr "Novega koledarja ni bilo moč shraniti v:<nl/><filename>%1</filename>"
 
-#: functions.cpp:1095
+#: functions.cpp:1096
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot upload new calendar to:<nl/><filename>%1</filename>"
 msgstr "Novega koledarja ni bilo moč poslati v:<nl/><filename>%1</filename>"
 
-#: functions.cpp:1114
+#: functions.cpp:1115
 #, kde-format
 msgctxt "@info"
 msgid "Unable to show alarms in KOrganizer"
 msgstr "Ni mogoče pokazati alarmov v KOrganizer-ju"
 
-#: functions.cpp:1115
+#: functions.cpp:1116
 #, kde-format
 msgctxt "@info"
 msgid "Unable to show alarm in KOrganizer"
 msgstr "Ni mogoče pokazati alarma v KOrganizer-ju"
 
-#: functions.cpp:1118
+#: functions.cpp:1119
 #, kde-format
 msgctxt "@info"
 msgid "Unable to update alarm in KOrganizer"
 msgstr "Ni mogoče posodobiti alarma v KOrganizer-ju"
 
-#: functions.cpp:1121
+#: functions.cpp:1122
 #, kde-format
 msgctxt "@info"
 msgid "Unable to delete alarms from KOrganizer"
 msgstr "Ni mogoče izbrisati alarmov iz KOrganizer-ja"
 
-#: functions.cpp:1122
+#: functions.cpp:1123
 #, kde-format
 msgctxt "@info"
 msgid "Unable to delete alarm from KOrganizer"
 msgstr "Ni mogoče izbrisati alarma iz KOrganizer-ja"
 
-#: functions.cpp:1132
+#: functions.cpp:1133
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1</para><para>(Could not start KOrganizer)</para>"
 msgstr "<para>%1</para><para>(KOrganizer-ja ni bilo mogoče zagnati)</para>"
 
-#: functions.cpp:1135
+#: functions.cpp:1136
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1</para><para>(KOrganizer not fully started)</para>"
 msgstr "<para>%1</para><para>(KOrganizer se ni v celoti zagnal)</para>"
 
-#: functions.cpp:1138
+#: functions.cpp:1139
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1</para><para>(Error communicating with KOrganizer)</para>"
 msgstr "<para>%1</para><para>(napak sporazumevanja s KOrganizerjem)</para>"
 
-#: functions.cpp:1388
+#: functions.cpp:1397
 #, kde-format
 msgctxt "info"
 msgid "The scheduled Wake from Suspend has been cancelled."
 msgstr "Planirano zbujanje iz pripravljenosti je bilo preklicano."
 
-#: functions.cpp:1422
+#: functions.cpp:1431
 #, kde-format
 msgctxt "@info"
 msgid "Error obtaining authorization (%1)"
 msgstr "Napaka pridobivanja pooblastitve (%1)"
 
-#: functions.cpp:1471
+#: functions.cpp:1480
 #, kde-format
 msgctxt "@info"
 msgid "You must enable a template calendar to save the template in"
 msgstr "Omogočiti morate koledar, v katerega se bodo shranjevale predloge"
 
-#: functions.cpp:1695
+#: functions.cpp:1704
 #, kde-kuit-format
 msgctxt "@info Please set the 'From' email address..."
 msgid "<para>%1</para><para>Please set it in the Configuration dialog.</para>"
 msgstr ""
 "<para>%1</para><para>Nastavite ga v pogovornem oknu z nastavitvami.</para>"
 
-#: functions.cpp:1699
+#: functions.cpp:1708
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3446,67 +3446,67 @@ msgstr ""
 "<para>Alarmi so trenutno onemogočeni.</para> <para>Ali želite sedaj "
 "omogočiti alarme?</para>"
 
-#: functions.cpp:1700
+#: functions.cpp:1709
 #, kde-format
 msgctxt "@action:button"
 msgid "Enable"
 msgstr "Omogoči"
 
-#: functions.cpp:1700
+#: functions.cpp:1709
 #, kde-format
 msgctxt "@action:button"
 msgid "Keep Disabled"
 msgstr "Ohrani onemogočeno"
 
-#: functions.cpp:2070
+#: functions.cpp:2087
 #, kde-format
 msgctxt "@info"
 msgid "Error saving alarms"
 msgstr "Napaka med shranjevanjem alarmov"
 
-#: functions.cpp:2071
+#: functions.cpp:2088
 #, kde-format
 msgctxt "@info"
 msgid "Error saving alarm"
 msgstr "Napaka med shranjevanjem alarma"
 
-#: functions.cpp:2074
+#: functions.cpp:2091
 #, kde-format
 msgctxt "@info"
 msgid "Error deleting alarms"
 msgstr "Napaka med brisanjem alarmov"
 
-#: functions.cpp:2075
+#: functions.cpp:2092
 #, kde-format
 msgctxt "@info"
 msgid "Error deleting alarm"
 msgstr "Napaka med brisanjem alarma"
 
-#: functions.cpp:2078
+#: functions.cpp:2095
 #, kde-format
 msgctxt "@info"
 msgid "Error saving reactivated alarms"
 msgstr "Napaka med shranjevanjem znova omogočenih alarmov"
 
-#: functions.cpp:2079
+#: functions.cpp:2096
 #, kde-format
 msgctxt "@info"
 msgid "Error saving reactivated alarm"
 msgstr "Napaka med shranjevanjem znova omogočenega alarma"
 
-#: functions.cpp:2082
+#: functions.cpp:2099
 #, kde-format
 msgctxt "@info"
 msgid "Error saving alarm templates"
 msgstr "Napaka med shranjevanjem predlog alarmov"
 
-#: functions.cpp:2083
+#: functions.cpp:2100
 #, kde-format
 msgctxt "@info"
 msgid "Error saving alarm template"
 msgstr "Napaka med shranjevanjem predloge alarma"
 
-#: kalarmapp.cpp:831
+#: kalarmapp.cpp:832
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3515,7 +3515,7 @@ msgstr ""
 "V primeru, da končate, bodo alarmi onemogočeni (potem, ko bodo zaprta vsa "
 "okna s sporočili alarmov)."
 
-#: kalarmapp.cpp:841
+#: kalarmapp.cpp:842
 #, kde-format
 msgctxt "@info"
 msgid "Quitting will cancel the scheduled Wake from Suspend."
@@ -3523,25 +3523,25 @@ msgstr ""
 "V primeru, da končate, boste preklicali razporejeno zbujanje iz "
 "pripravljenosti."
 
-#: kalarmapp.cpp:1058
+#: kalarmapp.cpp:1059
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Cannot create alarm: No default calendar is defined"
 msgstr "Ni mogoče ustvariti alarma: Ni določen privzeti koledar"
 
-#: kalarmapp.cpp:1072
+#: kalarmapp.cpp:1073
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Error creating alarm"
 msgstr "Napaka pri ustvarjanju alarma"
 
-#: kalarmapp.cpp:1128
+#: kalarmapp.cpp:1129
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "%1: Event <resource>%2</resource> not found, or not unique"
 msgstr "%1: Dogodka <resource>%2</resource> ni moč najti ali pa ni edinstven"
 
-#: kalarmapp.cpp:1440
+#: kalarmapp.cpp:1445
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3554,14 +3554,14 @@ msgstr ""
 "<interface>Pogled | Pokaži koledarje</interface> da preverite ali spremenite "
 "stanja koledarjev."
 
-#: kalarmapp.cpp:1480
+#: kalarmapp.cpp:1485
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "%1: Event <resource>%2</resource> not found, or not editable"
 msgstr ""
 "%1: Dogodka <resource>%2</resource> ni moč najti ali pa ga ni moč urejati"
 
-#: kalarmapp.cpp:1508
+#: kalarmapp.cpp:1513
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3575,7 +3575,7 @@ msgstr ""
 "<interface>Pogled | Pokaži koledarje</interface> da preverite ali spremenite "
 "stanja koledarjev."
 
-#: kalarmapp.cpp:1516
+#: kalarmapp.cpp:1521
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3591,7 +3591,7 @@ msgstr ""
 "arhiviranih alarmov in preverite da je <interface> Uporabi kot privzet za "
 "arhivirane alarme</interface>."
 
-#: kalarmapp.cpp:2473
+#: kalarmapp.cpp:2478
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3601,19 +3601,19 @@ msgstr ""
 "Ni bilo mogoče izvesti ukaza\n"
 "(za ukazne alarme ni izbran noben terminal)"
 
-#: kalarmapp.cpp:2626
+#: kalarmapp.cpp:2631
 #, kde-format
 msgctxt "@info"
 msgid "Error creating temporary script file"
 msgstr "Napaka med ustvarjanjem začasne skriptne datoteke"
 
-#: kalarmapp.cpp:2722
+#: kalarmapp.cpp:2727
 #, kde-format
 msgctxt "@info"
 msgid "Pre-alarm action:"
 msgstr "Dejanje pred alarmom:"
 
-#: kalarmapp.cpp:2728
+#: kalarmapp.cpp:2733
 #, kde-format
 msgctxt "@info"
 msgid "Post-alarm action:"
@@ -4064,7 +4064,7 @@ msgstr "Osebni razporejevalnik alarmov, ukazov in e-pošte s strani KDE"
 msgid "Copyright © 2001-%1, David Jarvie"
 msgstr "Copyright © 2001-%1, David Jarvie"
 
-#: mainwindow.cpp:442
+#: mainwindow.cpp:451
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4074,115 +4074,115 @@ msgstr ""
 "Ni uspelo ustvariti menijev (mogoče <filename>%1</filename> manjka ali pa je "
 "okvarjen)"
 
-#: mainwindow.cpp:462
+#: mainwindow.cpp:471
 #, kde-format
 msgctxt "@action"
 msgid "Templates..."
 msgstr "Predloge …"
 
-#: mainwindow.cpp:466 templatedlg.cpp:74
+#: mainwindow.cpp:475 templatedlg.cpp:74
 #, kde-format
 msgctxt "@action"
 msgid "New"
 msgstr "Nova"
 
-#: mainwindow.cpp:472
+#: mainwindow.cpp:481
 #, kde-format
 msgctxt "@action"
 msgid "Create Template..."
 msgstr "Ustvari predlogo …"
 
-#: mainwindow.cpp:476
+#: mainwindow.cpp:485
 #, kde-format
 msgctxt "@action"
 msgid "Copy..."
 msgstr "Kopiraj …"
 
-#: mainwindow.cpp:481 resourceselector.cpp:302
+#: mainwindow.cpp:490 resourceselector.cpp:302
 #, kde-format
 msgctxt "@action"
 msgid "Edit..."
 msgstr "Uredi …"
 
-#: mainwindow.cpp:486
+#: mainwindow.cpp:495
 #, kde-format
 msgctxt "@action"
 msgid "Delete"
 msgstr "Izbriši"
 
-#: mainwindow.cpp:492
+#: mainwindow.cpp:501
 #, kde-format
 msgctxt "@action"
 msgid "Delete Without Confirmation"
 msgstr "Izbriši brez potrditve"
 
-#: mainwindow.cpp:497
+#: mainwindow.cpp:506
 #, kde-format
 msgctxt "@action"
 msgid "Reactivate"
 msgstr "Znova omogoči"
 
-#: mainwindow.cpp:516
+#: mainwindow.cpp:525
 #, kde-format
 msgctxt "@action"
 msgid "Wake From Suspend..."
 msgstr "Zbudi iz pripravljenosti …"
 
-#: mainwindow.cpp:528
+#: mainwindow.cpp:537
 #, kde-format
 msgctxt "@action"
 msgid "Show Archived Alarms"
 msgstr "Pokaži arhivirane alarme"
 
-#: mainwindow.cpp:533
+#: mainwindow.cpp:542
 #, kde-format
 msgctxt "@action"
 msgid "Show in System Tray"
 msgstr "Pokaži v sistemski vrstici"
 
-#: mainwindow.cpp:537
+#: mainwindow.cpp:546
 #, kde-format
 msgctxt "@action"
 msgid "Show Calendars"
 msgstr "Pokaži koledarje"
 
-#: mainwindow.cpp:541
+#: mainwindow.cpp:550
 #, kde-format
 msgctxt "@action"
 msgid "Show Date Selector"
 msgstr "Prikaži izbirnik datumov"
 
-#: mainwindow.cpp:554
+#: mainwindow.cpp:563
 #, kde-format
 msgctxt "@action"
 msgid "Import Alarms..."
 msgstr "Uvozi alarme …"
 
-#: mainwindow.cpp:560
+#: mainwindow.cpp:569
 #, kde-format
 msgctxt "@action"
 msgid "Import Birthdays..."
 msgstr "Uvozi rojstne dneve …"
 
-#: mainwindow.cpp:565
+#: mainwindow.cpp:574
 #, kde-format
 msgctxt "@action"
 msgid "Export Selected Alarms..."
 msgstr "Izvozi izbrane alarme …"
 
-#: mainwindow.cpp:569 resourceselector.cpp:320
+#: mainwindow.cpp:578 resourceselector.cpp:320
 #, kde-format
 msgctxt "@action"
 msgid "Export..."
 msgstr "Izvozi …"
 
-#: mainwindow.cpp:573
+#: mainwindow.cpp:582
 #, kde-format
 msgctxt "@action"
 msgid "Refresh Alarms"
 msgstr "Osveži alarme"
 
-#: mainwindow.cpp:820
+#: mainwindow.cpp:829
 #, kde-format
 msgctxt "@info"
 msgid "Do you really want to delete the selected alarm?"
@@ -4192,7 +4192,7 @@ msgstr[1] "Ali zares želite izbrisati %1 izbran alarm?"
 msgstr[2] "Ali zares želite izbrisati %1 izbrana alarma?"
 msgstr[3] "Ali zares želite izbrisati %1 izbrane alarme?"
 
-#: mainwindow.cpp:822
+#: mainwindow.cpp:831
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Alarm"
@@ -4202,55 +4202,55 @@ msgstr[1] "Izbriši alarm"
 msgstr[2] "Izbriši alarma"
 msgstr[3] "Izbriši alarme"
 
-#: mainwindow.cpp:823 recurrenceedit.cpp:318 templatedlg.cpp:93
+#: mainwindow.cpp:832 recurrenceedit.cpp:318 templatedlg.cpp:93
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete"
 msgstr "Izbriši"
 
-#: mainwindow.cpp:910
+#: mainwindow.cpp:919
 #, kde-format
 msgctxt "@title:window"
 msgid "Skip Alarm"
 msgstr "Preskoči alarm"
 
-#: mainwindow.cpp:911
+#: mainwindow.cpp:920
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Number of activations to skip:"
 msgstr "Število ponovitev za preskok:"
 
-#: mainwindow.cpp:942
+#: mainwindow.cpp:955
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide Archived Alarms"
 msgstr "Skrij arhivirane alarme"
 
-#: mainwindow.cpp:943
+#: mainwindow.cpp:956
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show Archived Alarms"
 msgstr "Pokaži arhivirane alarme"
 
-#: mainwindow.cpp:1019
+#: mainwindow.cpp:1036
 #, kde-format
 msgctxt "@info"
 msgid "Import birthdays"
 msgstr "Uvozi rojstne dneve"
 
-#: mainwindow.cpp:1271
+#: mainwindow.cpp:1296
 #, kde-format
 msgctxt "@action Undo/Redo [action]"
 msgid "%1 %2"
 msgstr "%1: %2"
 
-#: mainwindow.cpp:1272
+#: mainwindow.cpp:1297
 #, kde-format
 msgctxt "@action Undo [action]: message"
 msgid "%1 %2: %3"
 msgstr "%1 %2: %3"
 
-#: mainwindow.cpp:1338
+#: mainwindow.cpp:1363
 #, kde-format
 msgid ""
 "<qt>This will hide the menu bar completely. You can show it again by typing "
@@ -4259,60 +4259,60 @@ msgstr ""
 "<qt>To bo popolnoma skrilo letvico z menijem. Spet jo lahko pokažete, če "
 "vtipkate %1.</qt>"
 
-#: mainwindow.cpp:1340
+#: mainwindow.cpp:1365
 #, kde-format
 msgid "Hide menu bar"
 msgstr "Skrij letvico z menijem"
 
-#: mainwindow.cpp:1579
+#: mainwindow.cpp:1604
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Display Alarm"
 msgstr "Pokaži alarm"
 
-#: mainwindow.cpp:1581
+#: mainwindow.cpp:1606
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Email Alarm"
 msgstr "E-poštni alarm"
 
-#: mainwindow.cpp:1583
+#: mainwindow.cpp:1608
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Command Alarm"
 msgstr "Ukazni alarm"
 
-#: mainwindow.cpp:1585
+#: mainwindow.cpp:1610
 #, kde-format
 msgctxt "@title:window"
 msgid "Alarm Type"
 msgstr "Vrsta alarma"
 
-#: mainwindow.cpp:1586
+#: mainwindow.cpp:1611
 #, kde-format
 msgctxt "@info"
 msgid "Choose alarm type to create:"
 msgstr "Izberite vrsto alarma, ki bo ustvarjen:"
 
-#: mainwindow.cpp:1720
+#: mainwindow.cpp:1745
 #, kde-format
 msgctxt "@action"
 msgid "Enable"
 msgstr "Omogoči"
 
-#: mainwindow.cpp:1720
+#: mainwindow.cpp:1745
 #, kde-format
 msgctxt "@action"
 msgid "Disable"
 msgstr "Onemogoči"
 
-#: mainwindow.cpp:1779
+#: mainwindow.cpp:1804
 #, kde-format
 msgctxt "@action"
 msgid "Skip..."
 msgstr "Preskoči..."
 
-#: mainwindow.cpp:1779
+#: mainwindow.cpp:1804
 #, kde-format
 msgctxt "@action"
 msgid "Cancel skip"
@@ -8314,19 +8314,19 @@ msgctxt "@info"
 msgid "Reactivate multiple alarms"
 msgstr "Znova omogoči več alarmov"
 
-#: wakedlg.cpp:40
+#: wakedlg.cpp:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Wake From Suspend"
 msgstr "Zbudi iz pripravljenosti"
 
-#: wakedlg.cpp:146
+#: wakedlg.cpp:147
 #, kde-format
 msgctxt "@info"
 msgid "Cannot schedule wakeup time for a date-only alarm"
 msgstr "Časa zbujanja ni mogoče razporediti za datumski alarm"
 
-#: wakedlg.cpp:150
+#: wakedlg.cpp:151
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""

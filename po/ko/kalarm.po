@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kalarm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 01:06+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2026-10-04 23:22+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -347,19 +347,19 @@ msgstr "실행할 앱"
 msgid "Command line arguments to pass to application"
 msgstr "앱에 전달할 명령행 인자"
 
-#: birthdaydlg.cpp:51
+#: birthdaydlg.cpp:52
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Birthdays From KAddressBook"
 msgstr "KAddressBook에서 생일 가져오기"
 
-#: birthdaydlg.cpp:65 editdlg.cpp:246
+#: birthdaydlg.cpp:66 editdlg.cpp:246
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Alarm name:"
 msgstr "알람 이름:"
 
-#: birthdaydlg.cpp:70 editdlg.cpp:254
+#: birthdaydlg.cpp:71 editdlg.cpp:254
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -367,25 +367,25 @@ msgid ""
 "be unique."
 msgstr "알람을 식별할 이름을 입력하십시오. 선택 사항이며 중복되어도 됩니다."
 
-#: birthdaydlg.cpp:77
+#: birthdaydlg.cpp:78
 #, kde-format
 msgctxt "@info"
 msgid "Birthday: "
 msgstr "생일: "
 
-#: birthdaydlg.cpp:80
+#: birthdaydlg.cpp:81
 #, kde-format
 msgctxt "@title:group"
 msgid "Alarm Text"
 msgstr "알람 텍스트"
 
-#: birthdaydlg.cpp:83 prefdlg.cpp:2024
+#: birthdaydlg.cpp:84 prefdlg.cpp:2024
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Prefix:"
 msgstr "접두사:"
 
-#: birthdaydlg.cpp:90
+#: birthdaydlg.cpp:91
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -395,13 +395,13 @@ msgstr ""
 "알람 메시지의 사람 이름 앞에 표시할 접두사를 입력하십시오. 필요한 경우 문자"
 "열 뒤에 공백을 추가하십시오."
 
-#: birthdaydlg.cpp:94
+#: birthdaydlg.cpp:95
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Suffix:"
 msgstr "접미사:"
 
-#: birthdaydlg.cpp:101
+#: birthdaydlg.cpp:102
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -411,13 +411,13 @@ msgstr ""
 "알람 메시지의 사람 이름 뒤에 표시할 접미사를 입력하십시오. 필요한 경우 문자"
 "열 뒤에 공백을 추가하십시오."
 
-#: birthdaydlg.cpp:105
+#: birthdaydlg.cpp:106
 #, kde-format
 msgctxt "@title:group"
 msgid "Select Birthdays"
 msgstr "생일 선택"
 
-#: birthdaydlg.cpp:135
+#: birthdaydlg.cpp:136
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -433,19 +433,19 @@ msgstr ""
 "또는 Shift 키를 누르면서 마우스를 클릭해서 여러 생일을 동시에 선택할 수 있습"
 "니다.</para>"
 
-#: birthdaydlg.cpp:141
+#: birthdaydlg.cpp:142
 #, kde-format
 msgctxt "@title:group"
 msgid "Alarm Configuration"
 msgstr "알람 설정"
 
-#: birthdaydlg.cpp:161
+#: birthdaydlg.cpp:162
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Check to display a reminder in advance of or after the birthday."
 msgstr "이 옵션을 선택하면 생일 이전이나 이후에 미리 알림을 표시합니다."
 
-#: birthdaydlg.cpp:162
+#: birthdaydlg.cpp:163
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -456,20 +456,20 @@ msgstr ""
 "생일 미리 알림을 표시할 시간 간격을 일 단위로 입력하십시오. 생일에 표시되는 "
 "알람 외에 추가로 표시됩니다."
 
-#: birthdaydlg.cpp:164
+#: birthdaydlg.cpp:165
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select whether the reminder should be triggered before or after the birthday."
 msgstr "미리 알림을 생일 이전이나 이후에 트리거할지 여부입니다."
 
-#: birthdaydlg.cpp:197 recurrenceedit.cpp:142
+#: birthdaydlg.cpp:198 recurrenceedit.cpp:142
 #, kde-format
 msgctxt "@action:button"
 msgid "Sub-Repetition"
 msgstr "하위 반복"
 
-#: birthdaydlg.cpp:199
+#: birthdaydlg.cpp:200
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Set up an additional alarm repetition"
@@ -3253,133 +3253,133 @@ msgctxt "@title:window"
 msgid "Choose Alarm Font & Color"
 msgstr "알람 글꼴과 색상 선택"
 
-#: functions.cpp:147
+#: functions.cpp:148
 #, kde-format
 msgctxt "@action"
 msgid "Stop Play"
 msgstr "재생 정지"
 
-#: functions.cpp:197
+#: functions.cpp:198
 #, kde-format
 msgctxt "@action"
 msgid "Enable Alarms"
 msgstr "알람 활성화"
 
-#: functions.cpp:223
+#: functions.cpp:224
 #, kde-format
 msgctxt "@action"
 msgid "Spread Windows"
 msgstr "창 펼치기"
 
-#: functions.cpp:948
+#: functions.cpp:949
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Calendar Files"
 msgstr "캘린더 파일 가져오기"
 
-#: functions.cpp:1009
+#: functions.cpp:1010
 #, kde-format
 msgctxt "@item:inlistbox File type selection filter"
 msgid "Calendar Files"
 msgstr "캘린더 파일"
 
-#: functions.cpp:1010
+#: functions.cpp:1011
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Export Calendar"
 msgstr "내보낼 캘린더 선택"
 
-#: functions.cpp:1035
+#: functions.cpp:1036
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Error loading calendar to append to:<nl/><filename>%1</filename>"
 msgstr "덧붙일 캘린더 불러오기 오류:<nl/><filename>%1</filename>"
 
-#: functions.cpp:1074
+#: functions.cpp:1075
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Failed to save new calendar to:<nl/><filename>%1</filename>"
 msgstr "다음으로 새 캘린더를 저장할 수 없음:<nl/><filename>%1</filename>"
 
-#: functions.cpp:1095
+#: functions.cpp:1096
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot upload new calendar to:<nl/><filename>%1</filename>"
 msgstr "새 캘린더를 다음으로 업로드할 수 없음:<nl/><filename>%1</filename>"
 
-#: functions.cpp:1114
+#: functions.cpp:1115
 #, kde-format
 msgctxt "@info"
 msgid "Unable to show alarms in KOrganizer"
 msgstr "KOrganizer에 알람을 표시할 수 없음"
 
-#: functions.cpp:1115
+#: functions.cpp:1116
 #, kde-format
 msgctxt "@info"
 msgid "Unable to show alarm in KOrganizer"
 msgstr "KOrganizer에 알람을 표시할 수 없음"
 
-#: functions.cpp:1118
+#: functions.cpp:1119
 #, kde-format
 msgctxt "@info"
 msgid "Unable to update alarm in KOrganizer"
 msgstr "KOrganizer에서 알람을 업데이트할 수 없음"
 
-#: functions.cpp:1121
+#: functions.cpp:1122
 #, kde-format
 msgctxt "@info"
 msgid "Unable to delete alarms from KOrganizer"
 msgstr "KOrganizer에서 알람을 삭제할 수 없음"
 
-#: functions.cpp:1122
+#: functions.cpp:1123
 #, kde-format
 msgctxt "@info"
 msgid "Unable to delete alarm from KOrganizer"
 msgstr "KOrganizer에서 알람을 삭제할 수 없음"
 
-#: functions.cpp:1132
+#: functions.cpp:1133
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1</para><para>(Could not start KOrganizer)</para>"
 msgstr "<para>%1</para><para>(KOrganizer를 시작할 수 없음)</para>"
 
-#: functions.cpp:1135
+#: functions.cpp:1136
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1</para><para>(KOrganizer not fully started)</para>"
 msgstr "<para>%1</para><para>(KOrganizer가 완전히 시작되지 않았음)</para>"
 
-#: functions.cpp:1138
+#: functions.cpp:1139
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1</para><para>(Error communicating with KOrganizer)</para>"
 msgstr "<para>%1</para><para>(KOrganizer와 통신 오류)</para>"
 
-#: functions.cpp:1388
+#: functions.cpp:1397
 #, kde-format
 msgctxt "info"
 msgid "The scheduled Wake from Suspend has been cancelled."
 msgstr "예정된 절전 모드에서 깨우기가 취소되었습니다."
 
-#: functions.cpp:1422
+#: functions.cpp:1431
 #, kde-format
 msgctxt "@info"
 msgid "Error obtaining authorization (%1)"
 msgstr "승인 중 오류 발생(%1)"
 
-#: functions.cpp:1471
+#: functions.cpp:1480
 #, kde-format
 msgctxt "@info"
 msgid "You must enable a template calendar to save the template in"
 msgstr "템플릿을 저장할 템플릿 캘린더를 활성화해야 함"
 
-#: functions.cpp:1695
+#: functions.cpp:1704
 #, kde-kuit-format
 msgctxt "@info Please set the 'From' email address..."
 msgid "<para>%1</para><para>Please set it in the Configuration dialog.</para>"
 msgstr "<para>%1</para><para>설정 대화 상자에서 설정하십시오.</para>"
 
-#: functions.cpp:1699
+#: functions.cpp:1708
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3389,98 +3389,98 @@ msgstr ""
 "<para>알람이 비활성화되어 있습니다.</para><para>알람을 활성화하시겠습니까?</"
 "para>"
 
-#: functions.cpp:1700
+#: functions.cpp:1709
 #, kde-format
 msgctxt "@action:button"
 msgid "Enable"
 msgstr "활성화"
 
-#: functions.cpp:1700
+#: functions.cpp:1709
 #, kde-format
 msgctxt "@action:button"
 msgid "Keep Disabled"
 msgstr "비활성화 유지"
 
-#: functions.cpp:2070
+#: functions.cpp:2087
 #, kde-format
 msgctxt "@info"
 msgid "Error saving alarms"
 msgstr "알람 저장 오류"
 
-#: functions.cpp:2071
+#: functions.cpp:2088
 #, kde-format
 msgctxt "@info"
 msgid "Error saving alarm"
 msgstr "알람 저장 오류"
 
-#: functions.cpp:2074
+#: functions.cpp:2091
 #, kde-format
 msgctxt "@info"
 msgid "Error deleting alarms"
 msgstr "알람 삭제 오류"
 
-#: functions.cpp:2075
+#: functions.cpp:2092
 #, kde-format
 msgctxt "@info"
 msgid "Error deleting alarm"
 msgstr "알람 삭제 오류"
 
-#: functions.cpp:2078
+#: functions.cpp:2095
 #, kde-format
 msgctxt "@info"
 msgid "Error saving reactivated alarms"
 msgstr "다시 활성화된 알람 저장 오류"
 
-#: functions.cpp:2079
+#: functions.cpp:2096
 #, kde-format
 msgctxt "@info"
 msgid "Error saving reactivated alarm"
 msgstr "다시 활성화된 알람 저장 오류"
 
-#: functions.cpp:2082
+#: functions.cpp:2099
 #, kde-format
 msgctxt "@info"
 msgid "Error saving alarm templates"
 msgstr "알람 템플릿 저장 오류"
 
-#: functions.cpp:2083
+#: functions.cpp:2100
 #, kde-format
 msgctxt "@info"
 msgid "Error saving alarm template"
 msgstr "알람 템플릿 저장 오류"
 
-#: kalarmapp.cpp:831
+#: kalarmapp.cpp:832
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Quitting will disable alarms (once any alarm message windows are closed)."
 msgstr "끝내면 모든 알람 메시지 창이 닫힌 이후 알람이 비활성화됩니다."
 
-#: kalarmapp.cpp:841
+#: kalarmapp.cpp:842
 #, kde-format
 msgctxt "@info"
 msgid "Quitting will cancel the scheduled Wake from Suspend."
 msgstr "끝내면 예약된 절전 모드에서 깨우기가 취소됩니다."
 
-#: kalarmapp.cpp:1058
+#: kalarmapp.cpp:1059
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Cannot create alarm: No default calendar is defined"
 msgstr "알람을 만들 수 없음: 기본 캘린더가 정의되지 않았음"
 
-#: kalarmapp.cpp:1072
+#: kalarmapp.cpp:1073
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Error creating alarm"
 msgstr "알람 생성 오류"
 
-#: kalarmapp.cpp:1128
+#: kalarmapp.cpp:1129
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "%1: Event <resource>%2</resource> not found, or not unique"
 msgstr "%1: 이벤트 <resource>%2</resource>을(를) 찾을 수 없거나 유일하지 않음"
 
-#: kalarmapp.cpp:1440
+#: kalarmapp.cpp:1445
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3492,13 +3492,13 @@ msgstr ""
 "없습니다.<nl/><nl/>문제점을 수정하려면 <interface>보기 | 캘린더 표시</"
 "interface> 메뉴에서 캘린더 상태를 확인하거나 변경하십시오."
 
-#: kalarmapp.cpp:1480
+#: kalarmapp.cpp:1485
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "%1: Event <resource>%2</resource> not found, or not editable"
 msgstr "%1: 이벤트 <resource>%2</resource>을(를) 찾을 수 없거나 편집할 수 없음"
 
-#: kalarmapp.cpp:1508
+#: kalarmapp.cpp:1513
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3511,7 +3511,7 @@ msgstr ""
 "서 보관할 수 없습니다.<nl/><nl/>문제점을 수정하려면 <interface>보기 | 캘린더 "
 "표시</interface> 메뉴에서 캘린더 상태를 확인하거나 변경하십시오."
 
-#: kalarmapp.cpp:1516
+#: kalarmapp.cpp:1521
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3526,7 +3526,7 @@ msgstr ""
 "interface> 메뉴에서 보관된 알람 캘린더를 선택한 다음 <interface>보관된 알람"
 "의 기본값으로 사용</interface>을 선택하십시오."
 
-#: kalarmapp.cpp:2473
+#: kalarmapp.cpp:2478
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3536,19 +3536,19 @@ msgstr ""
 "명령을 실행할 수 없음\n"
 "(명령 알람에 대해 선택된 터미널 없음)"
 
-#: kalarmapp.cpp:2626
+#: kalarmapp.cpp:2631
 #, kde-format
 msgctxt "@info"
 msgid "Error creating temporary script file"
 msgstr "임시 스크립트 알람을 만드는 중 오류 발생"
 
-#: kalarmapp.cpp:2722
+#: kalarmapp.cpp:2727
 #, kde-format
 msgctxt "@info"
 msgid "Pre-alarm action:"
 msgstr "알람 이전 동작:"
 
-#: kalarmapp.cpp:2728
+#: kalarmapp.cpp:2733
 #, kde-format
 msgctxt "@info"
 msgid "Post-alarm action:"
@@ -3978,7 +3978,7 @@ msgstr "KDE의 개인 알람 메시지, 명령, 이메일 스케줄러"
 msgid "Copyright © 2001-%1, David Jarvie"
 msgstr "Copyright © 2001-%1, David Jarvie"
 
-#: mainwindow.cpp:442
+#: mainwindow.cpp:451
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3988,177 +3988,177 @@ msgstr ""
 "메뉴를 생성할 수 없음(<filename>%1</filename>이(가) 빠졌거나 잘못되었을 수 있"
 "음)"
 
-#: mainwindow.cpp:462
+#: mainwindow.cpp:471
 #, kde-format
 msgctxt "@action"
 msgid "Templates..."
 msgstr "템플릿..."
 
-#: mainwindow.cpp:466 templatedlg.cpp:74
+#: mainwindow.cpp:475 templatedlg.cpp:74
 #, kde-format
 msgctxt "@action"
 msgid "New"
 msgstr "새로 만들기"
 
-#: mainwindow.cpp:472
+#: mainwindow.cpp:481
 #, kde-format
 msgctxt "@action"
 msgid "Create Template..."
 msgstr "템플릿 만들기..."
 
-#: mainwindow.cpp:476
+#: mainwindow.cpp:485
 #, kde-format
 msgctxt "@action"
 msgid "Copy..."
 msgstr "복사..."
 
-#: mainwindow.cpp:481 resourceselector.cpp:302
+#: mainwindow.cpp:490 resourceselector.cpp:302
 #, kde-format
 msgctxt "@action"
 msgid "Edit..."
 msgstr "편집..."
 
-#: mainwindow.cpp:486
+#: mainwindow.cpp:495
 #, kde-format
 msgctxt "@action"
 msgid "Delete"
 msgstr "삭제"
 
-#: mainwindow.cpp:492
+#: mainwindow.cpp:501
 #, kde-format
 msgctxt "@action"
 msgid "Delete Without Confirmation"
 msgstr "확인하지 않고 삭제"
 
-#: mainwindow.cpp:497
+#: mainwindow.cpp:506
 #, kde-format
 msgctxt "@action"
 msgid "Reactivate"
 msgstr "재활성화"
 
-#: mainwindow.cpp:516
+#: mainwindow.cpp:525
 #, kde-format
 msgctxt "@action"
 msgid "Wake From Suspend..."
 msgstr "절전 모드에서 깨우기..."
 
-#: mainwindow.cpp:528
+#: mainwindow.cpp:537
 #, kde-format
 msgctxt "@action"
 msgid "Show Archived Alarms"
 msgstr "보관된 알람 표시"
 
-#: mainwindow.cpp:533
+#: mainwindow.cpp:542
 #, kde-format
 msgctxt "@action"
 msgid "Show in System Tray"
 msgstr "시스템 트레이에 표시"
 
-#: mainwindow.cpp:537
+#: mainwindow.cpp:546
 #, kde-format
 msgctxt "@action"
 msgid "Show Calendars"
 msgstr "달력 표시"
 
-#: mainwindow.cpp:541
+#: mainwindow.cpp:550
 #, kde-format
 msgctxt "@action"
 msgid "Show Date Selector"
 msgstr "날짜 선택기 표시"
 
-#: mainwindow.cpp:554
+#: mainwindow.cpp:563
 #, kde-format
 msgctxt "@action"
 msgid "Import Alarms..."
 msgstr "알람 가져오기..."
 
-#: mainwindow.cpp:560
+#: mainwindow.cpp:569
 #, kde-format
 msgctxt "@action"
 msgid "Import Birthdays..."
 msgstr "생일 가져오기..."
 
-#: mainwindow.cpp:565
+#: mainwindow.cpp:574
 #, kde-format
 msgctxt "@action"
 msgid "Export Selected Alarms..."
 msgstr "선택한 알람 내보내기..."
 
-#: mainwindow.cpp:569 resourceselector.cpp:320
+#: mainwindow.cpp:578 resourceselector.cpp:320
 #, kde-format
 msgctxt "@action"
 msgid "Export..."
 msgstr "내보내기..."
 
-#: mainwindow.cpp:573
+#: mainwindow.cpp:582
 #, kde-format
 msgctxt "@action"
 msgid "Refresh Alarms"
 msgstr "알람 새로 고침"
 
-#: mainwindow.cpp:820
+#: mainwindow.cpp:829
 #, kde-format
 msgctxt "@info"
 msgid "Do you really want to delete the selected alarm?"
 msgid_plural "Do you really want to delete the %1 selected alarms?"
 msgstr[0] "선택한 알람 %1개를 삭제하시겠습니까?"
 
-#: mainwindow.cpp:822
+#: mainwindow.cpp:831
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Alarm"
 msgid_plural "Delete Alarms"
 msgstr[0] "알람 삭제"
 
-#: mainwindow.cpp:823 recurrenceedit.cpp:318 templatedlg.cpp:93
+#: mainwindow.cpp:832 recurrenceedit.cpp:318 templatedlg.cpp:93
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete"
 msgstr "삭제"
 
-#: mainwindow.cpp:910
+#: mainwindow.cpp:919
 #, kde-format
 msgctxt "@title:window"
 msgid "Skip Alarm"
 msgstr "알람 건너뛰기"
 
-#: mainwindow.cpp:911
+#: mainwindow.cpp:920
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Number of activations to skip:"
 msgstr "건너뛸 활성화 회수:"
 
-#: mainwindow.cpp:942
+#: mainwindow.cpp:955
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide Archived Alarms"
 msgstr "보관된 알람 삭제"
 
-#: mainwindow.cpp:943
+#: mainwindow.cpp:956
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show Archived Alarms"
 msgstr "보관된 알람 표시"
 
-#: mainwindow.cpp:1019
+#: mainwindow.cpp:1036
 #, kde-format
 msgctxt "@info"
 msgid "Import birthdays"
 msgstr "생일 가져오기"
 
-#: mainwindow.cpp:1271
+#: mainwindow.cpp:1296
 #, kde-format
 msgctxt "@action Undo/Redo [action]"
 msgid "%1 %2"
 msgstr "%2 %1"
 
-#: mainwindow.cpp:1272
+#: mainwindow.cpp:1297
 #, kde-format
 msgctxt "@action Undo [action]: message"
 msgid "%1 %2: %3"
 msgstr "%2 %1: %3"
 
-#: mainwindow.cpp:1338
+#: mainwindow.cpp:1363
 #, kde-format
 msgid ""
 "<qt>This will hide the menu bar completely. You can show it again by typing "
@@ -4166,60 +4166,60 @@ msgid ""
 msgstr ""
 "<qt>메뉴 표시줄을 완전히 숨깁니다. %1 키를 눌러서 다시 볼 수 있습니다.</qt>"
 
-#: mainwindow.cpp:1340
+#: mainwindow.cpp:1365
 #, kde-format
 msgid "Hide menu bar"
 msgstr "메뉴 표시줄 숨기기"
 
-#: mainwindow.cpp:1579
+#: mainwindow.cpp:1604
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Display Alarm"
 msgstr "표시 알람"
 
-#: mainwindow.cpp:1581
+#: mainwindow.cpp:1606
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Email Alarm"
 msgstr "이메일 알람"
 
-#: mainwindow.cpp:1583
+#: mainwindow.cpp:1608
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Command Alarm"
 msgstr "명령 알람"
 
-#: mainwindow.cpp:1585
+#: mainwindow.cpp:1610
 #, kde-format
 msgctxt "@title:window"
 msgid "Alarm Type"
 msgstr "알람 형식"
 
-#: mainwindow.cpp:1586
+#: mainwindow.cpp:1611
 #, kde-format
 msgctxt "@info"
 msgid "Choose alarm type to create:"
 msgstr "생성할 알람 형식 선택:"
 
-#: mainwindow.cpp:1720
+#: mainwindow.cpp:1745
 #, kde-format
 msgctxt "@action"
 msgid "Enable"
 msgstr "활성화"
 
-#: mainwindow.cpp:1720
+#: mainwindow.cpp:1745
 #, kde-format
 msgctxt "@action"
 msgid "Disable"
 msgstr "비활성화"
 
-#: mainwindow.cpp:1779
+#: mainwindow.cpp:1804
 #, kde-format
 msgctxt "@action"
 msgid "Skip..."
 msgstr "건너뛰기..."
 
-#: mainwindow.cpp:1779
+#: mainwindow.cpp:1804
 #, kde-format
 msgctxt "@action"
 msgid "Cancel skip"
@@ -8137,19 +8137,19 @@ msgctxt "@info"
 msgid "Reactivate multiple alarms"
 msgstr "여러 알람 재활성화"
 
-#: wakedlg.cpp:40
+#: wakedlg.cpp:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Wake From Suspend"
 msgstr "절전 모드에서 깨우기"
 
-#: wakedlg.cpp:146
+#: wakedlg.cpp:147
 #, kde-format
 msgctxt "@info"
 msgid "Cannot schedule wakeup time for a date-only alarm"
 msgstr "날짜만 있는 알람의 절전 모드에서 깨우기 시간을 예약할 수 없음"
 
-#: wakedlg.cpp:150
+#: wakedlg.cpp:151
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kalarm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 01:06+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2026-09-02 19:51+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -355,19 +355,19 @@ msgstr "التطبيق لتشغيله"
 msgid "Command line arguments to pass to application"
 msgstr "معطيات سطر الأوامر لتمريرها إلى التطبيق"
 
-#: birthdaydlg.cpp:51
+#: birthdaydlg.cpp:52
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Birthdays From KAddressBook"
 msgstr "استيراد أعياد الميلاد من «دفتر عناوينك»"
 
-#: birthdaydlg.cpp:65 editdlg.cpp:246
+#: birthdaydlg.cpp:66 editdlg.cpp:246
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Alarm name:"
 msgstr "اسم المنبه:"
 
-#: birthdaydlg.cpp:70 editdlg.cpp:254
+#: birthdaydlg.cpp:71 editdlg.cpp:254
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -377,25 +377,25 @@ msgstr ""
 "أدخل اسمًا لمساعدتك في تحديد هذا المنبه. هذا اختياري وليس من الضروري أن يكون "
 "أن يكون فريدًا."
 
-#: birthdaydlg.cpp:77
+#: birthdaydlg.cpp:78
 #, kde-format
 msgctxt "@info"
 msgid "Birthday: "
 msgstr "عيد الميلاد: "
 
-#: birthdaydlg.cpp:80
+#: birthdaydlg.cpp:81
 #, kde-format
 msgctxt "@title:group"
 msgid "Alarm Text"
 msgstr "نص المنبّه"
 
-#: birthdaydlg.cpp:83 prefdlg.cpp:2024
+#: birthdaydlg.cpp:84 prefdlg.cpp:2024
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Prefix:"
 msgstr "البادئة:"
 
-#: birthdaydlg.cpp:90
+#: birthdaydlg.cpp:91
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -405,13 +405,13 @@ msgstr ""
 "أدخل نصًا ليظهر قبل اسم الشخص في رسالة المنبّه، بما في ذلك أي مسافات زائدة "
 "ضرورية."
 
-#: birthdaydlg.cpp:94
+#: birthdaydlg.cpp:95
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Suffix:"
 msgstr "اللاحقة:"
 
-#: birthdaydlg.cpp:101
+#: birthdaydlg.cpp:102
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -421,13 +421,13 @@ msgstr ""
 "أدخل نصًا ليظهر بعد اسم الشخص في رسالة المنبّه، بما في ذلك أي مسافات تسبق النص "
 "ضرورية."
 
-#: birthdaydlg.cpp:105
+#: birthdaydlg.cpp:106
 #, kde-format
 msgctxt "@title:group"
 msgid "Select Birthdays"
 msgstr "حدد أعياد الميلاد"
 
-#: birthdaydlg.cpp:135
+#: birthdaydlg.cpp:136
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -443,19 +443,19 @@ msgstr ""
 "طريق سحب الفأرة فوق القائمة، أو عن طريق النقر بالفأرة أثناء الضغط على Ctrl "
 "أو Shift.</para>"
 
-#: birthdaydlg.cpp:141
+#: birthdaydlg.cpp:142
 #, kde-format
 msgctxt "@title:group"
 msgid "Alarm Configuration"
 msgstr "ضبط المنبّه"
 
-#: birthdaydlg.cpp:161
+#: birthdaydlg.cpp:162
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Check to display a reminder in advance of or after the birthday."
 msgstr "حدد هذا الخيار لعرض تذكير قبل أو بعد عيد الميلاد."
 
-#: birthdaydlg.cpp:162
+#: birthdaydlg.cpp:163
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -466,20 +466,20 @@ msgstr ""
 "أدخل عدد الأيام قبل أو بعد كل عيد ميلاد لعرض تذكير.  هذا بالإضافة إلى "
 "التنبيه الذي يُعرض في عيد الميلاد."
 
-#: birthdaydlg.cpp:164
+#: birthdaydlg.cpp:165
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select whether the reminder should be triggered before or after the birthday."
 msgstr "حدد ما إذا كان يجب تشغيل التذكير قبل عيد الميلاد أو بعده."
 
-#: birthdaydlg.cpp:197 recurrenceedit.cpp:142
+#: birthdaydlg.cpp:198 recurrenceedit.cpp:142
 #, kde-format
 msgctxt "@action:button"
 msgid "Sub-Repetition"
 msgstr "التكرار الفرعي"
 
-#: birthdaydlg.cpp:199
+#: birthdaydlg.cpp:200
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Set up an additional alarm repetition"
@@ -3248,133 +3248,133 @@ msgctxt "@title:window"
 msgid "Choose Alarm Font & Color"
 msgstr "اختر خط نص المنبّه ولونه"
 
-#: functions.cpp:147
+#: functions.cpp:148
 #, kde-format
 msgctxt "@action"
 msgid "Stop Play"
 msgstr "أوقف التشغيل"
 
-#: functions.cpp:197
+#: functions.cpp:198
 #, kde-format
 msgctxt "@action"
 msgid "Enable Alarms"
 msgstr "مكّن المنبّهات"
 
-#: functions.cpp:223
+#: functions.cpp:224
 #, kde-format
 msgctxt "@action"
 msgid "Spread Windows"
 msgstr "انشر النوافذ"
 
-#: functions.cpp:948
+#: functions.cpp:949
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Calendar Files"
 msgstr "استيراد ملفات التقويم"
 
-#: functions.cpp:1009
+#: functions.cpp:1010
 #, kde-format
 msgctxt "@item:inlistbox File type selection filter"
 msgid "Calendar Files"
 msgstr "ملفات التقويم"
 
-#: functions.cpp:1010
+#: functions.cpp:1011
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Export Calendar"
 msgstr "اختر تقويم التصدير"
 
-#: functions.cpp:1035
+#: functions.cpp:1036
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Error loading calendar to append to:<nl/><filename>%1</filename>"
 msgstr "خطأ أثناء تحميل التقويم لإلحاقه في:<nl/><filename>%1</filename>"
 
-#: functions.cpp:1074
+#: functions.cpp:1075
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Failed to save new calendar to:<nl/><filename>%1</filename>"
 msgstr "فشل حفظ التقويم في:<nl/><filename>%1</filename>"
 
-#: functions.cpp:1095
+#: functions.cpp:1096
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot upload new calendar to:<nl/><filename>%1</filename>"
 msgstr "تعذّر رفع التقويم الجديد إلى:<nl/><filename>%1</filename>"
 
-#: functions.cpp:1114
+#: functions.cpp:1115
 #, kde-format
 msgctxt "@info"
 msgid "Unable to show alarms in KOrganizer"
 msgstr "غير قادر على إظهار المنبّهات في «منظّمك»"
 
-#: functions.cpp:1115
+#: functions.cpp:1116
 #, kde-format
 msgctxt "@info"
 msgid "Unable to show alarm in KOrganizer"
 msgstr "غير قادر على عرض المنبّه في «منظّمك»"
 
-#: functions.cpp:1118
+#: functions.cpp:1119
 #, kde-format
 msgctxt "@info"
 msgid "Unable to update alarm in KOrganizer"
 msgstr "غير قادر على تحديث المنبّه في «منظّمك»"
 
-#: functions.cpp:1121
+#: functions.cpp:1122
 #, kde-format
 msgctxt "@info"
 msgid "Unable to delete alarms from KOrganizer"
 msgstr "غير قادر على حذف المنبّهات من «منظّمك»"
 
-#: functions.cpp:1122
+#: functions.cpp:1123
 #, kde-format
 msgctxt "@info"
 msgid "Unable to delete alarm from KOrganizer"
 msgstr "تعذّر حذف المنبّه من «منظّمك»"
 
-#: functions.cpp:1132
+#: functions.cpp:1133
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1</para><para>(Could not start KOrganizer)</para>"
 msgstr "<para>%1</para><para>(تعذّر بدء «منظّمك»)</para>"
 
-#: functions.cpp:1135
+#: functions.cpp:1136
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1</para><para>(KOrganizer not fully started)</para>"
 msgstr "<para>%1</para><para>(لم يبدأ «منظّمك» تمامًا)</para>"
 
-#: functions.cpp:1138
+#: functions.cpp:1139
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1</para><para>(Error communicating with KOrganizer)</para>"
 msgstr "<para>%1</para><para>(خطأ أثناء التواصل مع «منظّمك»)</para>"
 
-#: functions.cpp:1388
+#: functions.cpp:1397
 #, kde-format
 msgctxt "info"
 msgid "The scheduled Wake from Suspend has been cancelled."
 msgstr "أُلغيت الإفاقة من التعليق المجدولة."
 
-#: functions.cpp:1422
+#: functions.cpp:1431
 #, kde-format
 msgctxt "@info"
 msgid "Error obtaining authorization (%1)"
 msgstr "خطأ في الحصول على إذن (%1)"
 
-#: functions.cpp:1471
+#: functions.cpp:1480
 #, kde-format
 msgctxt "@info"
 msgid "You must enable a template calendar to save the template in"
 msgstr "عليك تفعيل قالب تقاويم لحفظ القالب فيه"
 
-#: functions.cpp:1695
+#: functions.cpp:1704
 #, kde-kuit-format
 msgctxt "@info Please set the 'From' email address..."
 msgid "<para>%1</para><para>Please set it in the Configuration dialog.</para>"
 msgstr "<para>%1</para> <para> يرجى تعيينه في مربع الحوار الضبط.</para>"
 
-#: functions.cpp:1699
+#: functions.cpp:1708
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3382,98 +3382,98 @@ msgid ""
 "alarms now?</para>"
 msgstr "<para>المنبّهات معطّلة حاليًا.</para><para>أتريد تفعيلها الآن؟</para>"
 
-#: functions.cpp:1700
+#: functions.cpp:1709
 #, kde-format
 msgctxt "@action:button"
 msgid "Enable"
 msgstr "مكّن"
 
-#: functions.cpp:1700
+#: functions.cpp:1709
 #, kde-format
 msgctxt "@action:button"
 msgid "Keep Disabled"
 msgstr "أبقِها معطّلة"
 
-#: functions.cpp:2070
+#: functions.cpp:2087
 #, kde-format
 msgctxt "@info"
 msgid "Error saving alarms"
 msgstr "خطأ في حفظ المنبّهات"
 
-#: functions.cpp:2071
+#: functions.cpp:2088
 #, kde-format
 msgctxt "@info"
 msgid "Error saving alarm"
 msgstr "خطأ في حفظ المنبّه"
 
-#: functions.cpp:2074
+#: functions.cpp:2091
 #, kde-format
 msgctxt "@info"
 msgid "Error deleting alarms"
 msgstr "خطأ حذف المنبّهات"
 
-#: functions.cpp:2075
+#: functions.cpp:2092
 #, kde-format
 msgctxt "@info"
 msgid "Error deleting alarm"
 msgstr "خطأ حذف المنبّه"
 
-#: functions.cpp:2078
+#: functions.cpp:2095
 #, kde-format
 msgctxt "@info"
 msgid "Error saving reactivated alarms"
 msgstr "خطأ في حفظ المنبّهات المعاد تنشيطها"
 
-#: functions.cpp:2079
+#: functions.cpp:2096
 #, kde-format
 msgctxt "@info"
 msgid "Error saving reactivated alarm"
 msgstr "خطأ في حفظ المنبّه المعاد تنشيطه"
 
-#: functions.cpp:2082
+#: functions.cpp:2099
 #, kde-format
 msgctxt "@info"
 msgid "Error saving alarm templates"
 msgstr "خطأ في حفظ قوالب المنبّه"
 
-#: functions.cpp:2083
+#: functions.cpp:2100
 #, kde-format
 msgctxt "@info"
 msgid "Error saving alarm template"
 msgstr "خطأ في حفظ قالب المنبّه"
 
-#: kalarmapp.cpp:831
+#: kalarmapp.cpp:832
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Quitting will disable alarms (once any alarm message windows are closed)."
 msgstr "سيؤدي الإنهاء إلى تعطيل المنبهات (بمجرد إغلاق أي نوافذ رسائل المنبهة)."
 
-#: kalarmapp.cpp:841
+#: kalarmapp.cpp:842
 #, kde-format
 msgctxt "@info"
 msgid "Quitting will cancel the scheduled Wake from Suspend."
 msgstr "سيُلغي الإنهاء منبّه الإفاقة من التعليق المجدول."
 
-#: kalarmapp.cpp:1058
+#: kalarmapp.cpp:1059
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Cannot create alarm: No default calendar is defined"
 msgstr "لا يمكن إنشاء منبّه: لا يوجد أي تقويم مبدئي"
 
-#: kalarmapp.cpp:1072
+#: kalarmapp.cpp:1073
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Error creating alarm"
 msgstr "خطأ في إنشاء المنبّه"
 
-#: kalarmapp.cpp:1128
+#: kalarmapp.cpp:1129
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "%1: Event <resource>%2</resource> not found, or not unique"
 msgstr "%1: لم يُعثر على الحدث <resource>%2</resource>، أو أنّه ليس فريدًا"
 
-#: kalarmapp.cpp:1440
+#: kalarmapp.cpp:1445
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3485,13 +3485,13 @@ msgstr ""
 "الكتابة فيه.<nl/><nl/>لإصلاح المشكلة استخدم <interface>منظور | اعرض "
 "التقاويم</interface> لفحص حالات التقاويم أو تغييرها."
 
-#: kalarmapp.cpp:1480
+#: kalarmapp.cpp:1485
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "%1: Event <resource>%2</resource> not found, or not editable"
 msgstr "%1: لم يُعثر على الحدث <resource>%2</resource>، أو أنّه لا يمكن تحريره"
 
-#: kalarmapp.cpp:1508
+#: kalarmapp.cpp:1513
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3504,7 +3504,7 @@ msgstr ""
 "للكتابة.<nl/><nl/>لإصلاح هذه المشكلة، استخدم <interface>عرض | إظهار "
 "التقويمات</interface> للتحقق من حالات التقويم أو تغييرها."
 
-#: kalarmapp.cpp:1516
+#: kalarmapp.cpp:1521
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3519,7 +3519,7 @@ msgstr ""
 "أظهر التقويمات</interface>، وحدد تقويم المنبهات المؤرشفة، ثم حدد "
 "<interface>استخدام كتقويم مبدئي للمنبهات المؤرشفة</interface>."
 
-#: kalarmapp.cpp:2473
+#: kalarmapp.cpp:2478
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3529,19 +3529,19 @@ msgstr ""
 "فشل في تنفيذ الأمر \n"
 "(لم تحدد طرفية لقيادة المنبّهات)"
 
-#: kalarmapp.cpp:2626
+#: kalarmapp.cpp:2631
 #, kde-format
 msgctxt "@info"
 msgid "Error creating temporary script file"
 msgstr "خطأ في إنشاء ملف السكربت المؤقّت"
 
-#: kalarmapp.cpp:2722
+#: kalarmapp.cpp:2727
 #, kde-format
 msgctxt "@info"
 msgid "Pre-alarm action:"
 msgstr "إجراء ما قبل التنبيه:"
 
-#: kalarmapp.cpp:2728
+#: kalarmapp.cpp:2733
 #, kde-format
 msgctxt "@info"
 msgid "Post-alarm action:"
@@ -3999,7 +3999,7 @@ msgstr "مجدوِل رسائل وأوامر وبريد إلكترونيّ شخ�
 msgid "Copyright © 2001-%1, David Jarvie"
 msgstr "الحقوق محفوظة © 2001-%1، لِ‍ ديفيد جارفي"
 
-#: mainwindow.cpp:442
+#: mainwindow.cpp:451
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4007,115 +4007,115 @@ msgid ""
 "corrupted)"
 msgstr "فشل إنشاء القوائم (قد يكون <filename>%1</filename> ناقصًا أو تالفًا)"
 
-#: mainwindow.cpp:462
+#: mainwindow.cpp:471
 #, kde-format
 msgctxt "@action"
 msgid "Templates..."
 msgstr "القوالب…"
 
-#: mainwindow.cpp:466 templatedlg.cpp:74
+#: mainwindow.cpp:475 templatedlg.cpp:74
 #, kde-format
 msgctxt "@action"
 msgid "New"
 msgstr "جديد"
 
-#: mainwindow.cpp:472
+#: mainwindow.cpp:481
 #, kde-format
 msgctxt "@action"
 msgid "Create Template..."
 msgstr "أنشئ قالبًا…"
 
-#: mainwindow.cpp:476
+#: mainwindow.cpp:485
 #, kde-format
 msgctxt "@action"
 msgid "Copy..."
 msgstr "انسخ…"
 
-#: mainwindow.cpp:481 resourceselector.cpp:302
+#: mainwindow.cpp:490 resourceselector.cpp:302
 #, kde-format
 msgctxt "@action"
 msgid "Edit..."
 msgstr "حرّر…"
 
-#: mainwindow.cpp:486
+#: mainwindow.cpp:495
 #, kde-format
 msgctxt "@action"
 msgid "Delete"
 msgstr "احذف"
 
-#: mainwindow.cpp:492
+#: mainwindow.cpp:501
 #, kde-format
 msgctxt "@action"
 msgid "Delete Without Confirmation"
 msgstr "احذف بلا تأكيد"
 
-#: mainwindow.cpp:497
+#: mainwindow.cpp:506
 #, kde-format
 msgctxt "@action"
 msgid "Reactivate"
 msgstr "أعد التنشيط"
 
-#: mainwindow.cpp:516
+#: mainwindow.cpp:525
 #, kde-format
 msgctxt "@action"
 msgid "Wake From Suspend..."
 msgstr "أفِق من التعليق…"
 
-#: mainwindow.cpp:528
+#: mainwindow.cpp:537
 #, kde-format
 msgctxt "@action"
 msgid "Show Archived Alarms"
 msgstr "اعرض المنبّهات المؤرشفة"
 
-#: mainwindow.cpp:533
+#: mainwindow.cpp:542
 #, kde-format
 msgctxt "@action"
 msgid "Show in System Tray"
 msgstr "اعرض في صينية النظام"
 
-#: mainwindow.cpp:537
+#: mainwindow.cpp:546
 #, kde-format
 msgctxt "@action"
 msgid "Show Calendars"
 msgstr "أظهر التقويمات"
 
-#: mainwindow.cpp:541
+#: mainwindow.cpp:550
 #, kde-format
 msgctxt "@action"
 msgid "Show Date Selector"
 msgstr "أظهر محدد التاريخ"
 
-#: mainwindow.cpp:554
+#: mainwindow.cpp:563
 #, kde-format
 msgctxt "@action"
 msgid "Import Alarms..."
 msgstr "استورد منبّهات…"
 
-#: mainwindow.cpp:560
+#: mainwindow.cpp:569
 #, kde-format
 msgctxt "@action"
 msgid "Import Birthdays..."
 msgstr "استورِد أعياد ميلاد…"
 
-#: mainwindow.cpp:565
+#: mainwindow.cpp:574
 #, kde-format
 msgctxt "@action"
 msgid "Export Selected Alarms..."
 msgstr "صدّر التقويمات المحدّدة…"
 
-#: mainwindow.cpp:569 resourceselector.cpp:320
+#: mainwindow.cpp:578 resourceselector.cpp:320
 #, kde-format
 msgctxt "@action"
 msgid "Export..."
 msgstr "صدّر…"
 
-#: mainwindow.cpp:573
+#: mainwindow.cpp:582
 #, kde-format
 msgctxt "@action"
 msgid "Refresh Alarms"
 msgstr "أنعِش المنبّهات"
 
-#: mainwindow.cpp:820
+#: mainwindow.cpp:829
 #, kde-format
 msgctxt "@info"
 msgid "Do you really want to delete the selected alarm?"
@@ -4127,7 +4127,7 @@ msgstr[3] "أمتأكّد من حذف الـ%1 منبّهات المحدّدة؟
 msgstr[4] "أمتأكّد من حذف الـ%1 منبّهًا المحدّد؟"
 msgstr[5] "أمتأكّد من حذف الـ%1 منبّه المحدّد؟"
 
-#: mainwindow.cpp:822
+#: mainwindow.cpp:831
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Alarm"
@@ -4139,115 +4139,115 @@ msgstr[3] "احذف المنبهات"
 msgstr[4] "احذف المنبهات"
 msgstr[5] "احذف المنبهات"
 
-#: mainwindow.cpp:823 recurrenceedit.cpp:318 templatedlg.cpp:93
+#: mainwindow.cpp:832 recurrenceedit.cpp:318 templatedlg.cpp:93
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete"
 msgstr "احذف"
 
-#: mainwindow.cpp:910
+#: mainwindow.cpp:919
 #, kde-format
 msgctxt "@title:window"
 msgid "Skip Alarm"
 msgstr "تخط المنبّه"
 
-#: mainwindow.cpp:911
+#: mainwindow.cpp:920
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Number of activations to skip:"
 msgstr "عدد مرات التنشيط للتخطي:"
 
-#: mainwindow.cpp:942
+#: mainwindow.cpp:955
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide Archived Alarms"
 msgstr "أخفِ المنبّهات المؤرشفة"
 
-#: mainwindow.cpp:943
+#: mainwindow.cpp:956
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show Archived Alarms"
 msgstr "اعرض المنبّهات المؤرشفة"
 
-#: mainwindow.cpp:1019
+#: mainwindow.cpp:1036
 #, kde-format
 msgctxt "@info"
 msgid "Import birthdays"
 msgstr "استورِد أعياد ميلاد"
 
-#: mainwindow.cpp:1271
+#: mainwindow.cpp:1296
 #, kde-format
 msgctxt "@action Undo/Redo [action]"
 msgid "%1 %2"
 msgstr "%1 %2"
 
-#: mainwindow.cpp:1272
+#: mainwindow.cpp:1297
 #, kde-format
 msgctxt "@action Undo [action]: message"
 msgid "%1 %2: %3"
 msgstr "%1 %2: %3"
 
-#: mainwindow.cpp:1338
+#: mainwindow.cpp:1363
 #, kde-format
 msgid ""
 "<qt>This will hide the menu bar completely. You can show it again by typing "
 "%1.</qt>"
 msgstr "<qt>سيُخفي هذا شريط القوائم بالكامل. يمكنك إظهاره ثانيةً بضغط %1.</qt>"
 
-#: mainwindow.cpp:1340
+#: mainwindow.cpp:1365
 #, kde-format
 msgid "Hide menu bar"
 msgstr "أخفِ شريط القوائم"
 
-#: mainwindow.cpp:1579
+#: mainwindow.cpp:1604
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Display Alarm"
 msgstr "منبّه عرض"
 
-#: mainwindow.cpp:1581
+#: mainwindow.cpp:1606
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Email Alarm"
 msgstr "منبّه بريد إلكتروني"
 
-#: mainwindow.cpp:1583
+#: mainwindow.cpp:1608
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Command Alarm"
 msgstr "منبّه أمر"
 
-#: mainwindow.cpp:1585
+#: mainwindow.cpp:1610
 #, kde-format
 msgctxt "@title:window"
 msgid "Alarm Type"
 msgstr "نوع المنبّه"
 
-#: mainwindow.cpp:1586
+#: mainwindow.cpp:1611
 #, kde-format
 msgctxt "@info"
 msgid "Choose alarm type to create:"
 msgstr "اختر نوع المنبّه لإنشائه:"
 
-#: mainwindow.cpp:1720
+#: mainwindow.cpp:1745
 #, kde-format
 msgctxt "@action"
 msgid "Enable"
 msgstr "مكّن"
 
-#: mainwindow.cpp:1720
+#: mainwindow.cpp:1745
 #, kde-format
 msgctxt "@action"
 msgid "Disable"
 msgstr "عطّل"
 
-#: mainwindow.cpp:1779
+#: mainwindow.cpp:1804
 #, kde-format
 msgctxt "@action"
 msgid "Skip..."
 msgstr "تخطّ..."
 
-#: mainwindow.cpp:1779
+#: mainwindow.cpp:1804
 #, kde-format
 msgctxt "@action"
 msgid "Cancel skip"
@@ -8228,19 +8228,19 @@ msgctxt "@info"
 msgid "Reactivate multiple alarms"
 msgstr "إعادة تنشيط المنبّهات المتعددة"
 
-#: wakedlg.cpp:40
+#: wakedlg.cpp:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Wake From Suspend"
 msgstr "أفِق من التعليق"
 
-#: wakedlg.cpp:146
+#: wakedlg.cpp:147
 #, kde-format
 msgctxt "@info"
 msgid "Cannot schedule wakeup time for a date-only alarm"
 msgstr "لا يمكن جدولة وقت الاستيقاظ لمنبّه التاريخ فقط"
 
-#: wakedlg.cpp:150
+#: wakedlg.cpp:151
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""

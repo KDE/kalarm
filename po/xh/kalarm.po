@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kalarm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 01:06+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2002-10-12 14:57+0200\n"
 "Last-Translator: Thelma Lungcuzo <thelma@translate.org.za>\n"
 "Language-Team: Xhosa <xhosa@translate.org.za>\n"
@@ -362,19 +362,19 @@ msgstr ""
 msgid "Command line arguments to pass to application"
 msgstr "Um&yalelo"
 
-#: birthdaydlg.cpp:51
+#: birthdaydlg.cpp:52
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Birthdays From KAddressBook"
 msgstr ""
 
-#: birthdaydlg.cpp:65 editdlg.cpp:246
+#: birthdaydlg.cpp:66 editdlg.cpp:246
 #, fuzzy, kde-format
 msgctxt "@label:textbox"
 msgid "Alarm name:"
 msgstr "Ukungaqgibeki kwe Alarm"
 
-#: birthdaydlg.cpp:70 editdlg.cpp:254
+#: birthdaydlg.cpp:71 editdlg.cpp:254
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -382,25 +382,25 @@ msgid ""
 "be unique."
 msgstr ""
 
-#: birthdaydlg.cpp:77
+#: birthdaydlg.cpp:78
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Birthday: "
 msgstr "namhlanje"
 
-#: birthdaydlg.cpp:80
+#: birthdaydlg.cpp:81
 #, fuzzy, kde-format
 msgctxt "@title:group"
 msgid "Alarm Text"
 msgstr "Ukungaqgibeki kwe Alarm"
 
-#: birthdaydlg.cpp:83 prefdlg.cpp:2024
+#: birthdaydlg.cpp:84 prefdlg.cpp:2024
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Prefix:"
 msgstr ""
 
-#: birthdaydlg.cpp:90
+#: birthdaydlg.cpp:91
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -408,13 +408,13 @@ msgid ""
 "including any necessary trailing spaces."
 msgstr ""
 
-#: birthdaydlg.cpp:94
+#: birthdaydlg.cpp:95
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Suffix:"
 msgstr ""
 
-#: birthdaydlg.cpp:101
+#: birthdaydlg.cpp:102
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -422,13 +422,13 @@ msgid ""
 "any necessary leading spaces."
 msgstr ""
 
-#: birthdaydlg.cpp:105
+#: birthdaydlg.cpp:106
 #, fuzzy, kde-format
 msgctxt "@title:group"
 msgid "Select Birthdays"
 msgstr "namhlanje"
 
-#: birthdaydlg.cpp:135
+#: birthdaydlg.cpp:136
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -439,19 +439,19 @@ msgid ""
 "Ctrl or Shift.</para>"
 msgstr ""
 
-#: birthdaydlg.cpp:141
+#: birthdaydlg.cpp:142
 #, fuzzy, kde-format
 msgctxt "@title:group"
 msgid "Alarm Configuration"
 msgstr "Alarm Daemon ayifumaneki"
 
-#: birthdaydlg.cpp:161
+#: birthdaydlg.cpp:162
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Check to display a reminder in advance of or after the birthday."
 msgstr ""
 
-#: birthdaydlg.cpp:162
+#: birthdaydlg.cpp:163
 #, fuzzy, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -460,20 +460,20 @@ msgid ""
 "birthday."
 msgstr "Ngenisa inani lentsuku phakathi kophinda-phindo lwe alarm"
 
-#: birthdaydlg.cpp:164
+#: birthdaydlg.cpp:165
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select whether the reminder should be triggered before or after the birthday."
 msgstr ""
 
-#: birthdaydlg.cpp:197 recurrenceedit.cpp:142
+#: birthdaydlg.cpp:198 recurrenceedit.cpp:142
 #, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Sub-Repetition"
 msgstr "Uphinda-phindo"
 
-#: birthdaydlg.cpp:199
+#: birthdaydlg.cpp:200
 #, fuzzy, kde-format
 msgctxt "@info:whatsthis"
 msgid "Set up an additional alarm repetition"
@@ -3274,43 +3274,43 @@ msgctxt "@title:window"
 msgid "Choose Alarm Font & Color"
 msgstr "Umbala && Womgca"
 
-#: functions.cpp:147
+#: functions.cpp:148
 #, kde-format
 msgctxt "@action"
 msgid "Stop Play"
 msgstr ""
 
-#: functions.cpp:197
+#: functions.cpp:198
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Enable Alarms"
 msgstr "&Yenza Iialarms"
 
-#: functions.cpp:223
+#: functions.cpp:224
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Spread Windows"
 msgstr "Ukungaqgibeki kwe Alarm"
 
-#: functions.cpp:948
+#: functions.cpp:949
 #, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Import Calendar Files"
 msgstr "URL ye fayile ye calendar"
 
-#: functions.cpp:1009
+#: functions.cpp:1010
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox File type selection filter"
 msgid "Calendar Files"
 msgstr "URL ye fayile ye calendar"
 
-#: functions.cpp:1010
+#: functions.cpp:1011
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Export Calendar"
 msgstr ""
 
-#: functions.cpp:1035
+#: functions.cpp:1036
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "Error loading calendar to append to:<nl/><filename>%1</filename>"
@@ -3318,7 +3318,7 @@ msgstr ""
 "Ayikwazi ukuvula icalendar:\n"
 "%1"
 
-#: functions.cpp:1074
+#: functions.cpp:1075
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "Failed to save new calendar to:<nl/><filename>%1</filename>"
@@ -3326,7 +3326,7 @@ msgstr ""
 "Ayikwazi ukulayisha phezulu icalendar kwi\n"
 "'%1'"
 
-#: functions.cpp:1095
+#: functions.cpp:1096
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot upload new calendar to:<nl/><filename>%1</filename>"
@@ -3334,79 +3334,79 @@ msgstr ""
 "Ayikwazi ukuvula icalendar:\n"
 "%1"
 
-#: functions.cpp:1114
+#: functions.cpp:1115
 #, kde-format
 msgctxt "@info"
 msgid "Unable to show alarms in KOrganizer"
 msgstr ""
 
-#: functions.cpp:1115
+#: functions.cpp:1116
 #, kde-format
 msgctxt "@info"
 msgid "Unable to show alarm in KOrganizer"
 msgstr ""
 
-#: functions.cpp:1118
+#: functions.cpp:1119
 #, kde-format
 msgctxt "@info"
 msgid "Unable to update alarm in KOrganizer"
 msgstr ""
 
-#: functions.cpp:1121
+#: functions.cpp:1122
 #, kde-format
 msgctxt "@info"
 msgid "Unable to delete alarms from KOrganizer"
 msgstr ""
 
-#: functions.cpp:1122
+#: functions.cpp:1123
 #, kde-format
 msgctxt "@info"
 msgid "Unable to delete alarm from KOrganizer"
 msgstr ""
 
-#: functions.cpp:1132
+#: functions.cpp:1133
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1</para><para>(Could not start KOrganizer)</para>"
 msgstr "Ufuna ngokwenene ukucima i alarm ekhetiweyo?"
 
-#: functions.cpp:1135
+#: functions.cpp:1136
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1</para><para>(KOrganizer not fully started)</para>"
 msgstr "Ufuna ngokwenene ukucima i alarm ekhetiweyo?"
 
-#: functions.cpp:1138
+#: functions.cpp:1139
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1</para><para>(Error communicating with KOrganizer)</para>"
 msgstr "Ufuna ngokwenene ukucima i alarm ekhetiweyo?"
 
-#: functions.cpp:1388
+#: functions.cpp:1397
 #, kde-format
 msgctxt "info"
 msgid "The scheduled Wake from Suspend has been cancelled."
 msgstr ""
 
-#: functions.cpp:1422
+#: functions.cpp:1431
 #, kde-format
 msgctxt "@info"
 msgid "Error obtaining authorization (%1)"
 msgstr ""
 
-#: functions.cpp:1471
+#: functions.cpp:1480
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "You must enable a template calendar to save the template in"
 msgstr "Faka umhla wokucwangcisa i alarm."
 
-#: functions.cpp:1695
+#: functions.cpp:1704
 #, fuzzy, kde-kuit-format
 msgctxt "@info Please set the 'From' email address..."
 msgid "<para>%1</para><para>Please set it in the Configuration dialog.</para>"
 msgstr "Ufuna ngokwenene ukucima i alarm ekhetiweyo?"
 
-#: functions.cpp:1699
+#: functions.cpp:1708
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3414,98 +3414,98 @@ msgid ""
 "alarms now?</para>"
 msgstr ""
 
-#: functions.cpp:1700
+#: functions.cpp:1709
 #, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Enable"
 msgstr "&Yenza Iialarms"
 
-#: functions.cpp:1700
+#: functions.cpp:1709
 #, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Keep Disabled"
 msgstr "&Yenza Iialarms"
 
-#: functions.cpp:2070
+#: functions.cpp:2087
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Error saving alarms"
 msgstr "Impazamo ukuvula ifayile !!"
 
-#: functions.cpp:2071
+#: functions.cpp:2088
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Error saving alarm"
 msgstr "Impazamo ukuvula ifayile !!"
 
-#: functions.cpp:2074
+#: functions.cpp:2091
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Error deleting alarms"
 msgstr "Impazamo ukuvula ifayile !!"
 
-#: functions.cpp:2075
+#: functions.cpp:2092
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Error deleting alarm"
 msgstr "Impazamo ukuvula ifayile !!"
 
-#: functions.cpp:2078
+#: functions.cpp:2095
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Error saving reactivated alarms"
 msgstr "Hlela i Alarm"
 
-#: functions.cpp:2079
+#: functions.cpp:2096
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Error saving reactivated alarm"
 msgstr "Hlela i Alarm"
 
-#: functions.cpp:2082
+#: functions.cpp:2099
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Error saving alarm templates"
 msgstr "Impazamo ukuvula ifayile !!"
 
-#: functions.cpp:2083
+#: functions.cpp:2100
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Error saving alarm template"
 msgstr "Impazamo ukuvula ifayile !!"
 
-#: kalarmapp.cpp:831
+#: kalarmapp.cpp:832
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid ""
 "Quitting will disable alarms (once any alarm message windows are closed)."
 msgstr "Ngenisa umyalelo weqokobhe ozakuphunyezwa."
 
-#: kalarmapp.cpp:841
+#: kalarmapp.cpp:842
 #, kde-format
 msgctxt "@info"
 msgid "Quitting will cancel the scheduled Wake from Suspend."
 msgstr ""
 
-#: kalarmapp.cpp:1058
+#: kalarmapp.cpp:1059
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Cannot create alarm: No default calendar is defined"
 msgstr ""
 
-#: kalarmapp.cpp:1072
+#: kalarmapp.cpp:1073
 #, fuzzy, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Error creating alarm"
 msgstr "Impazamo ukuvula ifayile !!"
 
-#: kalarmapp.cpp:1128
+#: kalarmapp.cpp:1129
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "%1: Event <resource>%2</resource> not found, or not unique"
 msgstr ""
 
-#: kalarmapp.cpp:1440
+#: kalarmapp.cpp:1445
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3514,13 +3514,13 @@ msgid ""
 "Calendars</interface> to check or change calendar statuses."
 msgstr ""
 
-#: kalarmapp.cpp:1480
+#: kalarmapp.cpp:1485
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "%1: Event <resource>%2</resource> not found, or not editable"
 msgstr ""
 
-#: kalarmapp.cpp:1508
+#: kalarmapp.cpp:1513
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3530,7 +3530,7 @@ msgid ""
 "statuses."
 msgstr ""
 
-#: kalarmapp.cpp:1516
+#: kalarmapp.cpp:1521
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3541,7 +3541,7 @@ msgid ""
 "interface>."
 msgstr ""
 
-#: kalarmapp.cpp:2473
+#: kalarmapp.cpp:2478
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid ""
@@ -3549,19 +3549,19 @@ msgid ""
 "(no terminal selected for command alarms)"
 msgstr "Yahlulekile ukuphumelelisa umyalelo:"
 
-#: kalarmapp.cpp:2626
+#: kalarmapp.cpp:2631
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Error creating temporary script file"
 msgstr "Impazamo ukuvula ifayile !!"
 
-#: kalarmapp.cpp:2722
+#: kalarmapp.cpp:2727
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Pre-alarm action:"
 msgstr "&Yenza Iialarms"
 
-#: kalarmapp.cpp:2728
+#: kalarmapp.cpp:2733
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Post-alarm action:"
@@ -4020,7 +4020,7 @@ msgstr ""
 msgid "Copyright © 2001-%1, David Jarvie"
 msgstr ""
 
-#: mainwindow.cpp:442
+#: mainwindow.cpp:451
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4030,118 +4030,118 @@ msgstr ""
 "Ayikwazi ukulayisha phezulu icalendar kwi\n"
 "'%1'"
 
-#: mainwindow.cpp:462
+#: mainwindow.cpp:471
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Templates..."
 msgstr "Ukungaqgibeki kwe Alarm"
 
-#: mainwindow.cpp:466 templatedlg.cpp:74
+#: mainwindow.cpp:475 templatedlg.cpp:74
 #, fuzzy, kde-format
 #| msgid "&New..."
 msgctxt "@action"
 msgid "New"
 msgstr "&Entsha..."
 
-#: mainwindow.cpp:472
+#: mainwindow.cpp:481
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Create Template..."
 msgstr "Alarm Entsha"
 
-#: mainwindow.cpp:476
+#: mainwindow.cpp:485
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Copy..."
 msgstr "&Guqula kancinane..."
 
-#: mainwindow.cpp:481 resourceselector.cpp:302
+#: mainwindow.cpp:490 resourceselector.cpp:302
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Edit..."
 msgstr "&Guqula kancinane..."
 
-#: mainwindow.cpp:486
+#: mainwindow.cpp:495
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Delete"
 msgstr "Cima i Alarm"
 
-#: mainwindow.cpp:492
+#: mainwindow.cpp:501
 #, kde-format
 msgctxt "@action"
 msgid "Delete Without Confirmation"
 msgstr ""
 
-#: mainwindow.cpp:497
+#: mainwindow.cpp:506
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Reactivate"
 msgstr "Sebenzisa %1"
 
-#: mainwindow.cpp:516
+#: mainwindow.cpp:525
 #, kde-format
 msgctxt "@action"
 msgid "Wake From Suspend..."
 msgstr ""
 
-#: mainwindow.cpp:528
+#: mainwindow.cpp:537
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Show Archived Alarms"
 msgstr "Hlela i Alarm"
 
-#: mainwindow.cpp:533
+#: mainwindow.cpp:542
 #, fuzzy, kde-format
 #| msgid "Show in System &Tray"
 msgctxt "@action"
 msgid "Show in System Tray"
 msgstr "Bonisa kwi Ndlela &Itreyi"
 
-#: mainwindow.cpp:537
+#: mainwindow.cpp:546
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Show Calendars"
 msgstr "URL ye fayile ye calendar"
 
-#: mainwindow.cpp:541
+#: mainwindow.cpp:550
 #, kde-format
 msgctxt "@action"
 msgid "Show Date Selector"
 msgstr ""
 
-#: mainwindow.cpp:554
+#: mainwindow.cpp:563
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Import Alarms..."
 msgstr "Alarm Entsha"
 
-#: mainwindow.cpp:560
+#: mainwindow.cpp:569
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Import Birthdays..."
 msgstr "Alarm Entsha"
 
-#: mainwindow.cpp:565
+#: mainwindow.cpp:574
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Export Selected Alarms..."
 msgstr "Alarm Entsha"
 
-#: mainwindow.cpp:569 resourceselector.cpp:320
+#: mainwindow.cpp:578 resourceselector.cpp:320
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Export..."
 msgstr "Alarm Entsha"
 
-#: mainwindow.cpp:573
+#: mainwindow.cpp:582
 #, fuzzy, kde-format
 #| msgid "&Refresh Alarms"
 msgctxt "@action"
 msgid "Refresh Alarms"
 msgstr "&Hlaziya i Alarms"
 
-#: mainwindow.cpp:820
+#: mainwindow.cpp:829
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Do you really want to delete the selected alarm?"
@@ -4149,7 +4149,7 @@ msgid_plural "Do you really want to delete the %1 selected alarms?"
 msgstr[0] "Ufuna ngokwenene ukucima i alarm ekhetiweyo?"
 msgstr[1] "Ungaba uyafuna ukucima %1 alams ezikhetiweyo?"
 
-#: mainwindow.cpp:822
+#: mainwindow.cpp:831
 #, fuzzy, kde-format
 #| msgid "Delete Alarm"
 #| msgid_plural "Delete Alarms"
@@ -4159,43 +4159,43 @@ msgid_plural "Delete Alarms"
 msgstr[0] "Cima i Alarm"
 msgstr[1] "Cima i Alarms"
 
-#: mainwindow.cpp:823 recurrenceedit.cpp:318 templatedlg.cpp:93
+#: mainwindow.cpp:832 recurrenceedit.cpp:318 templatedlg.cpp:93
 #, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Delete"
 msgstr "Cima i Alarm"
 
-#: mainwindow.cpp:910
+#: mainwindow.cpp:919
 #, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Skip Alarm"
 msgstr "Alarm Entsha"
 
-#: mainwindow.cpp:911
+#: mainwindow.cpp:920
 #, fuzzy, kde-format
 msgctxt "@label:textbox"
 msgid "Number of activations to skip:"
 msgstr "&Akukho phinda-phindo"
 
-#: mainwindow.cpp:942
+#: mainwindow.cpp:955
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide Archived Alarms"
 msgstr "Hlela i Alarm"
 
-#: mainwindow.cpp:943
+#: mainwindow.cpp:956
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid "Show Archived Alarms"
 msgstr "Hlela i Alarm"
 
-#: mainwindow.cpp:1019
+#: mainwindow.cpp:1036
 #, kde-format
 msgctxt "@info"
 msgid "Import birthdays"
 msgstr ""
 
-#: mainwindow.cpp:1271
+#: mainwindow.cpp:1296
 #, fuzzy, kde-format
 #| msgctxt "Hours and Minutes"
 #| msgid "%1H %2M"
@@ -4203,73 +4203,73 @@ msgctxt "@action Undo/Redo [action]"
 msgid "%1 %2"
 msgstr "%1H %2M"
 
-#: mainwindow.cpp:1272
+#: mainwindow.cpp:1297
 #, fuzzy, kde-format
 msgctxt "@action Undo [action]: message"
 msgid "%1 %2: %3"
 msgstr "%1H %2M"
 
-#: mainwindow.cpp:1338
+#: mainwindow.cpp:1363
 #, kde-format
 msgid ""
 "<qt>This will hide the menu bar completely. You can show it again by typing "
 "%1.</qt>"
 msgstr ""
 
-#: mainwindow.cpp:1340
+#: mainwindow.cpp:1365
 #, fuzzy, kde-format
 msgid "Hide menu bar"
 msgstr "Hlela i Alarm"
 
-#: mainwindow.cpp:1579
+#: mainwindow.cpp:1604
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox"
 msgid "Display Alarm"
 msgstr "&Yenza Iialarms"
 
-#: mainwindow.cpp:1581
+#: mainwindow.cpp:1606
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox"
 msgid "Email Alarm"
 msgstr "&Yenza Iialarms"
 
-#: mainwindow.cpp:1583
+#: mainwindow.cpp:1608
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox"
 msgid "Command Alarm"
 msgstr "Um&yalelo"
 
-#: mainwindow.cpp:1585
+#: mainwindow.cpp:1610
 #, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Alarm Type"
 msgstr "Ukungaqgibeki kwe Alarm"
 
-#: mainwindow.cpp:1586
+#: mainwindow.cpp:1611
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Choose alarm type to create:"
 msgstr "Alarm Entsha"
 
-#: mainwindow.cpp:1720
+#: mainwindow.cpp:1745
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Enable"
 msgstr "&Yenza Iialarms"
 
-#: mainwindow.cpp:1720
+#: mainwindow.cpp:1745
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Disable"
 msgstr "&Yenza Iialarms"
 
-#: mainwindow.cpp:1779
+#: mainwindow.cpp:1804
 #, kde-format
 msgctxt "@action"
 msgid "Skip..."
 msgstr ""
 
-#: mainwindow.cpp:1779
+#: mainwindow.cpp:1804
 #, fuzzy, kde-format
 #| msgid "Cancel if late"
 msgctxt "@action"
@@ -8177,20 +8177,20 @@ msgstr ""
 "Cima i Alarm\n"
 "Cima i Alarms"
 
-#: wakedlg.cpp:40
+#: wakedlg.cpp:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Wake From Suspend"
 msgstr ""
 
-#: wakedlg.cpp:146
+#: wakedlg.cpp:147
 #, fuzzy, kde-format
 #| msgid "Next scheduled date and time of the alarm"
 msgctxt "@info"
 msgid "Cannot schedule wakeup time for a date-only alarm"
 msgstr "Elandelayo imini nexesha lwe alatrm"
 
-#: wakedlg.cpp:150
+#: wakedlg.cpp:151
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""

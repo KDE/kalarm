@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kalarm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 01:06+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2021-05-15 16:59+0100\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian\n"
@@ -395,19 +395,19 @@ msgstr "Aplicația la autostart"
 msgid "Command line arguments to pass to application"
 msgstr "Co&mandă"
 
-#: birthdaydlg.cpp:51
+#: birthdaydlg.cpp:52
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Birthdays From KAddressBook"
 msgstr "Importați zilele de naștere din agenda K"
 
-#: birthdaydlg.cpp:65 editdlg.cpp:246
+#: birthdaydlg.cpp:66 editdlg.cpp:246
 #, fuzzy, kde-format
 msgctxt "@label:textbox"
 msgid "Alarm name:"
 msgstr "Lista de alarme"
 
-#: birthdaydlg.cpp:70 editdlg.cpp:254
+#: birthdaydlg.cpp:71 editdlg.cpp:254
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -415,27 +415,27 @@ msgid ""
 "be unique."
 msgstr ""
 
-#: birthdaydlg.cpp:77
+#: birthdaydlg.cpp:78
 #, fuzzy, kde-format
 #| msgid "Birthday: "
 msgctxt "@info"
 msgid "Birthday: "
 msgstr "ZI DE NAȘTERE"
 
-#: birthdaydlg.cpp:80
+#: birthdaydlg.cpp:81
 #, fuzzy, kde-format
 #| msgid "Alarm Text"
 msgctxt "@title:group"
 msgid "Alarm Text"
 msgstr "Text alarmă"
 
-#: birthdaydlg.cpp:83 prefdlg.cpp:2024
+#: birthdaydlg.cpp:84 prefdlg.cpp:2024
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Prefix:"
 msgstr "Prefix:"
 
-#: birthdaydlg.cpp:90
+#: birthdaydlg.cpp:91
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -445,14 +445,14 @@ msgstr ""
 "Introduceți textul care să apară înainte de numele persoanei în mesajul "
 "alarmei, incluzând oricâte spații necesare la sfârșit."
 
-#: birthdaydlg.cpp:94
+#: birthdaydlg.cpp:95
 #, fuzzy, kde-format
 #| msgid "S&uffix:"
 msgctxt "@label:textbox"
 msgid "Suffix:"
 msgstr "&Sufix:"
 
-#: birthdaydlg.cpp:101
+#: birthdaydlg.cpp:102
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -462,14 +462,14 @@ msgstr ""
 "Introduceți textul care să apară după numele persoanei în mesajul alarmei, "
 "incluzând oricâte spații necesare la început."
 
-#: birthdaydlg.cpp:105
+#: birthdaydlg.cpp:106
 #, fuzzy, kde-format
 #| msgid "Birthday"
 msgctxt "@title:group"
 msgid "Select Birthdays"
 msgstr "Zi de naștere"
 
-#: birthdaydlg.cpp:135
+#: birthdaydlg.cpp:136
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -485,20 +485,20 @@ msgstr ""
 "selecta mai multe zile de naștere în același moment prin glisarea cursorului "
 "peste listă sau făcând clic în timp ce țineți apăsat Ctrl sau Shift.</para>"
 
-#: birthdaydlg.cpp:141
+#: birthdaydlg.cpp:142
 #, fuzzy, kde-format
 #| msgid "Alarm Configuration"
 msgctxt "@title:group"
 msgid "Alarm Configuration"
 msgstr "Configurare alarmă"
 
-#: birthdaydlg.cpp:161
+#: birthdaydlg.cpp:162
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Check to display a reminder in advance of or after the birthday."
 msgstr "Verificați să apară un memento înainte sau după ziua de naștere."
 
-#: birthdaydlg.cpp:162
+#: birthdaydlg.cpp:163
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -510,7 +510,7 @@ msgstr ""
 "afișa un memento. Acest lucru este în plus față de alarma care este afișată "
 "pe ziua de naștere."
 
-#: birthdaydlg.cpp:164
+#: birthdaydlg.cpp:165
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -519,13 +519,13 @@ msgstr ""
 "Selectați dacă un memento ar trebui să fie declanșat înainte sau după ziua "
 "de naștere."
 
-#: birthdaydlg.cpp:197 recurrenceedit.cpp:142
+#: birthdaydlg.cpp:198 recurrenceedit.cpp:142
 #, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Sub-Repetition"
 msgstr "Configurare alarmă"
 
-#: birthdaydlg.cpp:199
+#: birthdaydlg.cpp:200
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Set up an additional alarm repetition"
@@ -3480,13 +3480,13 @@ msgctxt "@title:window"
 msgid "Choose Alarm Font & Color"
 msgstr "Font și culoare"
 
-#: functions.cpp:147
+#: functions.cpp:148
 #, kde-format
 msgctxt "@action"
 msgid "Stop Play"
 msgstr "Oprește redarea"
 
-#: functions.cpp:197
+#: functions.cpp:198
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Enable &Alarms"
@@ -3494,14 +3494,14 @@ msgctxt "@action"
 msgid "Enable Alarms"
 msgstr "&Activează alarmele"
 
-#: functions.cpp:223
+#: functions.cpp:224
 #, fuzzy, kde-format
 #| msgid "Alarm List"
 msgctxt "@action"
 msgid "Spread Windows"
 msgstr "Lista de alarme"
 
-#: functions.cpp:948
+#: functions.cpp:949
 #, fuzzy, kde-format
 #| msgctxt "@info/plain"
 #| msgid "Calendar Files"
@@ -3509,7 +3509,7 @@ msgctxt "@title:window"
 msgid "Import Calendar Files"
 msgstr "Fișiere calendar"
 
-#: functions.cpp:1009
+#: functions.cpp:1010
 #, fuzzy, kde-format
 #| msgctxt "@info/plain"
 #| msgid "Calendar Files"
@@ -3517,19 +3517,19 @@ msgctxt "@item:inlistbox File type selection filter"
 msgid "Calendar Files"
 msgstr "Fișiere calendar"
 
-#: functions.cpp:1010
+#: functions.cpp:1011
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Export Calendar"
 msgstr "Alegeți calendarul de exportat"
 
-#: functions.cpp:1035
+#: functions.cpp:1036
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Error loading calendar to append to:<nl/><filename>%1</filename>"
 msgstr "Nu pot deschide calendarul:<nl/><filename>%1</filename>"
 
-#: functions.cpp:1074
+#: functions.cpp:1075
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "Failed to save new calendar to:<nl/><filename>%1</filename>"
@@ -3537,7 +3537,7 @@ msgstr ""
 "Nu pot pune calendar pe\n"
 "'%1'"
 
-#: functions.cpp:1095
+#: functions.cpp:1096
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot upload new calendar to:<nl/><filename>%1</filename>"
@@ -3545,37 +3545,37 @@ msgstr ""
 "Nu pot deschide calendarul:\n"
 "%1"
 
-#: functions.cpp:1114
+#: functions.cpp:1115
 #, kde-format
 msgctxt "@info"
 msgid "Unable to show alarms in KOrganizer"
 msgstr "Imposibil să fie arătate alarmele în KOrganizer"
 
-#: functions.cpp:1115
+#: functions.cpp:1116
 #, kde-format
 msgctxt "@info"
 msgid "Unable to show alarm in KOrganizer"
 msgstr "Imposibil să fie arătată alarma în KOrganizer"
 
-#: functions.cpp:1118
+#: functions.cpp:1119
 #, kde-format
 msgctxt "@info"
 msgid "Unable to update alarm in KOrganizer"
 msgstr "Imposibil să fie actualizată alarma în KOrganizer"
 
-#: functions.cpp:1121
+#: functions.cpp:1122
 #, kde-format
 msgctxt "@info"
 msgid "Unable to delete alarms from KOrganizer"
 msgstr "Imposibil să fie șterse alarmele din KOrganizer"
 
-#: functions.cpp:1122
+#: functions.cpp:1123
 #, kde-format
 msgctxt "@info"
 msgid "Unable to delete alarm from KOrganizer"
 msgstr "Imposibil să fie ștearsă alarma din KOrganizer"
 
-#: functions.cpp:1132
+#: functions.cpp:1133
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info"
 #| msgid "<para>%1</para><para>(Error communicating with KOrganizer)</para>"
@@ -3583,45 +3583,45 @@ msgctxt "@info"
 msgid "<para>%1</para><para>(Could not start KOrganizer)</para>"
 msgstr "<para>%1</para><para>(Eroare de comunicare cu KOrganizer)</para>"
 
-#: functions.cpp:1135
+#: functions.cpp:1136
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1</para><para>(KOrganizer not fully started)</para>"
 msgstr "<para>%1</para><para>(KOrganizer nu este pe deplin început)</para>"
 
-#: functions.cpp:1138
+#: functions.cpp:1139
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1</para><para>(Error communicating with KOrganizer)</para>"
 msgstr "<para>%1</para><para>(Eroare de comunicare cu KOrganizer)</para>"
 
-#: functions.cpp:1388
+#: functions.cpp:1397
 #, kde-format
 msgctxt "info"
 msgid "The scheduled Wake from Suspend has been cancelled."
 msgstr "Programarea Trezire de la Suspendare a fost anulată."
 
-#: functions.cpp:1422
+#: functions.cpp:1431
 #, kde-format
 msgctxt "@info"
 msgid "Error obtaining authorization (%1)"
 msgstr "Eroare de obținerea a autorizației (%1)"
 
-#: functions.cpp:1471
+#: functions.cpp:1480
 #, kde-format
 msgctxt "@info"
 msgid "You must enable a template calendar to save the template in"
 msgstr ""
 "Trebuie să activați un șablon de calendar pentru a salva șablonul în el"
 
-#: functions.cpp:1695
+#: functions.cpp:1704
 #, kde-kuit-format
 msgctxt "@info Please set the 'From' email address..."
 msgid "<para>%1</para><para>Please set it in the Configuration dialog.</para>"
 msgstr ""
 "<para>%1</para><para>Vă rigăm să-l setați în câmpul Configurare.</para>"
 
-#: functions.cpp:1699
+#: functions.cpp:1708
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3631,67 +3631,67 @@ msgstr ""
 "<para>Alarmele sunt dezactivate în prezent.</para><para>Doriți să activați "
 "alarmele acum?</para>"
 
-#: functions.cpp:1700
+#: functions.cpp:1709
 #, kde-format
 msgctxt "@action:button"
 msgid "Enable"
 msgstr "Activează"
 
-#: functions.cpp:1700
+#: functions.cpp:1709
 #, kde-format
 msgctxt "@action:button"
 msgid "Keep Disabled"
 msgstr "Păstrează dezactivate"
 
-#: functions.cpp:2070
+#: functions.cpp:2087
 #, kde-format
 msgctxt "@info"
 msgid "Error saving alarms"
 msgstr "Eroare la salvarea alarmelor"
 
-#: functions.cpp:2071
+#: functions.cpp:2088
 #, kde-format
 msgctxt "@info"
 msgid "Error saving alarm"
 msgstr "Eroale la salvarea alarmei"
 
-#: functions.cpp:2074
+#: functions.cpp:2091
 #, kde-format
 msgctxt "@info"
 msgid "Error deleting alarms"
 msgstr "Eroare la ștergerea alarmelor"
 
-#: functions.cpp:2075
+#: functions.cpp:2092
 #, kde-format
 msgctxt "@info"
 msgid "Error deleting alarm"
 msgstr "Eroare la ștergerea alarmei"
 
-#: functions.cpp:2078
+#: functions.cpp:2095
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Error saving reactivated alarms"
 msgstr "Șterge toate alarmele existente expirate."
 
-#: functions.cpp:2079
+#: functions.cpp:2096
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Error saving reactivated alarm"
 msgstr "Șterge toate alarmele existente expirate."
 
-#: functions.cpp:2082
+#: functions.cpp:2099
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Error saving alarm templates"
 msgstr "Eroare la citirea cărții de adrese"
 
-#: functions.cpp:2083
+#: functions.cpp:2100
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Error saving alarm template"
 msgstr "Eroare la citirea cărții de adrese"
 
-#: kalarmapp.cpp:831
+#: kalarmapp.cpp:832
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3700,25 +3700,25 @@ msgstr ""
 "Renunțarea va dezactiva alarmele (o dată ce toate ferestrele cu mesaje de "
 "alarmă sunt închise)."
 
-#: kalarmapp.cpp:841
+#: kalarmapp.cpp:842
 #, kde-format
 msgctxt "@info"
 msgid "Quitting will cancel the scheduled Wake from Suspend."
 msgstr "Renunțarea va anula trezirea programată de la suspendare."
 
-#: kalarmapp.cpp:1058
+#: kalarmapp.cpp:1059
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Cannot create alarm: No default calendar is defined"
 msgstr ""
 
-#: kalarmapp.cpp:1072
+#: kalarmapp.cpp:1073
 #, fuzzy, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Error creating alarm"
 msgstr "Eroare la citirea cărții de adrese"
 
-#: kalarmapp.cpp:1128
+#: kalarmapp.cpp:1129
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info:shell"
 #| msgid ""
@@ -3730,7 +3730,7 @@ msgstr ""
 "<icode>%1</icode>: Evenimentul <resource>%2</resource> nu a fost găsit sau "
 "nu este redactabil"
 
-#: kalarmapp.cpp:1440
+#: kalarmapp.cpp:1445
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3739,7 +3739,7 @@ msgid ""
 "Calendars</interface> to check or change calendar statuses."
 msgstr ""
 
-#: kalarmapp.cpp:1480
+#: kalarmapp.cpp:1485
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info:shell"
 #| msgid ""
@@ -3751,7 +3751,7 @@ msgstr ""
 "<icode>%1</icode>: Evenimentul <resource>%2</resource> nu a fost găsit sau "
 "nu este redactabil"
 
-#: kalarmapp.cpp:1508
+#: kalarmapp.cpp:1513
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3761,7 +3761,7 @@ msgid ""
 "statuses."
 msgstr ""
 
-#: kalarmapp.cpp:1516
+#: kalarmapp.cpp:1521
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3772,7 +3772,7 @@ msgid ""
 "interface>."
 msgstr ""
 
-#: kalarmapp.cpp:2473
+#: kalarmapp.cpp:2478
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid "Failed to execute command (shell access not authorized)"
@@ -3782,19 +3782,19 @@ msgid ""
 "(no terminal selected for command alarms)"
 msgstr "Eșec la execuția comenzii (acces la consolă neautorizat)"
 
-#: kalarmapp.cpp:2626
+#: kalarmapp.cpp:2631
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Error creating temporary script file"
 msgstr "Eroare la citirea cărții de adrese"
 
-#: kalarmapp.cpp:2722
+#: kalarmapp.cpp:2727
 #, kde-format
 msgctxt "@info"
 msgid "Pre-alarm action:"
 msgstr "Acțiune pre-alarmă:"
 
-#: kalarmapp.cpp:2728
+#: kalarmapp.cpp:2733
 #, kde-format
 msgctxt "@info"
 msgid "Post-alarm action:"
@@ -4309,7 +4309,7 @@ msgstr "Mesaj de alarmă personal, comandă și email programator pentru KDE"
 msgid "Copyright © 2001-%1, David Jarvie"
 msgstr "Drept de autor 2001-2011, David Jarvie"
 
-#: mainwindow.cpp:442
+#: mainwindow.cpp:451
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4319,7 +4319,7 @@ msgstr ""
 "Nu pot pune calendar pe\n"
 "'%1'"
 
-#: mainwindow.cpp:462
+#: mainwindow.cpp:471
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "&Templates..."
@@ -4327,14 +4327,14 @@ msgctxt "@action"
 msgid "Templates..."
 msgstr "Șa&bloane..."
 
-#: mainwindow.cpp:466 templatedlg.cpp:74
+#: mainwindow.cpp:475 templatedlg.cpp:74
 #, fuzzy, kde-format
 #| msgid "&New..."
 msgctxt "@action"
 msgid "New"
 msgstr "Nou"
 
-#: mainwindow.cpp:472
+#: mainwindow.cpp:481
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Create Tem&plate..."
@@ -4342,7 +4342,7 @@ msgctxt "@action"
 msgid "Create Template..."
 msgstr "Crează șablon..."
 
-#: mainwindow.cpp:476
+#: mainwindow.cpp:485
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "&Copy..."
@@ -4350,25 +4350,25 @@ msgctxt "@action"
 msgid "Copy..."
 msgstr "&Copiere..."
 
-#: mainwindow.cpp:481 resourceselector.cpp:302
+#: mainwindow.cpp:490 resourceselector.cpp:302
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Edit..."
 msgstr "Editare..."
 
-#: mainwindow.cpp:486
+#: mainwindow.cpp:495
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Delete"
 msgstr "Șterge"
 
-#: mainwindow.cpp:492
+#: mainwindow.cpp:501
 #, kde-format
 msgctxt "@action"
 msgid "Delete Without Confirmation"
 msgstr "Șterge fără confirmare"
 
-#: mainwindow.cpp:497
+#: mainwindow.cpp:506
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Reac&tivate"
@@ -4376,7 +4376,7 @@ msgctxt "@action"
 msgid "Reactivate"
 msgstr "Reac&tivează"
 
-#: mainwindow.cpp:516
+#: mainwindow.cpp:525
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Wake From Suspend"
@@ -4384,7 +4384,7 @@ msgctxt "@action"
 msgid "Wake From Suspend..."
 msgstr "Trezire din suspendare"
 
-#: mainwindow.cpp:528
+#: mainwindow.cpp:537
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Show Archived Alarms"
@@ -4392,7 +4392,7 @@ msgctxt "@action"
 msgid "Show Archived Alarms"
 msgstr "Arată alarmele arhivate"
 
-#: mainwindow.cpp:533
+#: mainwindow.cpp:542
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Show in System &Tray"
@@ -4400,7 +4400,7 @@ msgctxt "@action"
 msgid "Show in System Tray"
 msgstr "Arată în &tava de sistem"
 
-#: mainwindow.cpp:537
+#: mainwindow.cpp:546
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Show &Calendars"
@@ -4408,13 +4408,13 @@ msgctxt "@action"
 msgid "Show Calendars"
 msgstr "Arată &calendare"
 
-#: mainwindow.cpp:541
+#: mainwindow.cpp:550
 #, kde-format
 msgctxt "@action"
 msgid "Show Date Selector"
 msgstr ""
 
-#: mainwindow.cpp:554
+#: mainwindow.cpp:563
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Import &Alarms..."
@@ -4422,7 +4422,7 @@ msgctxt "@action"
 msgid "Import Alarms..."
 msgstr "Importă &alarme..."
 
-#: mainwindow.cpp:560
+#: mainwindow.cpp:569
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Import &Birthdays..."
@@ -4430,7 +4430,7 @@ msgctxt "@action"
 msgid "Import Birthdays..."
 msgstr "Importă &zile de naștere..."
 
-#: mainwindow.cpp:565
+#: mainwindow.cpp:574
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "E&xport Selected Alarms..."
@@ -4438,7 +4438,7 @@ msgctxt "@action"
 msgid "Export Selected Alarms..."
 msgstr "E&xportă alarmele alese..."
 
-#: mainwindow.cpp:569 resourceselector.cpp:320
+#: mainwindow.cpp:578 resourceselector.cpp:320
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "E&xport..."
@@ -4446,7 +4446,7 @@ msgctxt "@action"
 msgid "Export..."
 msgstr "E&xportă..."
 
-#: mainwindow.cpp:573
+#: mainwindow.cpp:582
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "&Refresh Alarms"
@@ -4454,7 +4454,7 @@ msgctxt "@action"
 msgid "Refresh Alarms"
 msgstr "&Reîmprospătează alarme"
 
-#: mainwindow.cpp:820
+#: mainwindow.cpp:829
 #, kde-format
 msgctxt "@info"
 msgid "Do you really want to delete the selected alarm?"
@@ -4463,7 +4463,7 @@ msgstr[0] "Sigur ștergeți alarma aleasă?"
 msgstr[1] "Sigur ștergeți cele %1 alarme alese?"
 msgstr[2] "Sigur ștergeți cele %1 de alarme alese?"
 
-#: mainwindow.cpp:822
+#: mainwindow.cpp:831
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Alarm"
@@ -4472,13 +4472,13 @@ msgstr[0] "Șterge alarma"
 msgstr[1] "Șterge alarmele"
 msgstr[2] "Șterge alarmele"
 
-#: mainwindow.cpp:823 recurrenceedit.cpp:318 templatedlg.cpp:93
+#: mainwindow.cpp:832 recurrenceedit.cpp:318 templatedlg.cpp:93
 #, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Delete"
 msgstr "Șterge"
 
-#: mainwindow.cpp:910
+#: mainwindow.cpp:919
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "View Alarm"
@@ -4486,7 +4486,7 @@ msgctxt "@title:window"
 msgid "Skip Alarm"
 msgstr "Alarmă nouă"
 
-#: mainwindow.cpp:911
+#: mainwindow.cpp:920
 #, fuzzy, kde-format
 #| msgctxt "@option:radio"
 #| msgid "Number of repetitions:"
@@ -4494,79 +4494,79 @@ msgctxt "@label:textbox"
 msgid "Number of activations to skip:"
 msgstr "Număr de repetiții:"
 
-#: mainwindow.cpp:942
+#: mainwindow.cpp:955
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide Archived Alarms"
 msgstr "Ascunde alarmele arhivate"
 
-#: mainwindow.cpp:943
+#: mainwindow.cpp:956
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show Archived Alarms"
 msgstr "Arată alarmele arhivate"
 
-#: mainwindow.cpp:1019
+#: mainwindow.cpp:1036
 #, kde-format
 msgctxt "@info"
 msgid "Import birthdays"
 msgstr "Importă zile de naștere"
 
-#: mainwindow.cpp:1271
+#: mainwindow.cpp:1296
 #, kde-format
 msgctxt "@action Undo/Redo [action]"
 msgid "%1 %2"
 msgstr "%1 %2"
 
-#: mainwindow.cpp:1272
+#: mainwindow.cpp:1297
 #, kde-format
 msgctxt "@action Undo [action]: message"
 msgid "%1 %2: %3"
 msgstr "%1 %2: %3"
 
-#: mainwindow.cpp:1338
+#: mainwindow.cpp:1363
 #, kde-format
 msgid ""
 "<qt>This will hide the menu bar completely. You can show it again by typing "
 "%1.</qt>"
 msgstr ""
 
-#: mainwindow.cpp:1340
+#: mainwindow.cpp:1365
 #, fuzzy, kde-format
 msgid "Hide menu bar"
 msgstr "Editare alarmă"
 
-#: mainwindow.cpp:1579
+#: mainwindow.cpp:1604
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Display Alarm"
 msgstr "Alarmă de ecran"
 
-#: mainwindow.cpp:1581
+#: mainwindow.cpp:1606
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Email Alarm"
 msgstr "Alarmă email"
 
-#: mainwindow.cpp:1583
+#: mainwindow.cpp:1608
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Command Alarm"
 msgstr "Comandă de alarmă"
 
-#: mainwindow.cpp:1585
+#: mainwindow.cpp:1610
 #, kde-format
 msgctxt "@title:window"
 msgid "Alarm Type"
 msgstr "Tip alarmă"
 
-#: mainwindow.cpp:1586
+#: mainwindow.cpp:1611
 #, kde-format
 msgctxt "@info"
 msgid "Choose alarm type to create:"
 msgstr "Alegeți tipul de alarmă de creat:"
 
-#: mainwindow.cpp:1720
+#: mainwindow.cpp:1745
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Enable"
@@ -4574,19 +4574,19 @@ msgctxt "@action"
 msgid "Enable"
 msgstr "Activează"
 
-#: mainwindow.cpp:1720
+#: mainwindow.cpp:1745
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Disable"
 msgstr "Dezactivat"
 
-#: mainwindow.cpp:1779
+#: mainwindow.cpp:1804
 #, kde-format
 msgctxt "@action"
 msgid "Skip..."
 msgstr ""
 
-#: mainwindow.cpp:1779
+#: mainwindow.cpp:1804
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Cancel if late"
@@ -8878,19 +8878,19 @@ msgctxt "@info"
 msgid "Reactivate multiple alarms"
 msgstr "Reactivează alarme multiple"
 
-#: wakedlg.cpp:40
+#: wakedlg.cpp:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Wake From Suspend"
 msgstr "Trezire din suspendare"
 
-#: wakedlg.cpp:146
+#: wakedlg.cpp:147
 #, kde-format
 msgctxt "@info"
 msgid "Cannot schedule wakeup time for a date-only alarm"
 msgstr "Nu se poate programa timpul de trezire pentru o alarmă numai cu dată"
 
-#: wakedlg.cpp:150
+#: wakedlg.cpp:151
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info"
 #| msgid ""

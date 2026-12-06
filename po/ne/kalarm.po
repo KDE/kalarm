@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kalarm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 01:06+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2007-09-07 11:50+0545\n"
 "Last-Translator: Nabin Gautam <nabin@mpp.org.np>\n"
 "Language-Team: Nepali <info@mpp.org.np>\n"
@@ -414,21 +414,21 @@ msgstr ""
 msgid "Command line arguments to pass to application"
 msgstr "आदेश संसूचक"
 
-#: birthdaydlg.cpp:51
+#: birthdaydlg.cpp:52
 #, fuzzy, kde-format
 #| msgid "Import Birthdays From KAddressBook"
 msgctxt "@title:window"
 msgid "Import Birthdays From KAddressBook"
 msgstr "केडीई ठेगाना पुस्तकबाट जन्मदिन आयात गर्नुहोस्"
 
-#: birthdaydlg.cpp:65 editdlg.cpp:246
+#: birthdaydlg.cpp:66 editdlg.cpp:246
 #, fuzzy, kde-format
 #| msgid "Alarm Type"
 msgctxt "@label:textbox"
 msgid "Alarm name:"
 msgstr "संसूचक प्रकार"
 
-#: birthdaydlg.cpp:70 editdlg.cpp:254
+#: birthdaydlg.cpp:71 editdlg.cpp:254
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -436,28 +436,28 @@ msgid ""
 "be unique."
 msgstr ""
 
-#: birthdaydlg.cpp:77
+#: birthdaydlg.cpp:78
 #, fuzzy, kde-format
 #| msgid "Birthday: "
 msgctxt "@info"
 msgid "Birthday: "
 msgstr "जन्म दिन: "
 
-#: birthdaydlg.cpp:80
+#: birthdaydlg.cpp:81
 #, fuzzy, kde-format
 #| msgid "Alarm Text"
 msgctxt "@title:group"
 msgid "Alarm Text"
 msgstr "संसूचक पाठ"
 
-#: birthdaydlg.cpp:83 prefdlg.cpp:2024
+#: birthdaydlg.cpp:84 prefdlg.cpp:2024
 #, fuzzy, kde-format
 #| msgid "Prefix:"
 msgctxt "@label:textbox"
 msgid "Prefix:"
 msgstr "उपसर्ग:"
 
-#: birthdaydlg.cpp:90
+#: birthdaydlg.cpp:91
 #, fuzzy, kde-format
 #| msgid ""
 #| "Enter text to appear before the person's name in the alarm message, "
@@ -470,14 +470,14 @@ msgstr ""
 "संसूचक सन्देशमा, कुनै पनि आवश्यक पछ्याउने खाली स्थान समाविष्ट, व्यक्तिको नाम अगाडि देखिने "
 "पाठ प्रविष्ट गर्नुहोस् ।"
 
-#: birthdaydlg.cpp:94
+#: birthdaydlg.cpp:95
 #, fuzzy, kde-format
 #| msgid "Suffix:"
 msgctxt "@label:textbox"
 msgid "Suffix:"
 msgstr "प्रत्यय:"
 
-#: birthdaydlg.cpp:101
+#: birthdaydlg.cpp:102
 #, fuzzy, kde-format
 #| msgid ""
 #| "Enter text to appear after the person's name in the alarm message, "
@@ -490,14 +490,14 @@ msgstr ""
 "संसूचक सन्देशमा कुनै पनि आवश्यक अगुवा खाली स्थान समावेश गरेर, व्यक्तिको नाम पछाडि देखिने "
 "पाठ प्रविष्ट गर्नुहोस् ।"
 
-#: birthdaydlg.cpp:105
+#: birthdaydlg.cpp:106
 #, fuzzy, kde-format
 #| msgid "Select Birthdays"
 msgctxt "@title:group"
 msgid "Select Birthdays"
 msgstr "जन्मदिन चयन गर्नुहोस्"
 
-#: birthdaydlg.cpp:135
+#: birthdaydlg.cpp:136
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "Select birthdays to set alarms for.\n"
@@ -520,21 +520,21 @@ msgstr ""
 "तपाईँले सूचीको माथि माउस तानेर वा Ctrl वा Shift थिच्दा माउस क्लिक गरेर धेरै जन्मदिन "
 "चयन गर्न सक्नुहुन्छ ।"
 
-#: birthdaydlg.cpp:141
+#: birthdaydlg.cpp:142
 #, fuzzy, kde-format
 #| msgid "Alarm Configuration"
 msgctxt "@title:group"
 msgid "Alarm Configuration"
 msgstr "संसूचक कन्फिगरेसन"
 
-#: birthdaydlg.cpp:161
+#: birthdaydlg.cpp:162
 #, fuzzy, kde-format
 #| msgid "Check to display a reminder in advance of the birthday."
 msgctxt "@info:whatsthis"
 msgid "Check to display a reminder in advance of or after the birthday."
 msgstr "जन्म दिनको पहिला सचेतक प्रदर्शन गर्न चिनो लगाउनुहोस् ।"
 
-#: birthdaydlg.cpp:162
+#: birthdaydlg.cpp:163
 #, fuzzy, kde-format
 #| msgid ""
 #| "Enter the number of days before each birthday to display a reminder. This "
@@ -548,21 +548,21 @@ msgstr ""
 "सचेतक प्रदर्शन गर्न प्रत्येक जन्मदिनका अगाडि दिनका सङ्ख्या प्रविष्ट गर्नुहोस् । जन्मदिनमा "
 "संसूचकको अतिरिक्त संसूचन गर्न यो प्रदर्शन गरिन्छ ।"
 
-#: birthdaydlg.cpp:164
+#: birthdaydlg.cpp:165
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select whether the reminder should be triggered before or after the birthday."
 msgstr ""
 
-#: birthdaydlg.cpp:197 recurrenceedit.cpp:142
+#: birthdaydlg.cpp:198 recurrenceedit.cpp:142
 #, fuzzy, kde-format
 #| msgid "Simple Repetition"
 msgctxt "@action:button"
 msgid "Sub-Repetition"
 msgstr "साधारण पुनरावृत्ति"
 
-#: birthdaydlg.cpp:199
+#: birthdaydlg.cpp:200
 #, fuzzy, kde-format
 #| msgid "Set up an additional alarm repetition"
 msgctxt "@info:whatsthis"
@@ -3743,47 +3743,47 @@ msgctxt "@title:window"
 msgid "Choose Alarm Font & Color"
 msgstr "संसूचक फन्ट र रङ रोज्नुहोस्"
 
-#: functions.cpp:147
+#: functions.cpp:148
 #, kde-format
 msgctxt "@action"
 msgid "Stop Play"
 msgstr ""
 
-#: functions.cpp:197
+#: functions.cpp:198
 #, fuzzy, kde-format
 #| msgid "Enable &Alarms"
 msgctxt "@action"
 msgid "Enable Alarms"
 msgstr "संसूचक सक्षम पार्नुहोस्"
 
-#: functions.cpp:223
+#: functions.cpp:224
 #, fuzzy, kde-format
 #| msgid "Alarm List"
 msgctxt "@action"
 msgid "Spread Windows"
 msgstr "संसूचक सूची"
 
-#: functions.cpp:948
+#: functions.cpp:949
 #, fuzzy, kde-format
 #| msgid "Calendar Files"
 msgctxt "@title:window"
 msgid "Import Calendar Files"
 msgstr "क्यालेन्डर फाइल"
 
-#: functions.cpp:1009
+#: functions.cpp:1010
 #, fuzzy, kde-format
 #| msgid "Calendar Files"
 msgctxt "@item:inlistbox File type selection filter"
 msgid "Calendar Files"
 msgstr "क्यालेन्डर फाइल"
 
-#: functions.cpp:1010
+#: functions.cpp:1011
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Export Calendar"
 msgstr ""
 
-#: functions.cpp:1035
+#: functions.cpp:1036
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "Cannot upload calendar to\n"
@@ -3794,7 +3794,7 @@ msgstr ""
 "'%1'\n"
 "मा क्यालेन्डर अनलोड गर्न सकिँदैन"
 
-#: functions.cpp:1074
+#: functions.cpp:1075
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "Failed to save calendar to\n"
@@ -3805,7 +3805,7 @@ msgstr ""
 "'%1' मा\n"
 "क्यालेन्डर बचत गर्न असफल"
 
-#: functions.cpp:1095
+#: functions.cpp:1096
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "Cannot upload calendar to\n"
@@ -3816,42 +3816,42 @@ msgstr ""
 "'%1'\n"
 "मा क्यालेन्डर अनलोड गर्न सकिँदैन"
 
-#: functions.cpp:1114
+#: functions.cpp:1115
 #, fuzzy, kde-format
 #| msgid "Unable to show alarms in KOrganizer"
 msgctxt "@info"
 msgid "Unable to show alarms in KOrganizer"
 msgstr "केडीई आयोजकमा संसूचक देखाउन असमर्थ"
 
-#: functions.cpp:1115
+#: functions.cpp:1116
 #, fuzzy, kde-format
 #| msgid "Unable to show alarm in KOrganizer"
 msgctxt "@info"
 msgid "Unable to show alarm in KOrganizer"
 msgstr "केडीई आयोजकमा संसूचक देखाउन असमर्थ"
 
-#: functions.cpp:1118
+#: functions.cpp:1119
 #, fuzzy, kde-format
 #| msgid "Unable to update alarm in KOrganizer"
 msgctxt "@info"
 msgid "Unable to update alarm in KOrganizer"
 msgstr "केडीई आयोजकमा संसूचक अद्यावधिक गर्न असमर्थ"
 
-#: functions.cpp:1121
+#: functions.cpp:1122
 #, fuzzy, kde-format
 #| msgid "Unable to delete alarms from KOrganizer"
 msgctxt "@info"
 msgid "Unable to delete alarms from KOrganizer"
 msgstr "केडीई आयोजकबाट संसूचक मेट्न असमर्थ"
 
-#: functions.cpp:1122
+#: functions.cpp:1123
 #, fuzzy, kde-format
 #| msgid "Unable to delete alarm from KOrganizer"
 msgctxt "@info"
 msgid "Unable to delete alarm from KOrganizer"
 msgstr "केडीई आयोजकबाट संसूचक मेट्न असमर्थ"
 
-#: functions.cpp:1132
+#: functions.cpp:1133
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "%1\n"
@@ -3862,7 +3862,7 @@ msgstr ""
 "%1\n"
 "तपाईँ परिवर्तन बचत गर्ने चाहानामा निश्चित हुनुहुन्छ ?"
 
-#: functions.cpp:1135
+#: functions.cpp:1136
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "%1\n"
@@ -3873,7 +3873,7 @@ msgstr ""
 "%1\n"
 "तपाईँ परिवर्तन बचत गर्ने चाहानामा निश्चित हुनुहुन्छ ?"
 
-#: functions.cpp:1138
+#: functions.cpp:1139
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "%1\n"
@@ -3884,26 +3884,26 @@ msgstr ""
 "%1\n"
 "तपाईँ परिवर्तन बचत गर्ने चाहानामा निश्चित हुनुहुन्छ ?"
 
-#: functions.cpp:1388
+#: functions.cpp:1397
 #, kde-format
 msgctxt "info"
 msgid "The scheduled Wake from Suspend has been cancelled."
 msgstr ""
 
-#: functions.cpp:1422
+#: functions.cpp:1431
 #, kde-format
 msgctxt "@info"
 msgid "Error obtaining authorization (%1)"
 msgstr ""
 
-#: functions.cpp:1471
+#: functions.cpp:1480
 #, fuzzy, kde-format
 #| msgid "You must select a resource to save the alarm in"
 msgctxt "@info"
 msgid "You must enable a template calendar to save the template in"
 msgstr "तपाईँले संसूचकलाई बचत गर्न संसाधन चयन गर्नुपर्दछ"
 
-#: functions.cpp:1695
+#: functions.cpp:1704
 #, fuzzy, kde-kuit-format
 #| msgctxt "Please set the 'From' email address..."
 #| msgid ""
@@ -3915,7 +3915,7 @@ msgstr ""
 "%1\n"
 "कृपया यसलाई प्राथमिकता संवादमा सेट गर्नुहोस् ।"
 
-#: functions.cpp:1699
+#: functions.cpp:1708
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "Alarms are currently disabled.\n"
@@ -3928,77 +3928,77 @@ msgstr ""
 "संसूचक हालै अक्षम पारिएका छन् ।\n"
 "तपाईँ संसूचक अहिले सक्षम पार्न चाहनुहुन्छ ?"
 
-#: functions.cpp:1700
+#: functions.cpp:1709
 #, fuzzy, kde-format
 #| msgid "Enable"
 msgctxt "@action:button"
 msgid "Enable"
 msgstr "सक्षम पार्नुहोस्"
 
-#: functions.cpp:1700
+#: functions.cpp:1709
 #, fuzzy, kde-format
 #| msgid "Keep Disabled"
 msgctxt "@action:button"
 msgid "Keep Disabled"
 msgstr "अक्षम राख्नुहोस्"
 
-#: functions.cpp:2070
+#: functions.cpp:2087
 #, fuzzy, kde-format
 #| msgid "Error saving alarms"
 msgctxt "@info"
 msgid "Error saving alarms"
 msgstr "संसूचक बचत गर्दा त्रुटि"
 
-#: functions.cpp:2071
+#: functions.cpp:2088
 #, fuzzy, kde-format
 #| msgid "Error saving alarm"
 msgctxt "@info"
 msgid "Error saving alarm"
 msgstr "संसूचक बचत गर्दा त्रुटि"
 
-#: functions.cpp:2074
+#: functions.cpp:2091
 #, fuzzy, kde-format
 #| msgid "Error deleting alarms"
 msgctxt "@info"
 msgid "Error deleting alarms"
 msgstr "संसूचक मेट्दा त्रुटि"
 
-#: functions.cpp:2075
+#: functions.cpp:2092
 #, fuzzy, kde-format
 #| msgid "Error deleting alarm"
 msgctxt "@info"
 msgid "Error deleting alarm"
 msgstr "संसूचक मेट्दा त्रुटि"
 
-#: functions.cpp:2078
+#: functions.cpp:2095
 #, fuzzy, kde-format
 #| msgid "Error saving reactivated alarms"
 msgctxt "@info"
 msgid "Error saving reactivated alarms"
 msgstr "पुन: सक्रिय पारिएका संसूचक बचत गर्दा त्रुटि"
 
-#: functions.cpp:2079
+#: functions.cpp:2096
 #, fuzzy, kde-format
 #| msgid "Error saving reactivated alarm"
 msgctxt "@info"
 msgid "Error saving reactivated alarm"
 msgstr "पुन: सक्रिय पारिएका संसूचक बचत गर्दा त्रुटि"
 
-#: functions.cpp:2082
+#: functions.cpp:2099
 #, fuzzy, kde-format
 #| msgid "Error saving alarm templates"
 msgctxt "@info"
 msgid "Error saving alarm templates"
 msgstr "संसूचक टेम्प्लेट बचत गर्दा त्रुटि"
 
-#: functions.cpp:2083
+#: functions.cpp:2100
 #, fuzzy, kde-format
 #| msgid "Error saving alarm template"
 msgctxt "@info"
 msgid "Error saving alarm template"
 msgstr "संसूचक टेम्प्लेट बचत गर्दा त्रुटि"
 
-#: kalarmapp.cpp:831
+#: kalarmapp.cpp:832
 #, fuzzy, kde-format
 #| msgid ""
 #| "Quitting will disable alarms\n"
@@ -4010,33 +4010,33 @@ msgstr ""
 "अन्त्य गर्दा संसूचक अक्षम हुन्छन्\n"
 "(एकपटक सबै संसूचक सन्देश सञ्झ्याल बन्द हुन्छन्) ।"
 
-#: kalarmapp.cpp:841
+#: kalarmapp.cpp:842
 #, kde-format
 msgctxt "@info"
 msgid "Quitting will cancel the scheduled Wake from Suspend."
 msgstr ""
 
-#: kalarmapp.cpp:1058
+#: kalarmapp.cpp:1059
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Cannot create alarm: No default calendar is defined"
 msgstr ""
 
-#: kalarmapp.cpp:1072
+#: kalarmapp.cpp:1073
 #, fuzzy, kde-kuit-format
 #| msgid "Error recreating alarm"
 msgctxt "@info:shell"
 msgid "Error creating alarm"
 msgstr "संसूचक पुन: सिर्जना गर्दा त्रुटि"
 
-#: kalarmapp.cpp:1128
+#: kalarmapp.cpp:1129
 #, fuzzy, kde-kuit-format
 #| msgid "%1: Event %2 not found, or not editable"
 msgctxt "@info:shell"
 msgid "%1: Event <resource>%2</resource> not found, or not unique"
 msgstr "%1: घटना %2 फेला परेन, वा सम्पादनयोग्य छैन"
 
-#: kalarmapp.cpp:1440
+#: kalarmapp.cpp:1445
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4045,14 +4045,14 @@ msgid ""
 "Calendars</interface> to check or change calendar statuses."
 msgstr ""
 
-#: kalarmapp.cpp:1480
+#: kalarmapp.cpp:1485
 #, fuzzy, kde-kuit-format
 #| msgid "%1: Event %2 not found, or not editable"
 msgctxt "@info:shell"
 msgid "%1: Event <resource>%2</resource> not found, or not editable"
 msgstr "%1: घटना %2 फेला परेन, वा सम्पादनयोग्य छैन"
 
-#: kalarmapp.cpp:1508
+#: kalarmapp.cpp:1513
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4062,7 +4062,7 @@ msgid ""
 "statuses."
 msgstr ""
 
-#: kalarmapp.cpp:1516
+#: kalarmapp.cpp:1521
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4073,7 +4073,7 @@ msgid ""
 "interface>."
 msgstr ""
 
-#: kalarmapp.cpp:2473
+#: kalarmapp.cpp:2478
 #, fuzzy, kde-format
 #| msgid "Failed to execute command (shell access not authorized):"
 msgctxt "@info"
@@ -4082,21 +4082,21 @@ msgid ""
 "(no terminal selected for command alarms)"
 msgstr "आदेश कार्यान्वयन गर्न असफल (शेल पहुँच आधिकारिक छैन):"
 
-#: kalarmapp.cpp:2626
+#: kalarmapp.cpp:2631
 #, fuzzy, kde-format
 #| msgid "Error creating temporary script file"
 msgctxt "@info"
 msgid "Error creating temporary script file"
 msgstr "अस्थायी स्क्रिप्ट फाइल सिर्जना गर्दा त्रुटि"
 
-#: kalarmapp.cpp:2722
+#: kalarmapp.cpp:2727
 #, fuzzy, kde-format
 #| msgid "Pre-alarm action:"
 msgctxt "@info"
 msgid "Pre-alarm action:"
 msgstr "संसूचक पुर्वको कार्य:"
 
-#: kalarmapp.cpp:2728
+#: kalarmapp.cpp:2733
 #, fuzzy, kde-format
 #| msgid "Post-alarm action:"
 msgctxt "@info"
@@ -4658,7 +4658,7 @@ msgstr "केडीई का लागि व्यक्तिगत सं�
 msgid "Copyright © 2001-%1, David Jarvie"
 msgstr "प्रतिलिपि अधिकार २००१-२००७, डेभिड जार्भे"
 
-#: mainwindow.cpp:442
+#: mainwindow.cpp:451
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "Failure to create menus\n"
@@ -4671,131 +4671,131 @@ msgstr ""
 "मेनु सिर्जना गर्न असफल\n"
 "(सम्भवत %1 छुटेको वा बिग्रिएको हुनुपर्छ)"
 
-#: mainwindow.cpp:462
+#: mainwindow.cpp:471
 #, fuzzy, kde-format
 #| msgid "&Templates..."
 msgctxt "@action"
 msgid "Templates..."
 msgstr "टेम्प्लेट..."
 
-#: mainwindow.cpp:466 templatedlg.cpp:74
+#: mainwindow.cpp:475 templatedlg.cpp:74
 #, fuzzy, kde-format
 #| msgid "&New..."
 msgctxt "@action"
 msgid "New"
 msgstr "नयाँ..."
 
-#: mainwindow.cpp:472
+#: mainwindow.cpp:481
 #, fuzzy, kde-format
 #| msgid "Create Tem&plate..."
 msgctxt "@action"
 msgid "Create Template..."
 msgstr "टेम्प्लेट सिर्जना गर्नुहोस्..."
 
-#: mainwindow.cpp:476
+#: mainwindow.cpp:485
 #, fuzzy, kde-format
 #| msgid "&Copy..."
 msgctxt "@action"
 msgid "Copy..."
 msgstr "प्रतिलिपि बनाउनुहोस्..."
 
-#: mainwindow.cpp:481 resourceselector.cpp:302
+#: mainwindow.cpp:490 resourceselector.cpp:302
 #, fuzzy, kde-format
 #| msgid "Edit..."
 msgctxt "@action"
 msgid "Edit..."
 msgstr "सम्पादन गर्नुहोस्..."
 
-#: mainwindow.cpp:486
+#: mainwindow.cpp:495
 #, fuzzy, kde-format
 #| msgid "Delete"
 msgctxt "@action"
 msgid "Delete"
 msgstr "मेट्नुहोस्"
 
-#: mainwindow.cpp:492
+#: mainwindow.cpp:501
 #, fuzzy, kde-format
 #| msgid "Resource Configuration"
 msgctxt "@action"
 msgid "Delete Without Confirmation"
 msgstr "संसाधन कन्फिगरेसन"
 
-#: mainwindow.cpp:497
+#: mainwindow.cpp:506
 #, fuzzy, kde-format
 #| msgid "Reac&tivate"
 msgctxt "@action"
 msgid "Reactivate"
 msgstr "पुन: सक्रिय पार्नुहोस्"
 
-#: mainwindow.cpp:516
+#: mainwindow.cpp:525
 #, kde-format
 msgctxt "@action"
 msgid "Wake From Suspend..."
 msgstr ""
 
-#: mainwindow.cpp:528
+#: mainwindow.cpp:537
 #, fuzzy, kde-format
 #| msgid "Show Archived Alarms"
 msgctxt "@action"
 msgid "Show Archived Alarms"
 msgstr "सङ्ग्रहित संसूचक देखाउनुहोस्"
 
-#: mainwindow.cpp:533
+#: mainwindow.cpp:542
 #, fuzzy, kde-format
 #| msgid "Show in System &Tray"
 msgctxt "@action"
 msgid "Show in System Tray"
 msgstr "प्रणाली ट्रेमा देखाउनुहोस्"
 
-#: mainwindow.cpp:537
+#: mainwindow.cpp:546
 #, fuzzy, kde-format
 #| msgid "Calendar Files"
 msgctxt "@action"
 msgid "Show Calendars"
 msgstr "क्यालेन्डर फाइल"
 
-#: mainwindow.cpp:541
+#: mainwindow.cpp:550
 #, kde-format
 msgctxt "@action"
 msgid "Show Date Selector"
 msgstr ""
 
-#: mainwindow.cpp:554
+#: mainwindow.cpp:563
 #, fuzzy, kde-format
 #| msgid "Import &Alarms..."
 msgctxt "@action"
 msgid "Import Alarms..."
 msgstr "संसूचक आयात गर्नुहोस्..."
 
-#: mainwindow.cpp:560
+#: mainwindow.cpp:569
 #, fuzzy, kde-format
 #| msgid "Import &Birthdays..."
 msgctxt "@action"
 msgid "Import Birthdays..."
 msgstr "जन्मदिन आयात गर्नुहोस्..."
 
-#: mainwindow.cpp:565
+#: mainwindow.cpp:574
 #, fuzzy, kde-format
 #| msgid "Import &Alarms..."
 msgctxt "@action"
 msgid "Export Selected Alarms..."
 msgstr "संसूचक आयात गर्नुहोस्..."
 
-#: mainwindow.cpp:569 resourceselector.cpp:320
+#: mainwindow.cpp:578 resourceselector.cpp:320
 #, fuzzy, kde-format
 #| msgid "Im&port..."
 msgctxt "@action"
 msgid "Export..."
 msgstr "आयात गर्नुहोस्..."
 
-#: mainwindow.cpp:573
+#: mainwindow.cpp:582
 #, fuzzy, kde-format
 #| msgid "&Refresh Alarms"
 msgctxt "@action"
 msgid "Refresh Alarms"
 msgstr "संसूचक ताजा पार्नुहोस्"
 
-#: mainwindow.cpp:820
+#: mainwindow.cpp:829
 #, fuzzy, kde-format
 #| msgid "Do you really want to delete the selected alarm?"
 #| msgid_plural "Do you really want to delete the %1 selected alarms?"
@@ -4805,7 +4805,7 @@ msgid_plural "Do you really want to delete the %1 selected alarms?"
 msgstr[0] "तपाईँ वास्तवमै चयन गरिएको संसूचक मेट्न चाहनुहुन्छ ?"
 msgstr[1] "तपाईँ वास्तवमै चयन गरिएका संसूचक %1 मेट्न चाहनुहुन्छ ?"
 
-#: mainwindow.cpp:822
+#: mainwindow.cpp:831
 #, fuzzy, kde-format
 #| msgid "Delete Alarm"
 #| msgid_plural "Delete Alarms"
@@ -4815,49 +4815,49 @@ msgid_plural "Delete Alarms"
 msgstr[0] "संसूचक मेट्नुहोस्"
 msgstr[1] "संसूचक मेट्नुहोस्"
 
-#: mainwindow.cpp:823 recurrenceedit.cpp:318 templatedlg.cpp:93
+#: mainwindow.cpp:832 recurrenceedit.cpp:318 templatedlg.cpp:93
 #, fuzzy, kde-format
 #| msgid "Delete"
 msgctxt "@action:button"
 msgid "Delete"
 msgstr "मेट्नुहोस्"
 
-#: mainwindow.cpp:910
+#: mainwindow.cpp:919
 #, fuzzy, kde-format
 #| msgid "View Alarm"
 msgctxt "@title:window"
 msgid "Skip Alarm"
 msgstr "संसूचक हेर्नुहोस्"
 
-#: mainwindow.cpp:911
+#: mainwindow.cpp:920
 #, fuzzy, kde-format
 #| msgid "Number of repetitions:"
 msgctxt "@label:textbox"
 msgid "Number of activations to skip:"
 msgstr "पुनरावृत्तिको सङ्ख्या:"
 
-#: mainwindow.cpp:942
+#: mainwindow.cpp:955
 #, fuzzy, kde-format
 #| msgid "Hide Archived Alarms"
 msgctxt "@info:tooltip"
 msgid "Hide Archived Alarms"
 msgstr "सङ्ग्रहित संसूचक लुकाउनुहोस्"
 
-#: mainwindow.cpp:943
+#: mainwindow.cpp:956
 #, fuzzy, kde-format
 #| msgid "Show Archived Alarms"
 msgctxt "@info:tooltip"
 msgid "Show Archived Alarms"
 msgstr "सङ्ग्रहित संसूचक देखाउनुहोस्"
 
-#: mainwindow.cpp:1019
+#: mainwindow.cpp:1036
 #, fuzzy, kde-format
 #| msgid "Import birthdays"
 msgctxt "@info"
 msgid "Import birthdays"
 msgstr "जन्मदिन आयात गर्नुहोस्"
 
-#: mainwindow.cpp:1271
+#: mainwindow.cpp:1296
 #, fuzzy, kde-format
 #| msgctxt "Undo-action: message"
 #| msgid "%1: %2"
@@ -4865,7 +4865,7 @@ msgctxt "@action Undo/Redo [action]"
 msgid "%1 %2"
 msgstr "%1: %2"
 
-#: mainwindow.cpp:1272
+#: mainwindow.cpp:1297
 #, fuzzy, kde-format
 #| msgctxt "Undo [action]: message"
 #| msgid "%1 %2: %3"
@@ -4873,74 +4873,74 @@ msgctxt "@action Undo [action]: message"
 msgid "%1 %2: %3"
 msgstr "%1 %2: %3"
 
-#: mainwindow.cpp:1338
+#: mainwindow.cpp:1363
 #, kde-format
 msgid ""
 "<qt>This will hide the menu bar completely. You can show it again by typing "
 "%1.</qt>"
 msgstr ""
 
-#: mainwindow.cpp:1340
+#: mainwindow.cpp:1365
 #, kde-format
 msgid "Hide menu bar"
 msgstr ""
 
-#: mainwindow.cpp:1579
+#: mainwindow.cpp:1604
 #, fuzzy, kde-format
 #| msgid "Display Alarms"
 msgctxt "@item:inlistbox"
 msgid "Display Alarm"
 msgstr "संसूचक प्रदर्शन गर्नुहोस्"
 
-#: mainwindow.cpp:1581
+#: mainwindow.cpp:1606
 #, fuzzy, kde-format
 #| msgid "Email Alarms"
 msgctxt "@item:inlistbox"
 msgid "Email Alarm"
 msgstr "इमेल संसूचक"
 
-#: mainwindow.cpp:1583
+#: mainwindow.cpp:1608
 #, fuzzy, kde-format
 #| msgid "Command Alarms"
 msgctxt "@item:inlistbox"
 msgid "Command Alarm"
 msgstr "आदेश संसूचक"
 
-#: mainwindow.cpp:1585
+#: mainwindow.cpp:1610
 #, fuzzy, kde-format
 #| msgid "Alarm Type"
 msgctxt "@title:window"
 msgid "Alarm Type"
 msgstr "संसूचक प्रकार"
 
-#: mainwindow.cpp:1586
+#: mainwindow.cpp:1611
 #, fuzzy, kde-format
 #| msgid "Choose Alarm Template"
 msgctxt "@info"
 msgid "Choose alarm type to create:"
 msgstr "संसूचक टेम्प्लेट रोज्नुहोस्"
 
-#: mainwindow.cpp:1720
+#: mainwindow.cpp:1745
 #, fuzzy, kde-format
 #| msgid "Enable"
 msgctxt "@action"
 msgid "Enable"
 msgstr "सक्षम पार्नुहोस्"
 
-#: mainwindow.cpp:1720
+#: mainwindow.cpp:1745
 #, fuzzy, kde-format
 #| msgid "Disabled"
 msgctxt "@action"
 msgid "Disable"
 msgstr "अक्षम"
 
-#: mainwindow.cpp:1779
+#: mainwindow.cpp:1804
 #, kde-format
 msgctxt "@action"
 msgid "Skip..."
 msgstr ""
 
-#: mainwindow.cpp:1779
+#: mainwindow.cpp:1804
 #, fuzzy, kde-format
 #| msgid "Cancel if late"
 msgctxt "@action"
@@ -9465,20 +9465,20 @@ msgctxt "@info"
 msgid "Reactivate multiple alarms"
 msgstr "बहुविध संसूचक पुन: सक्रिय पार्नुहोस्"
 
-#: wakedlg.cpp:40
+#: wakedlg.cpp:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Wake From Suspend"
 msgstr ""
 
-#: wakedlg.cpp:146
+#: wakedlg.cpp:147
 #, fuzzy, kde-format
 #| msgid "Next scheduled date and time of the alarm"
 msgctxt "@info"
 msgid "Cannot schedule wakeup time for a date-only alarm"
 msgstr "पछिल्लो संसूचकको तालिकावद्ध मिति र समय"
 
-#: wakedlg.cpp:150
+#: wakedlg.cpp:151
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
