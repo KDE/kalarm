@@ -51,6 +51,7 @@
   <name xml:lang="ta">கேயலாரம்</name>
   <name xml:lang="tr">KAlarm</name>
   <name xml:lang="uk">KAlarm</name>
+  <name xml:lang="uz">KAlarm</name>
   <name xml:lang="zh-CN">KAlarm</name>
   <name xml:lang="zh-TW">KAlarm</name>
   <summary>Personal Alarm Scheduler</summary>
@@ -99,6 +100,7 @@
   <summary xml:lang="tr">Kişisel Alarm Zamanlayıcısı</summary>
   <summary xml:lang="ug">شەخسىي قوڭغۇراق كۈنتەرتىپلىگۈچ</summary>
   <summary xml:lang="uk">Персональний планувальник нагадувань</summary>
+  <summary xml:lang="uz">Şaxsiy budilniklar rejalaştiruvçisi</summary>
   <summary xml:lang="zh-CN">个人闹钟计划程序</summary>
   <summary xml:lang="zh-TW">個人鬧鐘排程程式</summary>
   <developer id="org.kde">
@@ -142,6 +144,7 @@
     <p xml:lang="ta">கே.டீ.யீ. வழங்கும் கேயலாரம், வருங்காலத்தில் தூண்டப்பட வேண்டிய அலாரங்களை, கட்டளைகளை, மற்றும் அஞ்சல்களை திட்டமிட உதவும் செயலி ஆகும்</p>
     <p xml:lang="tr">KAlarm, KDE tarafından yapılan bir kişisel alarm iletisi, komut ve e-posta zamanlayıcısıdır</p>
     <p xml:lang="uk">KAlarm — інструмент від KDE для складання розкладу повідомлень, команд і поштових повідомлень для нагадування.</p>
+    <p xml:lang="uz">KAlarm — KDE tomonidan yaratilgan şaxsiy budilnik xabari, buyruq va e-poçta rejalaştiruvçi ilovasi</p>
     <p xml:lang="zh-CN">KAlarm 是由 KDE 打造的个人消息、命令闹钟和电子邮件计划程序</p>
     <p xml:lang="zh-TW">KAlarm 是款由 KDE 出品的應用程式，可以設定個人化的鬧鐘訊息、指令或排程發送電子郵件</p>
     <p>Features:</p>
@@ -193,6 +196,7 @@
     <p xml:lang="tr">Özellikler:</p>
     <p xml:lang="ug">ئىقتىدار:</p>
     <p xml:lang="uk">Можливості:</p>
+    <p xml:lang="uz">Imkoniyatlar:</p>
     <p xml:lang="zh-CN">功能：</p>
     <p xml:lang="zh-TW">功能：</p>
     <ul>
@@ -238,6 +242,7 @@
       <li xml:lang="ta">விருப்பமான உரையையோ, குறிப்பிட்ட கட்டளையின் விளைவையோ, ஓர் கோப்பின் உள்ளடக்கத்தையோ அலாரங்களில் காட்டலாம்.</li>
       <li xml:lang="tr">Alarmları kendi metin iletinizle, bir komut tarafından üretilen metinle veya metin veya görsel dosyasıyla gösterin.</li>
       <li xml:lang="uk">показ нагадувань з визначеним вами текстовим повідомленням, текстом, який створюється вказаною вами командою, або файлом зображення;</li>
+      <li xml:lang="uz">Öz matnli xabaringiz, buyruq orqali yaratilgan matn yoki matn yoxud rasm fayli yordamida budilniklarni körsatiş.</li>
       <li xml:lang="zh-CN">显示自定义闹钟消息。消息可以是命令输出、一段文本或一张图片。</li>
       <li xml:lang="zh-TW">用您自己寫的文字訊息，或是某個指令的輸出，或是文字檔，或是影像檔來顯示鬧鐘。</li>
       <li>Audible alarm using a sound file</li>
@@ -282,6 +287,7 @@
       <li xml:lang="ta">தனிப்பயன் ஒலிக்கோப்பைப் பயன்படுத்தும் ஓசை அலாரம்</li>
       <li xml:lang="tr">Bir ses dosyasıyla sesli alarm</li>
       <li xml:lang="uk">можливість створення звукових нагадувань на основі файлів звукових даних;</li>
+      <li xml:lang="uz">Tovuş faylidan foydalanuvçi ovozli budilnik</li>
       <li xml:lang="zh-CN">可自定义铃声的闹钟</li>
       <li xml:lang="zh-TW">可以使用音效檔</li>
       <li>Recurring alarm on an hours/minutes, daily, weekly, monthly or annual basis, or set it to trigger every time you log in.</li>
@@ -326,6 +332,7 @@
       <li xml:lang="ta">மணிநேர, நிமிட, நாளாந்த, வாராந்த, மாதாந்த, அல்லது வருடாந்த அடிப்படையிலோ, நுழையும் ஒவ்வொரு முறையுமோ, அலாரங்களை மீளநிகழ செய்யலாம்.</li>
       <li xml:lang="tr">Saatlik/dakikalık, günlük, haftalık, aylık veya yıllık yineleyen alarmlar veya her oturum açtığınızda tetiklenecek biçimde ayarlayın.</li>
       <li xml:lang="uk">повторення нагадування із вказаним інтервалом у годинах, хвилинах, щодня, щомісяця, щорічно або можливість налаштовування нагадування, яке буде показано під час реєстрації у системі;</li>
+      <li xml:lang="uz">Soatlik/daqiqalik, kunlik, haftalik, oylik yoki yillik takrorlanadigan budilnik yoxud har safar tizimga kirganingizda işga tuşadigan qilib sozlaş.</li>
       <li xml:lang="zh-CN">按小时/分钟、天、星期、月、年或以每次登录重复响铃的闹钟。</li>
       <li xml:lang="zh-TW">可以設定重複鬧鐘時間，從幾分鐘/幾小時/每天/每週/每月或每年都可以，或是設定成每次登入時都觸發。</li>
       <li>Display alarms color and font customization</li>
@@ -369,6 +376,7 @@
       <li xml:lang="sv">Inställning av färg och teckensnitt för visade alarm</li>
       <li xml:lang="tr">Alarm rengi ve yazı tipi özelleştirmesini göster</li>
       <li xml:lang="uk">можливість визначення кольору та шрифту тексту нагадування;</li>
+      <li xml:lang="uz">Körsatuvçi budilniklar rangi va şriftini moslaş</li>
       <li xml:lang="zh-CN">自定义闹钟消息的字体和颜色</li>
       <li xml:lang="zh-TW">顯示鬧鐘顏色與自訂字型</li>
       <li>Support for multiple alarm calendars, which for example enables you to share alarms between a laptop and desktop computer.</li>
@@ -412,6 +420,7 @@
       <li xml:lang="sv">Stöd för flera alarmkalendrar, som exempelvis gör det möjligt att dela alarm mellan en bärbar dator och en skrivbordsdator.</li>
       <li xml:lang="tr">Birden çok alarm takvimi desteği; örneğin dizüstü ve masaüstü bilgisayar arasında alarm paylaşımına olanak tanır.</li>
       <li xml:lang="uk">підтримка роботи з декількома календарями нагадувань, що, наприклад, уможливлює використання єдиного календаря на ноутбуці і робочій станції.</li>
+      <li xml:lang="uz">Bir neçta budilnik taqvimlarini qöllab-quvvatlaş, masalan, bu noutbuk va stol kompyuteri örtasida budilniklarni ulaşiş imkonini beradi.</li>
       <li xml:lang="zh-CN">支持多个闹钟日历，可以让您在笔记本电脑和台式机之间共享闹钟。</li>
       <li xml:lang="zh-TW">支援多重鬧鐘行事曆，例如可以讓您在筆記型電腦與桌上型電腦間分享鬧鐘。</li>
     </ul>
@@ -469,6 +478,7 @@
       <caption xml:lang="sv">Inställningsfönstret i Kalarm med test av ett meddelandealarm</caption>
       <caption xml:lang="tr">Bir sınama iletisi alarmı içeren KAlarm yapılandırma penceresi</caption>
       <caption xml:lang="uk">Вікно налаштовування KAlarm із тестовим нагадуванням у форматі повідомлення</caption>
+      <caption xml:lang="uz">Sinov xabarli budilnik bilan KAlarm sozlamalari oynasi</caption>
       <caption xml:lang="zh-CN">KAlarm 配置窗口，同时展示了一个测试闹钟</caption>
       <caption xml:lang="zh-TW">包含測試訊息通知的 KAlarm 設定視窗</caption>
       <image>https://kde.org/images/screenshots/kalarm.png</image>
@@ -504,6 +514,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -514,6 +525,7 @@
           <li xml:lang="ca-valencia">Mostra el botó d'ajornament a la finestra de missatge d'alarma visualitzades sobre aplicacions a pantalla completa a X11.</li>
           <li xml:lang="cs">Zobrazit tlačítko Odložit v okně s hlášením upomínky, pokud je toto okno zobrazeno nad aplikacemi X11 v režimu celé obrazovky.</li>
           <li xml:lang="es">Mostrar el botón «Diferir» en la ventana del mensaje de la alarma cuando se muestra sobre aplicaciones de X11 a pantalla completa.</li>
+          <li xml:lang="fi">näytetään hälytysviesti-ikkunassa viivästyspainike koko näytön X11-ohjelmien yllä</li>
           <li xml:lang="fr">Afficher le bouton « Rejeter » dans les fenêtres de messages d'alarme lors de leurs affichages au dessus d'applications en plein écran sous X11.</li>
           <li xml:lang="ia">Monstra button de Differer in le fenestra de message de alarma quando  monstrate sur applicationes de schermo plen X11.</li>
           <li xml:lang="it">Mostra il pulsante Rinvia nella finestra di messaggio di avviso quando viene mostrata sopra le applicazioni a con decorazione normale sopra applicazioni X11 a tutto schermo.</li>
@@ -526,6 +538,7 @@
           <li xml:lang="sl">Prikaži gumb Odloži v oknu z alarmnimi sporočili, ko je prikazan čez celozaslonske aplikacije X11.</li>
           <li xml:lang="tr">X11 tam ekran uygulamaları üzerinde görüntülendiğinde, Ertele düğmesini alarm iletisi penceresinde göster</li>
           <li xml:lang="uk">Реалізовано показ кнопки «Відкласти» у вікні повідомлення будильника при показі у повноекранних програмах у X11.</li>
+          <li xml:lang="uz">X11 töliq ekranli ilovalari ustida körsatilganda budilnik xabari oynasida Keyinga qoldiriş tugmasini körsatiş.</li>
           <li xml:lang="zh-CN">在 X11 全屏应用上方时在闹钟消息窗口中显示延迟提醒按钮。</li>
         </ul>
       </description>
@@ -556,6 +569,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -581,6 +595,7 @@
           <li xml:lang="sv">Rätta krasch när alarm undantar helger.</li>
           <li xml:lang="tr">Alarm tatillerde çalmadığında oluşan çökmeyi önle</li>
           <li xml:lang="uk">Усунено аварійне завершення роботи для нагадувань, у яких виключено свята.</li>
+          <li xml:lang="uz">Budilnik bayramlarni istisno qilganda yuz beradigan nosozlikni tuzatiş.</li>
           <li xml:lang="zh-CN">修复闹钟不包括假日时的崩溃。</li>
           <li>Fix skipped alarms not triggering unless KAlarm is restarted.</li>
           <li xml:lang="ar">إصلاح مشكلة عدم انطلاق المنبهات المتخطاة ما لم يعاد تشغيل تطبيق منبهك.</li>
@@ -603,6 +618,7 @@
           <li xml:lang="sv">Rätta överhoppade alarm som inte utlösas om Kalarm inte startas om.</li>
           <li xml:lang="tr">KAlarm yeniden başlatılmadığı sürece atlanan alarmların tetiklenmemesi sorununu düzelt</li>
           <li xml:lang="uk">Виправлено невмикання пропущених нагадувань без перезапуску KAlarm.</li>
+          <li xml:lang="uz">KAlarm qayta işga tuşirilmagunça ötkazib yuborilgan budilniklar işga tuşmasligi xatosini tuzatiş.</li>
           <li xml:lang="zh-CN">修复跳过的提醒不被触发，除非重新启动 KAlarm。</li>
         </ul>
       </description>
@@ -634,6 +650,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -658,6 +675,7 @@
           <li xml:lang="sv">Tillhandahåller möjlighet att hoppa över nästa fåtal upprepningar/delupprepningar av ett alarm.</li>
           <li xml:lang="tr">Bir alarmın tekrarlarını ve alt tekrarlarını atlama için altyapı</li>
           <li xml:lang="uk">Надано можливість пропустити наступні кілька повторень/підповторень нагадування.</li>
+          <li xml:lang="uz">Budilnikning keyingi bir neçta takrorlanişlarini/qayta takrorlanişlarini ötkazib yuboriş imkoniyatini taqdim etiş.</li>
           <li xml:lang="zh-CN">提供跳过提醒接下来几次重复/子重复的功能。</li>
           <li>Provide Edit Alarm dialog option to override notification inhibition or display over X11 full screen applications.</li>
           <li xml:lang="ar">توفير خيار في مربع حوار ”تحرير التنبيهات“ لتجاوز حظر الإشعارات أو عرضها فوق تطبيقات X11 التي تعمل بوضع ملء الشاشة.</li>
@@ -680,6 +698,7 @@
           <li xml:lang="sv">Tillhandahåll alternativ i dialogrutan Redigera larm för att överskrida förhindra underrättelser eller visa över X11-fullskärmsprogram.</li>
           <li xml:lang="tr">X11 tam ekran uygulamalarının bildirim geçersiz kılma veya atlama durumu için alarm düzenleme seçeneği</li>
           <li xml:lang="uk">Додано пункт редагування діалогового вікна сповіщень для скасування блокування сповіщень або їх показу над повноекранних вікнами програм X11.</li>
+          <li xml:lang="uz">Budilnikni tahrirlaş oynasida bildirişnomalarni töxtatişni bekor qiliş yoki X11 töliq ekranli ilovalari ustida körsatiş parametrini qöşiş.</li>
           <li xml:lang="zh-CN">提供“编辑提醒对话框选项，以覆盖通知抑制或在 X11 全屏应用程序上显示。</li>
           <li>Only show options for Late cancel/Reminder in Edit Alarm dialog when they are enabled.</li>
           <li xml:lang="ar">لا تُظهر خيارات ”الإلغاء المتأخر“ و”التذكير“ في مربع حوار ”تحرير التنبيه“ إلا إذا كانت مفعّلة.</li>
@@ -702,6 +721,7 @@
           <li xml:lang="sv">Visa bara alternativ för Avbryt sent/Påminnelse i dialogrutan Redigera alarm när de är aktiverade.</li>
           <li xml:lang="tr">Etkinleştirildiğinde alarm düzenleme iletişim kutusunda yalnızca geç iptal/anımsatıcı seçeneklerini gösterme</li>
           <li xml:lang="uk">Реалізовано показ параметрів для пізнього скасування/нагадування у діалоговому вікні редагування нагадування лише тоді, коли вони увімкнені.</li>
+          <li xml:lang="uz">Budilnikni tahrirlaş oynasida Keçikiş-bekor qiliş/Eslatma parametrlarini faqat ular yoqilganda körsatiş.</li>
           <li xml:lang="zh-CN">仅在“编辑提醒”对话框中启用“延迟取消/提醒”选项时显示这些选项。</li>
           <li>Fix date-only sub-repetition time calculations.</li>
           <li xml:lang="ar">تصحيح حسابات وقت التكرار الفرعي في حالة ”التاريخ فقط“.</li>
@@ -725,6 +745,7 @@
           <li xml:lang="sv">Rätta tidsberäkning för delupprepning med bara datum.</li>
           <li xml:lang="tr">Alt tekrar zaman hesaplamalarında tarih ayarını onarım</li>
           <li xml:lang="uk">Виправлено обчислення часу підповторення лише на основі дати.</li>
+          <li xml:lang="uz">Faqat sanali budilniklarning qayta takrorlaniş vaqtini hisoblaş xatosini tuzatiş.</li>
           <li xml:lang="zh-CN">修正仅日期子重复的时间计算。</li>
           <li>Improve layout of late-cancel and other widgets at bottom of Edit Alarm dialog.</li>
           <li xml:lang="ar">تحسين تصميم عنصر ”الإلغاء المتأخر“ والعناصر الأخرى الموجودة أسفل مربع حوار ”تحرير التنبيه“.</li>
@@ -747,6 +768,7 @@
           <li xml:lang="sv">Förbättra layout för avbryt sent och andra komponenter längst ner i dialogrutan Redigera alarm.</li>
           <li xml:lang="tr">Alarm düzenleme iletişim kutusunda geç iptal ve diğer araç takımlarının iyileştirilmiş yerleşimi</li>
           <li xml:lang="uk">Удосконалено компонування віджетів для пізнього скасування та інших віджетів у нижній частині діалогового вікна редагування нагадування.</li>
+          <li xml:lang="uz">Budilnikni tahrirlaş oynasining pastki qismidagi keçikiş-bekor qiliş va boşqa vidjetlar joylaşuvini yaxşilaş.</li>
           <li xml:lang="zh-CN">改进“编辑提醒”对话框底部“取消”及其他小部件的布局。</li>
         </ul>
       </description>
@@ -775,6 +797,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -800,6 +823,7 @@
           <li xml:lang="sv">Rätta att ljudfiler spelas upp med fel volym när VLC används.</li>
           <li xml:lang="tr">VLC kullanırken ses dosyalarının yanlış ses düzeyinde çalınması düzeltildi.</li>
           <li xml:lang="uk">Виправлено помилку, яку пов'язано із тим, що звукові файли відтворювалися із помилковою гучністю при використанні VLC.</li>
+          <li xml:lang="uz">VLC işlatilganda tovuş fayllari notöğri balandlikda ijro etilişi xatosini tuzatiş.</li>
           <li xml:lang="zh-CN">修复使用 VLC 播放器时音量设置错误的问题。</li>
         </ul>
       </description>
@@ -828,6 +852,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -853,6 +878,7 @@
           <li xml:lang="sv">Rätta hängning vid utvärdering av återkommande datumbaserade alarm när dagens början inte är noll.</li>
           <li xml:lang="tr">Gün başlangıcı zamanı sıfır olmadığında yalnızca tarih içeren yinelenen alarmlar değerlendirilirken oluşan takılma düzeltildi.</li>
           <li xml:lang="uk">Виправлено повисання при визначенні параметрів повторюваних за датою нагадувань, якщо час початку дня є ненульовим.</li>
+          <li xml:lang="uz">Kun boşlaniş vaqti noldan farqli bölganda takrorlanuvçi faqat sanali budilniklarni hisoblaşda qotib qolişni tuzatiş.</li>
           <li xml:lang="zh-CN">修复了在开始时间非零时评估仅日期重复的提醒时出现的卡顿问题。</li>
           <li>Fix hang evaluating next recurrence time for time zones with daylight savings time.</li>
           <li xml:lang="ar">أُصلح التعليق عند تقييم وقت التكرار التالي للمناطق الزمنية ذات التوقيت الصيفي.</li>
@@ -876,6 +902,7 @@
           <li xml:lang="sv">Rätta hängning vid utvärdering av nästa återkommande tid för tidszoner med sommartid.</li>
           <li xml:lang="tr">Yaz saati uygulaması olan saat dilimleri için bir sonraki yineleme zamanı değerlendirilirken oluşan takılma düzeltildi.</li>
           <li xml:lang="uk">Виправлено повисання при визначенні часу наступного повторення для часових поясів із літнім часом.</li>
+          <li xml:lang="uz">Yozgi vaqtga ötiladigan vaqt mintaqalari uçun keyingi takrorlaniş vaqtini hisoblaşda qotib qolişni tuzatiş.</li>
           <li xml:lang="zh-CN">修复在夏令时时区评估下次重发时间时出现的挂起问题。</li>
         </ul>
       </description>
@@ -904,6 +931,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -929,6 +957,7 @@
           <li xml:lang="sv">Förhindra flera dialogrutor för uppskjuten larm för samma händelse.</li>
           <li xml:lang="tr">Aynı etkinlik için birden fazla Alarmı Ertele iletişim kutusunun açılması önlendi.</li>
           <li xml:lang="uk">Реалізовано запобігання появі декількох вікон відхилення нагадувань для однієї події.</li>
+          <li xml:lang="uz">Bir xil hodisa uçun bir neçta Budilnikni keyinga qoldiriş oynasi oçilişining oldini oliş.</li>
           <li xml:lang="zh-CN">防止针对同一事件出现多个“延迟提醒”对话框。</li>
           <li>If Defer is disabled for a notification alarm, don't show two Edit buttons.</li>
           <li xml:lang="ar">عدم إظهار زري تحرير إذا كان التأجيل معطلًا لمنبّه إخطار.</li>
@@ -951,6 +980,7 @@
           <li xml:lang="sv">Om Uppskjutning är inaktiverat för ett underrättelsealarm, visa inte två redigeringsknappar.</li>
           <li xml:lang="tr">Bir bildirim alarmı için erteleme devre dışı bırakılmışsa iki düzenle düğmesi gösterilme sorunu düzeltildi.</li>
           <li xml:lang="uk">Якщо вимкнено відхилення для нагадування зі сповіщенням, у новій версії програма не показуватиме двох кнопок редагування.</li>
+          <li xml:lang="uz">Agar bildirişnoma budilnigi uçun Keyinga qoldiriş öçirilgan bölsa, ikkita Tahrirlaş tugmasini körsatmaslik.</li>
           <li xml:lang="zh-CN">如果禁用了通知提醒的“延迟”功能，则不要显示两个“编辑”按钮。</li>
         </ul>
       </description>
@@ -979,6 +1009,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -1003,6 +1034,7 @@
           <li xml:lang="sv">Om en upprepning förhindras av arbetstid/helgdagar/undantag, förhindra dess delupprepningar.</li>
           <li xml:lang="tr">Bir yineleme, mesai saatleri/tatiller/istisnalar tarafından bastırılırsa alt yinelemeleri de bastırın.</li>
           <li xml:lang="uk">Якщо повторення придушено внаслідок збігу з параметрами робочого часу, вихідних та виключень, реалізовано придушення його проміжних повторень</li>
+          <li xml:lang="uz">Agar takrorlaniş iş vaqti/bayramlar/istisno sababli töxtatilsa, uning qayta takrorlanişlarini ham töxtatiş.</li>
           <li xml:lang="zh-CN">如果通过工作时间/假期/例外情况抑制了重复事件，也抑制其子重复事件。</li>
           <li>Improvements and bug fixes to recurrence/work time/holidays calculations.</li>
           <li xml:lang="ar">تحسينات وإصلاحات لعلل حسابات التكرار/وقت العمل/العطلات.</li>
@@ -1026,6 +1058,7 @@
           <li xml:lang="sv">Förbättringar och felrättningar vid beräkning av upprepning/arbetstid/helgdagar.</li>
           <li xml:lang="tr">Yineleme/mesai saatleri/tatiller hesaplamalarında iyileştirmeler ve hata düzeltmeleri yapıldı.</li>
           <li xml:lang="uk">Удосконалення і виправлення вад при обчисленні повторень, робочого часу та вихідних.</li>
+          <li xml:lang="uz">Takrorlaniş/iş vaqti/bayramlarni hisoblaşda yaxşilaşlar va xatolarni tuzatişlar.</li>
           <li xml:lang="zh-CN">改进了重复事件/工作时间/假期的计算功能，并修复了相关错误。</li>
           <li>Fix formatting of user messages which showed HTML tags.</li>
           <li xml:lang="ar">أُصلح تنسيق رسائل المستخدم التي كانت تظهر وسوم HTML.</li>
@@ -1049,6 +1082,7 @@
           <li xml:lang="sv">Rätta formatering av användarmeddelanden som visade HTML-taggar.</li>
           <li xml:lang="tr">HTML künyelerini gösteren kullanıcı iletilerinin biçimlendirmesi düzeltildi.</li>
           <li xml:lang="uk">Виправлено форматування повідомлень користувача, у яких показано теґи HTML.</li>
+          <li xml:lang="uz">HTML teglarini körsatgan foydalanuvçi xabarlari formatlanişini tuzatiş.</li>
           <li xml:lang="zh-CN">修复显示 HTML 标签的用户消息的格式。</li>
           <li>Distinguish between daily and minutely sub-repetitions in alarm calendar.</li>
           <li xml:lang="ar">مُيّز بين التكرارات الفرعية اليومية والدقيقاتية في تقويم المنبّهات.</li>
@@ -1072,6 +1106,7 @@
           <li xml:lang="sv">Skilj mellan dagliga och minutbaserade delupprepningar i alarmkalendern.</li>
           <li xml:lang="tr">Alarm takviminde günlük ve dakikalık alt yinelemeler artık birbirinden ayrılıyor.</li>
           <li xml:lang="uk">Реалізовано відмінність між щоденними і щохвилинними проміжними повтореннями у календарі нагадувань.</li>
+          <li xml:lang="uz">Budilnik taqvimida kunlik va daqiqalik qayta takrorlanişlarni farqlaş.</li>
           <li xml:lang="zh-CN">在闹钟日历中区分每日和每分钟的子重复项。</li>
           <li>Only mark calendars as 'KeepFormat' if the user declines to update them.</li>
           <li xml:lang="ar">تُوسم التقاويم كـ 'KeepFormat' فقط إذا رفض المستخدم تحديثها.</li>
@@ -1095,6 +1130,7 @@
           <li xml:lang="sv">Markera bara kalendrar som 'KeepFormat' om användaren nekar till att uppdatera dem.</li>
           <li xml:lang="tr">Takvimleri yalnızca kullanıcı güncellemeyi reddederse “KeepFormat” (Biçimi Koru) olarak işaretleyin.</li>
           <li xml:lang="uk">Реалізовано позначення календарів як «KeepFormat», якщо користувач відхиляє їхнє оновлення.</li>
+          <li xml:lang="uz">Taqvimlarni faqat foydalanuvçi ularni yangilaşni rad etganda 'KeepFormat' deb belgilaş.</li>
           <li xml:lang="zh-CN">只有在用户拒绝更新日历时，才将其标记为“保留格式”。</li>
         </ul>
       </description>
@@ -1124,6 +1160,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -1148,6 +1185,7 @@
           <li xml:lang="sv">Om ett alarm avbryts sent, ta inte bort händelsen om en delupprepning fortfarande ska göras.</li>
           <li xml:lang="tr">Bir alarm geç iptal edilirse bir alt yinelemenin zamanı henüz geçmemişse etkinliği kaldırmayın.</li>
           <li xml:lang="uk">Якщо нагадування скасовано пізно, програма не вилучатиме подію, якщо ще не прострочено проміжне повторення.</li>
+          <li xml:lang="uz">Agar budilnik keçikiş sababli bekor qilinsa, hali qayta takrorlaniş vaqti kelmagan bölsa hodisani öçirmaslik.</li>
           <li xml:lang="zh-CN">如果取消闹钟的时间较晚，且仍有子重复项应触发，则不要删除该事件。</li>
           <li>Fix infinite loop when alarms trigger, if they are read-only or if the calendar is non-writable.</li>
           <li xml:lang="ar">أُصلحت الحلقة اللانهائية عند تحفيز المنبّهات، إذا كانت للقراءة فقط أو كان التقويم غير قابل للكتابة.</li>
@@ -1171,6 +1209,7 @@
           <li xml:lang="sv">Rätta oändlig upprepning när alarm utlöses, om de är skrivskyddade eller om kalendern inte är skrivbar.</li>
           <li xml:lang="tr">Alarmlar saltokunur olduğunda veya takvim yazılamaz olduğunda tetiklenen alarmlardaki sonsuz döngü düzeltildi.</li>
           <li xml:lang="uk">Виправлено зациклювання при вмиканні нагадувань, якщо їхні записи призначено лише для читання або якщо запис до календарів неможливий.</li>
+          <li xml:lang="uz">Budilniklar faqat öqiş uçun bölsa yoki taqvimga yozib bölmasa, budilnik işga tuşganda çeksiz siklga tuşişini tuzatiş.</li>
           <li xml:lang="zh-CN">修复在触发警报时出现的无限循环问题，这种情况发生在警报为只读或日历不可写时。</li>
           <li>In edit dialog, don't display high accuracy warning if start time is before now.</li>
           <li xml:lang="ar">في حوار التحرير، لا يُعرض تحذير الدقة العالية إذا كان وقت البدء قبل الوقت الحالي.</li>
@@ -1194,6 +1233,7 @@
           <li xml:lang="sv">Visa inte varningar med stor noggrannhet i redigeringsdialogrutan om starttiden är före nu.</li>
           <li xml:lang="tr">Düzenleme iletişim kutusunda, başlangıç zamanı şu andan önceyse yüksek doğruluk uyarısını göstermeyin.</li>
           <li xml:lang="uk">Усунено показ попередження про високу точність у вікні редагування, якщо час початку передує поточному.</li>
+          <li xml:lang="uz">Tahrirlaş oynasida boşlaniş vaqti hozirdan oldin bölsa, yuqori aniqlik ogohlantirişini körsatmaslik.</li>
           <li xml:lang="zh-CN">在编辑对话框中，如果开始时间早于当前时间，则不要显示高精度警告。</li>
         </ul>
       </description>
@@ -1223,6 +1263,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -1248,6 +1289,7 @@
           <li xml:lang="sv">Ta bort överflödigt mellanrum i Inställningsdialogrutan.</li>
           <li xml:lang="tr">Tercihler iletişim kutusundaki aşırı boşluklar kaldırıldı.</li>
           <li xml:lang="uk">Вилучено зайві проміжки у вікні налаштувань.</li>
+          <li xml:lang="uz">Moslamalar oynasidagi ortiqça böşliqlarni olib taşlaş.</li>
           <li xml:lang="zh-CN">在“首选项”对话框中移除多余的间距。</li>
         </ul>
       </description>
@@ -1276,6 +1318,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -1301,6 +1344,7 @@
           <li xml:lang="sv">Förhindra att meddelandefönster tar tangentbordsfokus när de dyker upp.</li>
           <li xml:lang="tr">Açılırken ileti pencerelerinin klavye odağını alması önlendi.</li>
           <li xml:lang="uk">Реалізовано запобігання перехопленню фокусування клавіатури при появі вікон повідомлень.</li>
+          <li xml:lang="uz">Xabar oynalari qalqib çiqqanda klaviatura fokusini olib qöyişining oldini oliş.</li>
           <li xml:lang="zh-CN">防止消息窗口弹出时获取键盘焦点。</li>
         </ul>
       </description>
@@ -1331,6 +1375,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -1356,6 +1401,7 @@
           <li xml:lang="sv">Implementera ljudgränssnitt som insticksprogram för att tillåta användarval.</li>
           <li xml:lang="tr">Kullanıcı seçimine izin vermek için ses arka uçları eklenti olarak uygulandı.</li>
           <li xml:lang="uk">Реалізовано модулі обробки звуку як додатки, щоб їх міг вибирати користувач.</li>
+          <li xml:lang="uz">Foydalanuvçi tanlovi uçun audio tizimlarini plaginlar sifatida amalga oşiriş.</li>
           <li xml:lang="zh-CN">将音频后端实现为插件，以允许用户选择。</li>
           <li>Clean up time spin box appearance in some styles, e.g. Oxygen.</li>
           <li xml:lang="ar">نُظف مظهر صندوق تدوير الوقت في بعض الأنماط، مثل Oxygen.</li>
@@ -1378,6 +1424,7 @@
           <li xml:lang="sv">Städa utseendet på tidsnummerrutan med vissa stilar, t.ex. Oxygen.</li>
           <li xml:lang="tr">Oksijen gibi bazı stillerde zaman değer değiştirici kutusunun görünümü temizlendi.</li>
           <li xml:lang="uk">Очищено вигляд лічильника часу у деяких стилях, наприклад Oxygen.</li>
+          <li xml:lang="uz">Baʼzi uslublarda, masalan Oxygen da vaqt hisoblagiç körinişini tartibga keltiriş.</li>
           <li xml:lang="zh-CN">清理某些窗口样式 (例如 Oxygen 轻氧) 中时间微调框的外观。</li>
         </ul>
       </description>
@@ -1406,6 +1453,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -1431,6 +1479,7 @@
           <li xml:lang="sv">Rätta att Kalarm avslutas innan sessionsåterställning utförs.</li>
           <li xml:lang="tr">Oturum geri yüklemesi yürütülmeden KAlarm’ın kapanması düzeltildi.</li>
           <li xml:lang="uk">Виправлено вихід з KAlarm до виконання відновлення сеансу.</li>
+          <li xml:lang="uz">KAlarm seansni tiklaşni bajarişdan oldin çiqib ketişi xatosini tuzatiş.</li>
           <li xml:lang="zh-CN">修复 KAlarm 在执行会话恢复前退出的问题。</li>
         </ul>
       </description>
@@ -1459,6 +1508,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -1483,6 +1533,7 @@
           <li xml:lang="sv">Rätta att systembrickan visar en tom ikon för Kalarm med XFCE.</li>
           <li xml:lang="tr">XFCE altında sistem çekmecesinin boş KAlarm simgesi göstermesi düzeltildi.</li>
           <li xml:lang="uk">Виправлено помилку, пов'язану із тим, що у системному лотку було показано порожню піктограму KAlarm у XFCE.</li>
+          <li xml:lang="uz">XFCE muhitida tizim patnisida böş KAlarm nişonçasi körsatilişi xatosini tuzatiş.</li>
           <li xml:lang="zh-CN">修复在 XFCE 环境下系统托盘中 KAlarm 图标显示为空白的问题。</li>
         </ul>
       </description>
@@ -1511,6 +1562,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -1536,6 +1588,7 @@
           <li xml:lang="sv">Visa normalt dekorerade alarmfönster över fullskärmsprogram på X11.</li>
           <li xml:lang="tr">X11 üzerinde tam ekran uygulamaların üzerinde normal pencereli alarm pencerelerini gösterin.</li>
           <li xml:lang="uk">Реалізовано показ звичайних декорованих вікон нагадувань у повноекранних програмах у X11.</li>
+          <li xml:lang="uz">X11 da töliq ekranli ilovalar ustida oddiy bezatilgan budilnik oynalarini körsatiş.</li>
           <li xml:lang="zh-CN">在 X11 系统上，于全屏应用程序上方显示正常的装饰性警告窗口。</li>
           <li>Fix Akonadi functionality not working.</li>
           <li xml:lang="ar">أُصلح عدم عمل وظائف Akonadi.</li>
@@ -1559,6 +1612,7 @@
           <li xml:lang="sv">Rätta att Akonadi-funktionalitet inte fungerar.</li>
           <li xml:lang="tr">Akonadi işlevselliğinin çalışmaması düzeltildi.</li>
           <li xml:lang="uk">Виправлено працездатність Akonadi.</li>
+          <li xml:lang="uz">Akonadi funksionalining işlamasligi xatosini tuzatiş.</li>
           <li xml:lang="zh-CN">修复 Akonadi 功能无法使用的问题。</li>
           <li>Make fade work each time a repeated sound alarm is played.</li>
           <li xml:lang="ar">جُعل الخفوت يعمل في كل مرة يُشغل فيها منبّه صوتي مكرر.</li>
@@ -1581,6 +1635,7 @@
           <li xml:lang="sv">Få borttoning att fungera varje gång ett upprepat ljudalarm spelas upp.</li>
           <li xml:lang="tr">Yinelenen sesli alarm her çalındığında sesin kademeli azalma/artma özelliğinin çalışmasını sağlayın.</li>
           <li xml:lang="uk">Реалізовано притлумлення кожного разу, коли повторно відтворюється звукове нагадування.</li>
+          <li xml:lang="uz">Takroriy tovuşli budilnik har safar ijro etilganda asta-sekin oşiriş (fade) işlaşini taʼminlaş.</li>
           <li xml:lang="zh-CN">每次重复播放声音警报时，都让淡出效果生效。</li>
           <li>Fix Edit Alarm dialog error setting time if user's time zone is UTC.</li>
           <li xml:lang="ar">أُصلح خطأ حوار تحرير المنبّه عند ضبط الوقت إذا كانت المنطقة الزمنية للمستخدم هي UTC.</li>
@@ -1604,6 +1659,7 @@
           <li xml:lang="sv">Rätta fel i dialogrutan Redigera alarm vid inställning av tid om användarens tidszon är UTC.</li>
           <li xml:lang="tr">Kullanıcının saat dilimi UTC ise Alarmı Düzenle iletişim kutusundaki saat ayarlama hatası düzeltildi.</li>
           <li xml:lang="uk">Виправлено помилку встановлення часу у вікні редагування нагадування, якщо часовий пояс користувача — UTC.</li>
+          <li xml:lang="uz">Foydalanuvçining vaqt mintaqasi UTC bölsa, Budilnikni tahrirlaş oynasida vaqtni belgilaş xatosini tuzatiş.</li>
           <li xml:lang="zh-CN">修复“编辑提醒”对话框中，如果用户时区为协调世界时（UTC）时设置时间的错误。</li>
           <li>Fix build on FreeBSD if using MPV audio.</li>
           <li xml:lang="ar">أُصلح البناء على FreeBSD عند استخدام صوت MPV.</li>
@@ -1627,6 +1683,7 @@
           <li xml:lang="sv">Rätta bygge på FreeBSD om MPV-ljud används.</li>
           <li xml:lang="tr">MPV sesi kullanılıyorsa FreeBSD üzerindeki yapı düzeltildi.</li>
           <li xml:lang="uk">Виправлено збирання у FreeBSD, якщо для відтворення використано MPV.</li>
+          <li xml:lang="uz">MPV audio işlatilganda FreeBSD da yiğiş xatosini tuzatiş.</li>
           <li xml:lang="zh-CN">修复使用 MPV 音频时 FreeBSD 上的构建问题。</li>
         </ul>
       </description>
@@ -1655,6 +1712,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -1680,6 +1738,7 @@
           <li xml:lang="sv">Visa alla alternativ för körläge i inställningsdialogrutan.</li>
           <li xml:lang="tr">Tercihler iletişim kutusunda tüm Çalıştırma Kipi seçeneklerini gösterin.</li>
           <li xml:lang="uk">Реалізовано показ усіх варіантів режиму запуску у вікні налаштувань.</li>
+          <li xml:lang="uz">Moslamalar oynasida barça Işga tuşiriş rejimi parametrlarini körsatiş.</li>
           <li xml:lang="zh-CN">在“首选项”对话框中显示所有运行模式选项。</li>
           <li>Provide build option to use VLC or MPV to play sounds.</li>
           <li xml:lang="ar">وُفر خيار بناء لاستخدام VLC أو MPV لتشغيل الأصوات.</li>
@@ -1703,6 +1762,7 @@
           <li xml:lang="sv">Tillhandahåll byggalternativ för att använda VLC eller MPV för att spela upp ljud.</li>
           <li xml:lang="tr">Sesleri çalmak için VLC veya MPV kullanma yapı seçeneği sağlandı.</li>
           <li xml:lang="uk">Надано варіанти збирання з використанням VLC і MPV для відтворення звуків.</li>
+          <li xml:lang="uz">Tovuşlarni ijro etiş uçun VLC yoki MPV dan foydalaniş yiğiş parametrini taqdim etiş.</li>
           <li xml:lang="zh-CN">提供使用 VLC 或 MPV 播放声音的构建选项。</li>
           <li>Convert to Qt 6.5 QDateTime/QTimeZone changes.</li>
           <li xml:lang="ar">حُوّل إلى تغييرات Qt 6.5 QDateTime/QTimeZone.</li>
@@ -1726,6 +1786,7 @@
           <li xml:lang="sv">Konvertera till ändringar av Qt 6.5 QDateTime/QTimeZone.</li>
           <li xml:lang="tr">Qt 6.5 QDateTime/QTimeZone değişikliklerine dönüştürüldü.</li>
           <li xml:lang="uk">Виконано перетворення за змінами QDateTime/QTimeZone у Qt 6.5.</li>
+          <li xml:lang="uz">Qt 6.5 QDateTime/QTimeZone özgarişlariga ötkaziş.</li>
           <li xml:lang="zh-CN">转换为 Qt 6.5 的 QDateTime/QTimeZone 更改。</li>
         </ul>
       </description>
@@ -1755,6 +1816,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -1780,6 +1842,7 @@
           <li xml:lang="sv">Rätta krasch om kärnans alarmtimer stöds.</li>
           <li xml:lang="tr">Çekirdek alarm zamanlayıcıları destekleniyorsa oluşan çökme düzeltildi.</li>
           <li xml:lang="uk">Усунено аварійне завершення роботи, якщо передбачено підтримку таймерів нагадування ядра.</li>
+          <li xml:lang="uz">Yadro budilnik taymerlari qöllab-quvvatlanganda yuz beradigan nosozlikni tuzatiş.</li>
           <li xml:lang="zh-CN">修复内核支持提醒定时器时出现的崩溃问题。</li>
           <li>Fix Wake from Suspend not working when using RTC wake.</li>
           <li xml:lang="ar">أُصلح عدم عمل "الاستيقاظ من التعليق" عند استخدام استيقاظ RTC.</li>
@@ -1803,6 +1866,7 @@
           <li xml:lang="sv">Rätta att vakna från viloläge inte fungerar när RTC-wake används.</li>
           <li xml:lang="tr">RTC uyanması kullanıldığında Uykudan Uyanmanın çalışmaması düzeltildi.</li>
           <li xml:lang="uk">Виправлено помилку, пов'язану із тим, що пробудження від сну не працювало при використанні пробудження RTC.</li>
+          <li xml:lang="uz">RTC uyğotişdan foydalanganda Kutiş rejimidan uyğotiş işlamasligi xatosini tuzatiş.</li>
           <li xml:lang="zh-CN">修复使用实时时钟唤醒时从挂起状态唤醒功能无法正常工作的问题。</li>
           <li>Display any audio error message immediately when using Try button while editing an alarm.</li>
           <li xml:lang="ar">تُعرض أي رسالة خطأ صوتية فورًا عند استخدام زر "جرب" أثناء تحرير منبّه.</li>
@@ -1825,6 +1889,7 @@
           <li xml:lang="sv">Visa eventuella ljudfelmeddelanden omedelbart när knappen Försök används medan ett alarm redigeras.</li>
           <li xml:lang="tr">Bir alarmı düzenlerken Dene düğmesi kullanıldığında tüm ses hata iletilerini anında görüntüleyin.</li>
           <li xml:lang="uk">Реалізовано показ будь-яких звукових повідомлень про помилки при використання кнопки «Спробувати» при редагуванні нагадування.</li>
+          <li xml:lang="uz">Budilnikni tahrirlaşda Sinab köriş tugmasidan foydalanganda har qanday audio xato xabarini darhol körsatiş.</li>
           <li xml:lang="zh-CN">在编辑闹钟时，如果使用“测试”按钮，应立即显示任何音频错误消息。</li>
           <li>Fix failure to play sound files using VLC on some systems.</li>
           <li xml:lang="ar">أُصلح الفشل في تشغيل ملفات الصوت باستخدام VLC على بعض الأنظمة.</li>
@@ -1848,6 +1913,7 @@
           <li xml:lang="sv">Rätta att uppspelning av ljudfiler med VLC misslyckas på vissa system.</li>
           <li xml:lang="tr">Bazı sistemlerde VLC kullanılarak ses dosyalarının çalınamaması hatası düzeltildi.</li>
           <li xml:lang="uk">Виправлено помилку з відтворенням звукових файлів при використанні VLC у деяких системах.</li>
+          <li xml:lang="uz">Baʼzi tizimlarda VLC yordamida tovuş fayllarini ijro etişdagi nosozlikni tuzatiş.</li>
           <li xml:lang="zh-CN">修复在某些系统上使用 VLC 播放声音文件失败的问题。</li>
         </ul>
       </description>
@@ -1876,6 +1942,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -1901,6 +1968,7 @@
           <li xml:lang="sv">Rätta att upprepade ljudalarm bara spelas upp en gång.</li>
           <li xml:lang="tr">Yinelenen sesli alarmların yalnızca bir kez çalması düzeltildi.</li>
           <li xml:lang="uk">Виправлено помилку, пов'язану із тим, що повторювані звукові нагадування відтворювалися лише раз.</li>
+          <li xml:lang="uz">Takrorlanuvçi audio budilniklar faqat bir marta ijro etilişi xatosini tuzatiş.</li>
           <li xml:lang="zh-CN">修复重复的音频提醒仅播放一次的问题。</li>
         </ul>
       </description>
@@ -1929,6 +1997,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -1954,6 +2023,7 @@
           <li xml:lang="sv">Använd VLC istället för libcanberra för att spela upp ljud.</li>
           <li xml:lang="tr">Sesleri çalmak için libcanberra yerine VLC kullanın.</li>
           <li xml:lang="uk">Реалізовано використання VLC замість libcanberra для відтворення звуків.</li>
+          <li xml:lang="uz">Tovuşlarni ijro etiş uçun libcanberra örniga VLC dan foydalaniş.</li>
           <li xml:lang="zh-CN">使用 VLC 而不是 libcanberra 来播放声音。</li>
           <li xml:lang="zh-TW">用 VLC 而非 libcanberra 來播放音效。</li>
         </ul>
@@ -1983,6 +2053,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -2008,6 +2079,7 @@
           <li xml:lang="sv">Rätta krasch efter redigering av nytt alarm om stavningskontroll är aktiverad.</li>
           <li xml:lang="tr">Yazım denetimi etkinleştirilmişse yeni alarm düzenlendikten sonraki çökme düzeltildi.</li>
           <li xml:lang="uk">Усунено аварійне завершення роботи після редагування нового нагадування, якщо увімкнено перевірку правопису.</li>
+          <li xml:lang="uz">Imlo tekşiruvi yoqilgan bölsa, yangi budilnikni tahrirlaşdan söng yuz beradigan nosozlikni tuzatiş.</li>
           <li xml:lang="zh-CN">修复在启用拼写检查的情况下编辑新闹钟后出现的崩溃问题。</li>
         </ul>
       </description>
@@ -2038,6 +2110,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -2063,6 +2136,7 @@
           <li xml:lang="sv">Visar felmeddelande om ett fel uppstår vid försök att spela upp en ljudfil.</li>
           <li xml:lang="tr">Bir ses dosyası çalınmaya çalışılırken hata oluşursa hata iletisi gösterin.</li>
           <li xml:lang="uk">Реалізовано показ повідомлення про помилку, якщо помилка сталася під час спроби відтворення звукового файла.</li>
+          <li xml:lang="uz">Audio faylni ijro etişga urinişda xatolik yuz bersa, xato xabarini körsatiş.</li>
           <li xml:lang="zh-CN">如果在尝试播放音频文件时发生错误，显示错误消息。</li>
         </ul>
       </description>
@@ -2091,6 +2165,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -2116,6 +2191,7 @@
           <li xml:lang="sv">Använd libcanberra istället för Phonon för att spela upp ljud, för trådsäkerhet.</li>
           <li xml:lang="tr">İş parçacığı güvenliği için sesleri çalarken Phonon yerine libcanberra kullanın.</li>
           <li xml:lang="uk">Реалізовано використання libcanberra замість Phonon для відтворення звуків для захисту потоків обробки.</li>
+          <li xml:lang="uz">Oqim xavfsizligi uçun tovuşlarni ijro etişda Phonon örniga libcanberra dan foydalaniş.</li>
           <li xml:lang="zh-CN">为确保线程安全，使用 libcanberra 而非 Phonon 来播放声音。</li>
           <li>In Edit Alarm dialog, allow save if Set Volume checkbox is toggled.</li>
           <li xml:lang="ar">في حوار تحرير المنبّه، سُمح بالحفظ إذا بُدلت حالة خانة اختيار "ضبط مستوى الصوت".</li>
@@ -2138,6 +2214,7 @@
           <li xml:lang="sv">I dialogrutan Redigera alarm, tillåt spara om kryssrutan Ange volym är aktiverad.</li>
           <li xml:lang="tr">Alarmı Düzenle iletişim kutusunda, Ses Düzeyini Ayarla onay kutusu işaretlenmişse kaydetmeye izin verin.</li>
           <li xml:lang="uk">У вікні редагування нагадування уможливлено збереження, якщо позначено пункт «Встановити гучність».</li>
+          <li xml:lang="uz">Budilnikni tahrirlaş oynasida Balandlikni örnatiş belgi katakçasi özgarganda saqlaşga ruxsat beriş.</li>
           <li xml:lang="zh-CN">在“编辑提醒”对话框中，如果“设置音量”复选框被切换，则允许保存。</li>
         </ul>
       </description>
@@ -2166,6 +2243,7 @@
         <p xml:lang="sv">Utgåvebeskrivning</p>
         <p xml:lang="tr">Yayım açıklaması</p>
         <p xml:lang="uk">Опис випуску</p>
+        <p xml:lang="uz">Reliz tavsifi</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
@@ -2191,6 +2269,7 @@
           <li xml:lang="sv">Konvertera till Qt6 / KDE Ramverk 6.</li>
           <li xml:lang="tr">Qt6 / KDE Frameworks 6 geçişi yapıldı.</li>
           <li xml:lang="uk">Перехід на Qt6 / KDE Frameworks 6.</li>
+          <li xml:lang="uz">Qt6 / KDE Frameworks 6 ga ötkaziş.</li>
           <li xml:lang="zh-CN">转换为 Qt6 / KDE 程序框架 6。</li>
           <li xml:lang="zh-TW">移植到 Qt6 / KDE Frameworks 6。</li>
           <li>Enable wake-from-suspend for multiple alarms if user kernel alarm timers are supported (Linux only).</li>
@@ -2214,6 +2293,7 @@
           <li xml:lang="sv">Aktivera vakna från viloläge för flera alarm om kärnans användaralarmtimer stöds (bara Linux).</li>
           <li xml:lang="tr">Kullanıcı çekirdek alarm zamanlayıcıları destekleniyorsa birden fazla alarm için uykudan uyanmayı etkinleştirin (yalnızca Linux).</li>
           <li xml:lang="uk">Уможливлено пробудження зі сну для кількох нагадувань, якщо передбачено підтримку таймерів нагадувань ядра користувача (лише для Linux).</li>
+          <li xml:lang="uz">Foydalanuvçi yadro budilnik taymerlari qöllab-quvvatlansa, bir neçta budilnik uçun kutiş rejimidan uyğotişni yoqiş (faqat Linux).</li>
           <li xml:lang="zh-CN">如果用户内核定时器受支持 (仅限 Linux)，则为多个闹钟启用从挂起状态唤醒功能。</li>
           <li>Set units for reminder and late-cancel depending on date-only selection in Edit Alarm Template dialog.</li>
           <li xml:lang="ar">ضُبطت وحدات التذكير والإلغاء المتأخر بناءً على اختيار "التاريخ فقط" في حوار تحرير قالب المنبّه.</li>
@@ -2236,6 +2316,7 @@
           <li xml:lang="sv">Ställ in enheter för påminnelse och avbryt sent beroende på datumvalet i dialogrutan Redigera alarmmall.</li>
           <li xml:lang="tr">Alarm Şablonunu Düzenle iletişim kutusunda yalnızca tarih seçimine bağlı olarak anımsatıcı ve geç iptal için birimler ayarlayın.</li>
           <li xml:lang="uk">Встановлення одиниці вимірювання для нагадування та пізнього скасування залежно від вибору лише дати в діалоговому вікні «Редагування шаблону нагадування».</li>
+          <li xml:lang="uz">Budilnik andozasini tahrirlaş oynasida faqat sana tanloviga qarab eslatma va keçikiş-bekor qiliş birliklarini belgilaş.</li>
           <li xml:lang="zh-CN">在“编辑提醒模板”对话框中，根据仅日期选择设置提醒和逾期取消的单位。</li>
           <li>Remove migration of pre-Akonadi KResources calendar configuration.</li>
           <li xml:lang="ar">أُزيل ترحيل ضبط تقويم KResources ما قبل Akonadi.</li>
@@ -2258,6 +2339,7 @@
           <li xml:lang="sv">Ta bort konvertering av KResources kalenderinställning innan Akonadi.</li>
           <li xml:lang="tr">Akonadi öncesi KResources takvim yapılandırması geçişi kaldırıldı.</li>
           <li xml:lang="uk">Вилучено перенесення налаштувань календаря до Akonadi, KResources.</li>
+          <li xml:lang="uz">Akonadi dan oldingi KResources taqvim sozlamalarini köçirişni olib taşlaş.</li>
           <li xml:lang="zh-CN">移除 Akonadi 之前的 KResources 日历配置迁移。</li>
         </ul>
       </description>
