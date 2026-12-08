@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: kdepim-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-24 03:43+0000\n"
-"PO-Revision-Date: 2026-12-05 20:47+0300\n"
+"PO-Revision-Date: 2026-12-07 17:35+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -6984,7 +6984,7 @@ msgstr "%1, %2, %3"
 #, kde-format
 msgctxt "@item:intext Calendar status"
 msgid "Read-only"
-msgstr "Saltokunur"
+msgstr "Salt okunur"
 
 #: resources/resourcedatamodelbase.cpp:93
 #, kde-format
@@ -7420,7 +7420,7 @@ msgstr "Erişim Hakları"
 #, kde-format
 msgctxt "@option:check"
 msgid "Read only"
-msgstr "Saltokunur"
+msgstr "Salt okunur"
 
 #. i18n: ectx: property (html), widget (KTextEdit, readOnlyDescription)
 #: resources/singlefileresourceconfigdialog.ui:254
