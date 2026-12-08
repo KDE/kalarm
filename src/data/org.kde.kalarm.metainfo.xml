@@ -1207,7 +1207,7 @@
           <li xml:lang="sk">Oprava nekonečnej slučky pri spustení budíkov, ak sú iba na čítanie alebo ak kalendár nie je zapisovateľný.</li>
           <li xml:lang="sl">Odpravljena je neskončna zanka, ko se sprožijo alarmi, če so samo za branje ali če koledar ni mogoče zapisovati.</li>
           <li xml:lang="sv">Rätta oändlig upprepning när alarm utlöses, om de är skrivskyddade eller om kalendern inte är skrivbar.</li>
-          <li xml:lang="tr">Alarmlar saltokunur olduğunda veya takvim yazılamaz olduğunda tetiklenen alarmlardaki sonsuz döngü düzeltildi.</li>
+          <li xml:lang="tr">Alarmlar salt okunur olduğunda veya takvim yazılamaz olduğunda tetiklenen alarmlardaki sonsuz döngü düzeltildi.</li>
           <li xml:lang="uk">Виправлено зациклювання при вмиканні нагадувань, якщо їхні записи призначено лише для читання або якщо запис до календарів неможливий.</li>
           <li xml:lang="uz">Budilniklar faqat öqiş uçun bölsa yoki taqvimga yozib bölmasa, budilnik işga tuşganda çeksiz siklga tuşişini tuzatiş.</li>
           <li xml:lang="zh-CN">修复在触发警报时出现的无限循环问题，这种情况发生在警报为只读或日历不可写时。</li>
