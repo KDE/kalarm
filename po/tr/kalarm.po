@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: kdepim-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:07+0000\n"
-"PO-Revision-Date: 2026-12-05 20:47+0300\n"
+"PO-Revision-Date: 2026-12-07 17:35+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -6559,8 +6559,8 @@ msgid ""
 "it to the current format."
 msgstr ""
 "Takvim <resource>%1</resource> eski biçimdedir (<application>KAlarm</"
-"application> sürüm %2) ve geçerli biçime güncellemediğiniz sürece saltokunur "
-"kalacaktır."
+"application> sürüm %2) ve geçerli biçime güncellemediğiniz sürece salt "
+"okunur kalacaktır."
 
 #: resources/calendarupdater.cpp:91
 #, kde-kuit-format
@@ -6572,7 +6572,7 @@ msgid ""
 msgstr ""
 "Takvimdeki alarmların tümü veya bazıları <resource>%1</resource> eski bir "
 "<application>KAlarm</application> biçimindedir, geçerli biçime "
-"güncellenmediği sürece saltokunur kalacaktır."
+"güncellenmediği sürece salt okunur kalacaktır."
 
 #: resources/calendarupdater.cpp:94
 #, kde-kuit-format
@@ -6612,7 +6612,7 @@ msgstr "<resource>%1</resource> takvimi kaydedilirken hata."
 #, kde-format
 msgctxt "@info"
 msgid "Calendar is read-only."
-msgstr "Takvim saltokunur."
+msgstr "Takvim salt okunur."
 
 #: resources/fileresource.cpp:467
 #, kde-kuit-format
@@ -6984,19 +6984,19 @@ msgstr "%1, %2, %3"
 #, kde-format
 msgctxt "@item:intext Calendar status"
 msgid "Read-only"
-msgstr "Saltokunur"
+msgstr "Salt okunur"
 
 #: resources/resourcedatamodelbase.cpp:93
 #, kde-format
 msgctxt "@item:intext Calendar status, parameter is KAlarm version"
 msgid "Read-only (KAlarm pre-%1 format)"
-msgstr "Saltokunur (KAlarm %1 öncesi biçim)"
+msgstr "Salt okunur (KAlarm %1 öncesi biçim)"
 
 #: resources/resourcedatamodelbase.cpp:97
 #, kde-format
 msgctxt "@item:intext Calendar status"
 msgid "Read-only (not a KAlarm calendar)"
-msgstr "Saltokunur (KAlarm takvimi değil)"
+msgstr "Salt okunur (KAlarm takvimi değil)"
 
 #: resources/resourcedatamodelbase.cpp:119
 #, kde-format
@@ -7210,12 +7210,12 @@ msgid_plural ""
 "para><para>This was the default calendar for %3.</para><para>Please select "
 "new default calendars.</para>"
 msgstr[0] ""
-"<para><resource>%2</resource> takvimi saltokunur yapıldı.</para><para>Bu, %3 "
-"için olan varsayılan takvimdi.</para><para>Lütfen yeni bir varsayılan takvim "
-"seçin.</para>"
+"<para><resource>%2</resource> takvimi salt okunur yapıldı.</para><para>Bu, "
+"%3 için olan varsayılan takvimdi.</para><para>Lütfen yeni bir varsayılan "
+"takvim seçin.</para>"
 msgstr[1] ""
-"<para><resource>%2</resource> takvimi saltokunur yapıldı.</para><para>Bu, %3 "
-"için olan varsayılan takvimdi.</para><para>Lütfen yeni bir varsayılan "
+"<para><resource>%2</resource> takvimi salt okunur yapıldı.</para><para>Bu, "
+"%3 için olan varsayılan takvimdi.</para><para>Lütfen yeni bir varsayılan "
 "takvimler seçin.</para>"
 
 #: resources/resourceselectdialog.cpp:36
@@ -7420,7 +7420,7 @@ msgstr "Erişim Hakları"
 #, kde-format
 msgctxt "@option:check"
 msgid "Read only"
-msgstr "Saltokunur"
+msgstr "Salt okunur"
 
 #. i18n: ectx: property (html), widget (KTextEdit, readOnlyDescription)
 #: resources/singlefileresourceconfigdialog.ui:254
@@ -7431,9 +7431,9 @@ msgid ""
 "the file or the file is on a remote server that does not support write "
 "access."
 msgstr ""
-"Saltokunur kip etkinleştirilirse dosyaya değişiklikler yazılmayacaktır. "
+"Salt okunur kip etkinleştirilirse dosyaya değişiklikler yazılmayacaktır. "
 "Dosyaya erişim hakkınız yoksa veya dosya yazma erişimini desteklemeyen bir "
-"uzak sunucudaysa saltokunur kip kendiğilinden etkinleştirilir."
+"uzak sunucudaysa salt okunur kip kendiliğinden etkinleştirilir."
 
 #: resourceselector.cpp:51
 #, kde-format
