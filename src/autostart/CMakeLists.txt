@@ -25,7 +25,6 @@ ecm_add_app_icon(kalarmautostart ICONS ${ICONS_SRCS})
 target_link_libraries(kalarmautostart
     KF6::I18n
     KF6::CoreAddons
-    Qt::Widgets
     Qt::DBus)
 
 install(TARGETS kalarmautostart  ${KDE_INSTALL_TARGETS_DEFAULT_ARGS} )
