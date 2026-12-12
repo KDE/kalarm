@@ -63,8 +63,8 @@ namespace
 {
 const int RESOURCES_TIMEOUT = 30;   // timeout (seconds) for resources to be populated
 
-const char FDO_NOTIFICATIONS_SERVICE[] = "org.freedesktop.Notifications";
-const char FDO_NOTIFICATIONS_PATH[]    = "/org/freedesktop/Notifications";
+constexpr auto FDO_NOTIFICATIONS_SERVICE = "org.freedesktop.Notifications"_L1;
+constexpr auto FDO_NOTIFICATIONS_PATH = "/org/freedesktop/Notifications"_L1;
 
 const QLatin1StringView GENERAL_GROUP("General");
 
@@ -203,19 +203,15 @@ void KAlarmApp::initialise()
 
     // Get notified when the Freedesktop notifications properties have changed.
     QDBusConnection conn = QDBusConnection::sessionBus();
-    if (conn.interface()->isServiceRegistered(QString::fromLatin1(FDO_NOTIFICATIONS_SERVICE)))
-    {
-        OrgFreedesktopDBusPropertiesInterface* piface = new OrgFreedesktopDBusPropertiesInterface(
-                QString::fromLatin1(FDO_NOTIFICATIONS_SERVICE),
-                QString::fromLatin1(FDO_NOTIFICATIONS_PATH),
-                conn, this);
-        connect(piface, &OrgFreedesktopDBusPropertiesInterface::PropertiesChanged,
-                this, &KAlarmApp::slotFDOPropertiesChanged);
-        OrgFreedesktopNotificationsInterface niface(
-                QString::fromLatin1(FDO_NOTIFICATIONS_SERVICE),
-                QString::fromLatin1(FDO_NOTIFICATIONS_PATH),
-                conn);
-        mNotificationsInhibited = niface.inhibited();
+    if (conn.interface()->isServiceRegistered(FDO_NOTIFICATIONS_SERVICE)) {
+      OrgFreedesktopDBusPropertiesInterface *piface =
+          new OrgFreedesktopDBusPropertiesInterface(
+              FDO_NOTIFICATIONS_SERVICE, FDO_NOTIFICATIONS_PATH, conn, this);
+      connect(piface, &OrgFreedesktopDBusPropertiesInterface::PropertiesChanged,
+              this, &KAlarmApp::slotFDOPropertiesChanged);
+      OrgFreedesktopNotificationsInterface niface(FDO_NOTIFICATIONS_SERVICE,
+                                                  FDO_NOTIFICATIONS_PATH, conn);
+      mNotificationsInhibited = niface.inhibited();
     }
 }
 
