@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kalarm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-12 01:04+0000\n"
 "PO-Revision-Date: 2007-04-24 00:52+0200\n"
 "Last-Translator: Rinse de Vries <rinsedevries@kde.nl>\n"
 "Language-Team: Frysk <kde-i18n-fry@kde.org>\n"
@@ -8190,7 +8190,7 @@ msgctxt "@info days hours:minutes"
 msgid "%1d %2:%3"
 msgstr " %1d, %2:%3 "
 
-#: resources/resourcemodel.cpp:357
+#: resources/resourcemodel.cpp:333
 #, fuzzy, kde-format
 #| msgid "Do you really want to delete the selected alarm?"
 #| msgid_plural "Do you really want to delete the %1 selected alarms?"
@@ -8198,7 +8198,7 @@ msgctxt "@info"
 msgid "You cannot disable your default active alarm calendar."
 msgstr "Wolle jo it selektearre alaarm wiskje?"
 
-#: resources/resourcemodel.cpp:363
+#: resources/resourcemodel.cpp:339
 #, fuzzy, kde-format
 #| msgid "Do you really want to delete the selected alarm?"
 #| msgid_plural "Do you really want to delete the %1 selected alarms?"
@@ -8208,7 +8208,7 @@ msgid ""
 "are configured to be kept."
 msgstr "Wolle jo it selektearre alaarm wiskje?"
 
-#: resources/resourcemodel.cpp:367
+#: resources/resourcemodel.cpp:343
 #, fuzzy, kde-format
 #| msgid "Do you really want to delete the selected alarm?"
 #| msgid_plural "Do you really want to delete the %1 selected alarms?"

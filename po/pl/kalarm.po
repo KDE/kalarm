@@ -1,6 +1,6 @@
 # translation of kalarm.po to
 # translation of alarmdaemonctrl.po to
-# Version: $Revision: 1755236 $
+# Version: $Revision: 1755523 $
 #
 # Copyright (C) 2002, 2004, 2005, 2006, 2007, 2008, 2009 Free Software Foundation, Inc.
 # Krzysztof Lichota <lichota@mimuw.edu.pl>, 2002, 2004, 2005, 2006.
@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kalarm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-12 01:04+0000\n"
 "PO-Revision-Date: 2026-01-18 15:47+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -7202,13 +7202,13 @@ msgctxt "@info days hours:minutes"
 msgid "%1d %2:%3"
 msgstr "%1d %2:%3"
 
-#: resources/resourcemodel.cpp:357
+#: resources/resourcemodel.cpp:333
 #, kde-format
 msgctxt "@info"
 msgid "You cannot disable your default active alarm calendar."
 msgstr "Nie można wyłączyć domyślnego kalendarza aktywnych alarmów."
 
-#: resources/resourcemodel.cpp:363
+#: resources/resourcemodel.cpp:339
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -7218,7 +7218,7 @@ msgstr ""
 "Nie można wyłączyć domyślnego kalendarza zarchiwizowanych alarmów jeśli "
 "włączone jest przechowywanie alarmów, które już wygasły."
 
-#: resources/resourcemodel.cpp:367
+#: resources/resourcemodel.cpp:343
 #, kde-format
 msgctxt "@info"
 msgid "Do you really want to disable your default calendar?"

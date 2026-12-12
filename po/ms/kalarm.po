@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mimos\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-12 01:04+0000\n"
 "PO-Revision-Date: 2005-10-06 11:21+0800\n"
 "Last-Translator: junetazawawi <junetazawawi@yahoo.com>\n"
 "Language-Team: Malay <kedidiemas@yahoogroups.com>\n"
@@ -7792,13 +7792,13 @@ msgctxt "@info days hours:minutes"
 msgid "%1d %2:%3"
 msgstr " %1d %2:%3 "
 
-#: resources/resourcemodel.cpp:357
+#: resources/resourcemodel.cpp:333
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "You cannot disable your default active alarm calendar."
 msgstr "_n: Anda pasti ingin menghapuskan penggera yang dipilih?"
 
-#: resources/resourcemodel.cpp:363
+#: resources/resourcemodel.cpp:339
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid ""
@@ -7806,7 +7806,7 @@ msgid ""
 "are configured to be kept."
 msgstr "_n: Anda pasti ingin menghapuskan penggera yang dipilih?"
 
-#: resources/resourcemodel.cpp:367
+#: resources/resourcemodel.cpp:343
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Do you really want to disable your default calendar?"

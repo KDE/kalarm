@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-12 01:04+0000\n"
 "PO-Revision-Date: 2026-12-07 17:35+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -7171,13 +7171,13 @@ msgctxt "@info days hours:minutes"
 msgid "%1d %2:%3"
 msgstr "%1d %2:%3"
 
-#: resources/resourcemodel.cpp:357
+#: resources/resourcemodel.cpp:333
 #, kde-format
 msgctxt "@info"
 msgid "You cannot disable your default active alarm calendar."
 msgstr "Varsayılan etkin alarm takvimini kapatamazsın."
 
-#: resources/resourcemodel.cpp:363
+#: resources/resourcemodel.cpp:339
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -7187,7 +7187,7 @@ msgstr ""
 "Zamanı geçmiş alarmlar korunmak için yapılandırılırken varsayılan "
 "arşivlenmiş alarm takvimini kapatamazsın."
 
-#: resources/resourcemodel.cpp:367
+#: resources/resourcemodel.cpp:343
 #, kde-format
 msgctxt "@info"
 msgid "Do you really want to disable your default calendar?"

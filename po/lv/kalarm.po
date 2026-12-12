@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kalarm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-12 01:04+0000\n"
 "PO-Revision-Date: 2026-11-12 14:56+0200\n"
 "Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -7171,13 +7171,13 @@ msgctxt "@info days hours:minutes"
 msgid "%1d %2:%3"
 msgstr "%1d %2:%3"
 
-#: resources/resourcemodel.cpp:357
+#: resources/resourcemodel.cpp:333
 #, kde-format
 msgctxt "@info"
 msgid "You cannot disable your default active alarm calendar."
 msgstr "Jūs nevarat izslēgt noklusējuma aktīvo signālu kalendāru."
 
-#: resources/resourcemodel.cpp:363
+#: resources/resourcemodel.cpp:339
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -7187,7 +7187,7 @@ msgstr ""
 "Jūs nevarat izslēgt noklusējuma aktīvo signālu kalendāru, kamēr izbeigušies "
 "signāli ir konfigurēti, lai tiktu paturēti."
 
-#: resources/resourcemodel.cpp:367
+#: resources/resourcemodel.cpp:343
 #, kde-format
 msgctxt "@info"
 msgid "Do you really want to disable your default calendar?"

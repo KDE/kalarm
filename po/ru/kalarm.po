@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kalarm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-12 01:04+0000\n"
 "PO-Revision-Date: 2026-11-11 20:47+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -7220,13 +7220,13 @@ msgctxt "@info days hours:minutes"
 msgid "%1d %2:%3"
 msgstr "%1д %2:%3"
 
-#: resources/resourcemodel.cpp:357
+#: resources/resourcemodel.cpp:333
 #, kde-format
 msgctxt "@info"
 msgid "You cannot disable your default active alarm calendar."
 msgstr "Нельзя отключить календарь напоминаний, используемый по умолчанию."
 
-#: resources/resourcemodel.cpp:363
+#: resources/resourcemodel.cpp:339
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -7236,7 +7236,7 @@ msgstr ""
 "Нельзя отключить календарь устаревших напоминаний по умолчанию, пока "
 "включено хранение устаревших напоминаний."
 
-#: resources/resourcemodel.cpp:367
+#: resources/resourcemodel.cpp:343
 #, kde-format
 msgctxt "@info"
 msgid "Do you really want to disable your default calendar?"

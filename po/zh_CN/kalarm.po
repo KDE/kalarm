@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-12 01:04+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -6843,13 +6843,13 @@ msgctxt "@info days hours:minutes"
 msgid "%1d %2:%3"
 msgstr " %1 天 %2:%3"
 
-#: resources/resourcemodel.cpp:357
+#: resources/resourcemodel.cpp:333
 #, kde-format
 msgctxt "@info"
 msgid "You cannot disable your default active alarm calendar."
 msgstr "您无法禁用默认的活动闹钟日历。"
 
-#: resources/resourcemodel.cpp:363
+#: resources/resourcemodel.cpp:339
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -6857,7 +6857,7 @@ msgid ""
 "are configured to be kept."
 msgstr "配置保留过期闹钟后，无法禁用默认的已归档闹钟日历。"
 
-#: resources/resourcemodel.cpp:367
+#: resources/resourcemodel.cpp:343
 #, kde-format
 msgctxt "@info"
 msgid "Do you really want to disable your default calendar?"
