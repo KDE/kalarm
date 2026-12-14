@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kalarm VERSION\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:04+0000\n"
+"POT-Creation-Date: 2026-12-14 01:08+0000\n"
 "PO-Revision-Date: 2002-11-07 11:37+0200\n"
 "Last-Translator: WEB-Translator <http://kde.af.org.za>\n"
 "Language-Team: AFRIKAANS <AF@lia.org.za>\n"
@@ -3419,38 +3419,38 @@ msgctxt "@info"
 msgid "Error saving alarm template"
 msgstr "Redigeer Alarm"
 
-#: kalarmapp.cpp:832
+#: kalarmapp.cpp:828
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid ""
 "Quitting will disable alarms (once any alarm message windows are closed)."
 msgstr "Invoer 'n tolk opdrag na uitvoer."
 
-#: kalarmapp.cpp:842
+#: kalarmapp.cpp:838
 #, kde-format
 msgctxt "@info"
 msgid "Quitting will cancel the scheduled Wake from Suspend."
 msgstr ""
 
-#: kalarmapp.cpp:1059
+#: kalarmapp.cpp:1055
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Cannot create alarm: No default calendar is defined"
 msgstr ""
 
-#: kalarmapp.cpp:1073
+#: kalarmapp.cpp:1069
 #, fuzzy, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Error creating alarm"
 msgstr "Verwyder die verlig aanhegsel van die e-pos."
 
-#: kalarmapp.cpp:1129
+#: kalarmapp.cpp:1125
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "%1: Event <resource>%2</resource> not found, or not unique"
 msgstr ""
 
-#: kalarmapp.cpp:1445
+#: kalarmapp.cpp:1441
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3459,13 +3459,13 @@ msgid ""
 "Calendars</interface> to check or change calendar statuses."
 msgstr ""
 
-#: kalarmapp.cpp:1485
+#: kalarmapp.cpp:1481
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "%1: Event <resource>%2</resource> not found, or not editable"
 msgstr ""
 
-#: kalarmapp.cpp:1513
+#: kalarmapp.cpp:1509
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3475,7 +3475,7 @@ msgid ""
 "statuses."
 msgstr ""
 
-#: kalarmapp.cpp:1521
+#: kalarmapp.cpp:1517
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3486,7 +3486,7 @@ msgid ""
 "interface>."
 msgstr ""
 
-#: kalarmapp.cpp:2478
+#: kalarmapp.cpp:2474
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid ""
@@ -3496,19 +3496,19 @@ msgstr ""
 "Gevaal na uitvoer opdrag:\n"
 "%1"
 
-#: kalarmapp.cpp:2631
+#: kalarmapp.cpp:2627
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Error creating temporary script file"
 msgstr "Verwyder die verlig aanhegsel van die e-pos."
 
-#: kalarmapp.cpp:2727
+#: kalarmapp.cpp:2723
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Pre-alarm action:"
 msgstr "Aktiveer Alarms"
 
-#: kalarmapp.cpp:2733
+#: kalarmapp.cpp:2729
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Post-alarm action:"

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kalarm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:04+0000\n"
+"POT-Creation-Date: 2026-12-14 01:08+0000\n"
 "PO-Revision-Date: 2025-12-10 19:59+0100\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -3556,7 +3556,7 @@ msgctxt "@info"
 msgid "Error saving alarm template"
 msgstr "Errorea alarma txantiloia gordetzean"
 
-#: kalarmapp.cpp:832
+#: kalarmapp.cpp:828
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3564,31 +3564,31 @@ msgid ""
 msgstr ""
 "Irtetea alarmak ezgaituko ditu (alarma-mezu leiho denak ixten direnean)."
 
-#: kalarmapp.cpp:842
+#: kalarmapp.cpp:838
 #, kde-format
 msgctxt "@info"
 msgid "Quitting will cancel the scheduled Wake from Suspend."
 msgstr "Irteteak programatutako Esnatu esekitzetik bertan behera utziko du."
 
-#: kalarmapp.cpp:1059
+#: kalarmapp.cpp:1055
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Cannot create alarm: No default calendar is defined"
 msgstr "Ezin da alarmarik sortu: Ez da egutegi lehenetsirik definitu"
 
-#: kalarmapp.cpp:1073
+#: kalarmapp.cpp:1069
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Error creating alarm"
 msgstr "Errorea alarma sortzean"
 
-#: kalarmapp.cpp:1129
+#: kalarmapp.cpp:1125
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "%1: Event <resource>%2</resource> not found, or not unique"
 msgstr "%1: <resource>%2</resource> ekitaldia ez da aurkitu, edo ez da bakarra"
 
-#: kalarmapp.cpp:1445
+#: kalarmapp.cpp:1441
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3601,14 +3601,14 @@ msgstr ""
 "<interface>Ikuspegia | Erakutsi egutegiak</interface>, egutegien egoerak "
 "egiaztatu edo aldatzeko."
 
-#: kalarmapp.cpp:1485
+#: kalarmapp.cpp:1481
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "%1: Event <resource>%2</resource> not found, or not editable"
 msgstr ""
 "%1: <resource>%2</resource> ekitaldia ez da aurkitu, edo ez da editagarria"
 
-#: kalarmapp.cpp:1513
+#: kalarmapp.cpp:1509
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3622,7 +3622,7 @@ msgstr ""
 "konpontzeko, erabili <interface>Ikuspegia | Erakutsi egutegiak</interface> "
 "egutegien egoerak markatu edo aldatzeko."
 
-#: kalarmapp.cpp:1521
+#: kalarmapp.cpp:1517
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3638,7 +3638,7 @@ msgstr ""
 "artxibatutako alarmen egutegi bat, eta markatu <interface>Erabili "
 "lehenetsitako gisa artxibatutako alarmetarako</interface>."
 
-#: kalarmapp.cpp:2478
+#: kalarmapp.cpp:2474
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3648,19 +3648,19 @@ msgstr ""
 "Komandoa exekutatzea huts egin du\n"
 "(ez da komando-alarmetarako terminalik hautatu)"
 
-#: kalarmapp.cpp:2631
+#: kalarmapp.cpp:2627
 #, kde-format
 msgctxt "@info"
 msgid "Error creating temporary script file"
 msgstr "Errorea behin-behineko script fitxategia sortzean"
 
-#: kalarmapp.cpp:2727
+#: kalarmapp.cpp:2723
 #, kde-format
 msgctxt "@info"
 msgid "Pre-alarm action:"
 msgstr "Alarma-aurreko ekintza:"
 
-#: kalarmapp.cpp:2733
+#: kalarmapp.cpp:2729
 #, kde-format
 msgctxt "@info"
 msgid "Post-alarm action:"

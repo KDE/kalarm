@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kalarm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:04+0000\n"
+"POT-Creation-Date: 2026-12-14 01:08+0000\n"
 "PO-Revision-Date: 2026-09-02 08:43+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -3582,7 +3582,7 @@ msgctxt "@info"
 msgid "Error saving alarm template"
 msgstr "Error en desar la plantilla d'alarma"
 
-#: kalarmapp.cpp:832
+#: kalarmapp.cpp:828
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3591,34 +3591,34 @@ msgstr ""
 "En sortir es desactivaran les alarmes (una vegada es tanquin les finestres "
 "del missatge de l'alarma)."
 
-#: kalarmapp.cpp:842
+#: kalarmapp.cpp:838
 #, kde-format
 msgctxt "@info"
 msgid "Quitting will cancel the scheduled Wake from Suspend."
 msgstr ""
 "Sortir cancel·larà l'activació després de la suspensió que s'ha programat."
 
-#: kalarmapp.cpp:1059
+#: kalarmapp.cpp:1055
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Cannot create alarm: No default calendar is defined"
 msgstr ""
 "No s'ha pogut crear una alarma: no hi ha definit un calendari predeterminat"
 
-#: kalarmapp.cpp:1073
+#: kalarmapp.cpp:1069
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Error creating alarm"
 msgstr "Error en crear l'alarma"
 
-#: kalarmapp.cpp:1129
+#: kalarmapp.cpp:1125
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "%1: Event <resource>%2</resource> not found, or not unique"
 msgstr ""
 "%1: L'esdeveniment <resource>%2</resource> no s'ha trobat, o no és únic"
 
-#: kalarmapp.cpp:1445
+#: kalarmapp.cpp:1441
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3631,14 +3631,14 @@ msgstr ""
 "problema, useu <interface>Visualitza | Mostra els calendaris</interface> per "
 "a marcar o canviar l'estat dels calendaris."
 
-#: kalarmapp.cpp:1485
+#: kalarmapp.cpp:1481
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "%1: Event <resource>%2</resource> not found, or not editable"
 msgstr ""
 "%1: L'esdeveniment <resource>%2</resource> no s'ha trobat, o no és editable"
 
-#: kalarmapp.cpp:1513
+#: kalarmapp.cpp:1509
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3652,7 +3652,7 @@ msgstr ""
 "><nl/>Per a solucionar-ho, useu <interface>Visualitza | Mostra els "
 "calendaris</interface> per a marcar o canviar els estats dels calendaris."
 
-#: kalarmapp.cpp:1521
+#: kalarmapp.cpp:1517
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3668,7 +3668,7 @@ msgstr ""
 "calendaris</interface>, seleccioneu un calendari d'alarmes i activeu "
 "<interface>Useu com a predeterminat per a les alarmes arxivades</interface>."
 
-#: kalarmapp.cpp:2478
+#: kalarmapp.cpp:2474
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3678,19 +3678,19 @@ msgstr ""
 "Ha fallat en executar l'ordre\n"
 "(no s'ha seleccionat cap terminal per a les alarmes d'ordre)"
 
-#: kalarmapp.cpp:2631
+#: kalarmapp.cpp:2627
 #, kde-format
 msgctxt "@info"
 msgid "Error creating temporary script file"
 msgstr "Error en crear un fitxer de script temporal"
 
-#: kalarmapp.cpp:2727
+#: kalarmapp.cpp:2723
 #, kde-format
 msgctxt "@info"
 msgid "Pre-alarm action:"
 msgstr "Acció de prealarma:"
 
-#: kalarmapp.cpp:2733
+#: kalarmapp.cpp:2729
 #, kde-format
 msgctxt "@info"
 msgid "Post-alarm action:"
