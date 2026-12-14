@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.29)
+cmake_minimum_required(VERSION 3.30)
 set(PIM_VERSION "6.9.40")
 set(RELEASE_SERVICE_VERSION_MAJOR "27")
 set(RELEASE_SERVICE_VERSION_MINOR "03")
