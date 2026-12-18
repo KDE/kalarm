@@ -223,7 +223,7 @@
       <li xml:lang="it">Mostra gli avvisi usando un tuo messaggio di testo, il testo generato da un comando, o un file di testo o immagine.</li>
       <li xml:lang="ka">განგაშების ჩვენება თქვენი ტექსტური შეტყობინების, ბრძანების მიერ გამოტანილი ტექსტის, ტექსტის ან გამოსახულების ფაილის გამოყენებით.</li>
       <li xml:lang="ko">텍스트 메시지, 명령에서 생성한 텍스트, 텍스트나 그림 파일로 알람 표시.</li>
-      <li xml:lang="lv">Parāda signālus ar jūsu teksta ziņojumiem, komandas radītu tekstu vai teksta vai attēla datni</li>
+      <li xml:lang="lv">Parāda signālus ar jūsu teksta ziņojumiem, komandas radītu tekstu vai teksta vai attēla datni.</li>
       <li xml:lang="nb">Viser varslinger med dine egne tekstmeldinger, tekst laget av en kommando, eller en tekst- eller bildefil.</li>
       <li xml:lang="nds">Anstööt mit Dien egen oder vun en Programm opstellt Texten oder en Text- oder Bilddatei wiesen</li>
       <li xml:lang="nl">Te tonen herinneringen met uw eigen tekstberichten, de tekst gegenereerd door een commando of een tekst of afbeeldingsbestand.</li>
@@ -313,7 +313,7 @@
       <li xml:lang="it">Avvisi ricorrenti secondi intervalli di ore/minuti, giornalieri, settimanali, mensili o annuali, o impostati per attivarsi quando accedi al sistema.</li>
       <li xml:lang="ka">განმეორებადი განგაში საათი/წუთის, დღის, კვირის, თვის თუ წლის შუალედებით, ან დააყენეთ, ყოველი შესვლისას დატრიგერდეს.</li>
       <li xml:lang="ko">시/분, 일간, 주간, 월간, 년간 및 로그인 할 때마다 반복되는 알람.</li>
-      <li xml:lang="lv">Signāli, kas atkārtojas ik pēc noteiktām stundām/minūtēm, katru dienu, reizi nedēļā, mēnesī vai gadā, vai arī signāls, katru reizi ierakstoties sistēmā</li>
+      <li xml:lang="lv">Signāli, kas atkārtojas ik pēc noteiktām stundām/minūtēm, katru dienu, reizi nedēļā, mēnesī vai gadā, vai arī tiek palaisti katru reizi, kad ierakstāties sistēmā.</li>
       <li xml:lang="nb">Gjentatt varsling basert på time/minutt, daglig, ukentlig, månedlig eller årlig, eller la den utløses hver gang du logger inn.</li>
       <li xml:lang="nds">Wedderkamen Anstööt na Stünnen/Minuten, na Daag, Weken, Maanden oder elk Johr, oder jümmers, wenn Du Di anmellen deist.</li>
       <li xml:lang="nl">Een zich herhalend alarm op basis van uren/minuten, dagelijks, wekelijks, maandelijks of jaarlijks of instellen om het af te laten gaan elke keer dat u zich aanmeld.</li>
@@ -402,7 +402,7 @@
       <li xml:lang="it">Supporto per più calendari di avvisi, permettendoti di condividere gli allarmi tra un portatile ed un computer desktop.</li>
       <li xml:lang="ka">მრავალი განგაშის კალენდრის მხარდაჭერა, რაც, მაგალითად, საშუალებას გაძლევთ გააზიაროთ სიგნალიზაცია ლეპტოპსა და დესკტოპ კომპიუტერს შორის.</li>
       <li xml:lang="ko">두 대 이상의 컴퓨터와 동기화할 수 있는 등의 다중 알람 달력 지원.</li>
-      <li xml:lang="lv">Vairāku signālu kalendāru atbalsts, lai varat, piemēram, kopīgot signālus starp savu portatīvu datoru un galda datoru.</li>
+      <li xml:lang="lv">Vairāku signālu kalendāru atbalsts, kas, piemēram, ļauj koplietot signālus starp portatīvo un galda datoru.</li>
       <li xml:lang="nb">Støtte for flere varslingskalendere, slik kan du for eksempel dele varslinger mellom en bærbar og en skrivebordsmaskin.</li>
       <li xml:lang="nds">Ünnerstütt en Reeg Anstootkalenners, so kannst Du Anstööt twischen Klapp- un normaal Reekner uttuschen.</li>
       <li xml:lang="nl">Ondersteuning voor meerdere alarm-agenda's, die u bijvoorbeeld herinneringen laat delen tussen een laptop en desktopcomputer.</li>
@@ -586,7 +586,7 @@
           <li xml:lang="ia">Corrige fracasso quando alarma exclude dies feriate.</li>
           <li xml:lang="it">Corretto un arresto anomalo quando un avviso esclude le festività.</li>
           <li xml:lang="ka">გასწორდა შეცდომა, როცა განგაში გამორიცხავდა დასვენების დღეებს.</li>
-          <li xml:lang="lv">Labota avārija, kad signāls atskaņojas brīvdienās.</li>
+          <li xml:lang="lv">Labota avārija, ja signālam ir iestatīts neiekļaut svētku dienas.</li>
           <li xml:lang="nl">Los crash op wanneer het alarm feestdagen uitsluit.</li>
           <li xml:lang="pt-BR">Correção de falha quando o alarme exclui feriados.</li>
           <li xml:lang="ru">Исправлен сбой приложения при исключении праздников из напоминания;</li>
@@ -609,7 +609,7 @@
           <li xml:lang="ia">Corrige alarmas saltate que non se activa a minus que KAlarm sia reinitiate.</li>
           <li xml:lang="it">Corretto il problema degli avvisi saltati, che non si attivavano a meno che non si riavviasse KAlarm.</li>
           <li xml:lang="ka">გამოასწორეთ გამოტოვებული სიგნალები, რომლებიც არ ირთვება, თუ KAlarm არ გადატვირთვულია.</li>
-          <li xml:lang="lv">Labota izlaisto signālu neieslēgšanās, kad „KAlarm“ nav pārstartēts.</li>
+          <li xml:lang="lv">Labots: izlaistie signāli netika palaisti, ja „KAlarm“ netika pārstartēts.</li>
           <li xml:lang="nl">Probleem opgelost waarbij overgeslagen alarmen niet afgingen tenzij KAlarm opnieuw werd opgestart.</li>
           <li xml:lang="pt-BR">Correção de alarmes ignorados que não disparavam a menos que o KAlarm fosse reiniciado.</li>
           <li xml:lang="ru">Исправлено несрабатывание пропущенных напоминаний без перезапуска KAlarm;</li>
@@ -689,7 +689,7 @@
           <li xml:lang="ia">Provide un option in le dialogo de modification de alarmas pro superpassar le inhibition de notificationes o pro apparer sur applicationes X11 a schermo plen.</li>
           <li xml:lang="it">È disponibile un'opzione della finestra di modifica avviso per annullare l'inibizione delle notifiche o mostrare applicazioni a schermo intero in ambiente X11.</li>
           <li xml:lang="ka">განგაშის ჩასწორების დიალოგს დაემატა გაფრთხილების ჩახშობის გადაფარვის, ან X11-ის სრულეკრანიანი აპლიკაციების ზემოდან ჩვენების შესაძლებლობა.</li>
-          <li xml:lang="lv">Parādīt signāla rediģēšanas lodziņa opciju, lai pārrakstītu signāla nomākšanu vai parādītu virs X11 pilnekrāna programmas.</li>
+          <li xml:lang="lv">Nodrošināta signāla rediģēšanas lodziņa opcija, lai ignorētu paziņojumu nomākšanu vai rādītu signālu virs X11 pilnekrāna programmām.</li>
           <li xml:lang="nl">Voeg de optie 'Alarm bewerken' toe aan het dialoogvenster om de onderdrukking van meldingen op te heffen of om ze weer te geven in X11-toepassingen op volledig scherm.</li>
           <li xml:lang="pt-BR">Fornecer opção no diálogo para editar alarme para ignorar a inibição de notificações ou para exibir sobre aplicativos X11 em tela cheia.</li>
           <li xml:lang="ru">В диалог редактирования напоминания добавлен параметр переопределения подавления уведомлений или отображения поверх полноэкранных приложений в X11;</li>
@@ -712,7 +712,7 @@
           <li xml:lang="ia">Monstra optiones per Cancellation tardive/Rememoration in le dialogo  de Modificar Alarma solmente quando illos es activate.</li>
           <li xml:lang="it">Mostra solo opzioni per Annullamento per il ritardo/Promemoria nella finestra di modifica dell'avviso quando sono abilitate.</li>
           <li xml:lang="ka">მხოლოდ, გვიანი გაუქმების/შეხსენების არჩევნის ჩვენება განგაშის ჩასწორების დიალოგში, როცა ისინი ჩართულია.</li>
-          <li xml:lang="lv">Signāla rediģēšanas lodziņā rādīt opcijas tikai vēlai atcelšanai/atgādinājumam tikai tad, kad tās ir ieslēgtas.</li>
+          <li xml:lang="lv">Signāla rediģēšanas lodziņā vēlās atcelšanas/atgādinājuma opcijas rādīt tikai tad, kad tās ir ieslēgtas.</li>
           <li xml:lang="nl">Toon alleen de opties voor 'Annuleren indien te laat/Herinnering' in het dialoogvenster 'Alarm bewerken' als deze zijn ingeschakeld.</li>
           <li xml:lang="pt-BR">Exibir as opções de Cancelamento tardio/Lembrete na caixa de diálogo para editar alarme somente quando eles estiverem ativados.</li>
           <li xml:lang="ru">Реализовано отображение параметров «Отмена с опозданием»/«Напоминание» в диалоге «Редактирование напоминания» только при их включении;</li>
@@ -759,7 +759,7 @@
           <li xml:lang="ia">Meliorar le disposition del widgets de cancellation tardive e altere widgets  al basso del dialogo de modification de alarma.</li>
           <li xml:lang="it">Miglioramento della disposizione dell'annullamento per il ritardo ed altri oggetti in basso nella finestra di modifica avviso.</li>
           <li xml:lang="ka">გააუმჯობესეთ late-cancel და სხვა ვიჯეტების განლაგება Edit Alarm დიალოგის ქვედა ნაწილში.</li>
-          <li xml:lang="lv">Uzlabots vēlas atcelšanas un citu logdaļu izkārtojums signāla rediģēšanas lodziņa apakšdaļā.</li>
+          <li xml:lang="lv">Uzlabots vēlas atcelšanas un citu logrīku izkārtojums signāla rediģēšanas lodziņa apakšdaļā.</li>
           <li xml:lang="nl">Verbeter de lay-out van de widgets voor het annuleren indien te laat en andere widgets onderaan het dialoogvenster 'Alarm bewerken'.</li>
           <li xml:lang="pt-BR">Melhoria do layout do botão de cancelamento tardio e de outros widgets na parte inferior da caixa de diálogo para editar alarme.</li>
           <li xml:lang="ru">Улучшена компоновка виджета отмены с опозданием и других виджетов в нижней части диалога «Редактирование напоминания»;</li>
@@ -869,7 +869,7 @@
           <li xml:lang="ia">Corrige le bloco de evalutation del alarmas recurrente de solo data quando le tempore de initio del die es non zero.</li>
           <li xml:lang="it">Correzione del blocco durante la valutazione di avvisi ricorrenti senza orario quando l'ora di inizio della giornata non è zero.</li>
           <li xml:lang="ka">გასწორდა გაჭედვა მხოლოდ თარიღის მქონე განგაშებისთვის, როცა დაწყების დღე ნულოვანი არაა.</li>
-          <li xml:lang="lv">Novērsta uzkāršanās izvērtēšana, kad atkārtojas tikai datuma signāli un kad dienas sākuma laiks nav nulle.</li>
+          <li xml:lang="lv">Novērsta uzkāršanās, izvērtējot atkārtotos „tikai datums“ signālus, ja dienas sākuma laiks nav nulle.</li>
           <li xml:lang="nl">Los het probleem op dat de evaluatie van terugkerende alarmen met alleen een datum vastloopt wanneer de begintijd van de dag niet nul is.</li>
           <li xml:lang="pt-BR">Corrigido o travamento na avaliação de alarmes recorrentes que consideram apenas a data quando o horário de início do dia é diferente de zero.</li>
           <li xml:lang="ru">Исправлено зависание при вычислении повторяющихся ежедневных сигналов с ненулевым временем начала дня;</li>
@@ -1049,7 +1049,7 @@
           <li xml:lang="ia">Melioramentos e correctiones de faltas per calculationes de recurrentia/tempore da labor/ ferias.</li>
           <li xml:lang="it">Miglioramenti e correzioni di bug nel calcolo di ricorrenze/orari lavorativi/festività.</li>
           <li xml:lang="ka">განმეორების, სამუშაო დროისა და უქმეების გამოთვლების გაუმჯობესება და შეცდომების გასწორება.</li>
-          <li xml:lang="lv">Uzlabojumi un kļūdu labojumu atkārtošanās/darba laika/brīvdienu aprēķiniem.</li>
+          <li xml:lang="lv">Uzlabojumi un kļūdu labojumi atkārtošanās/darba laika/brīvdienu aprēķiniem.</li>
           <li xml:lang="nl">Verbeteringen en reparaties van fouten voor de berekeningen van terugkerende/werktijd/vakantiedagen.</li>
           <li xml:lang="pt-BR">Melhorias e correções de erros nos cálculos de recorrência/tempo de trabalho/feriados.</li>
           <li xml:lang="ru">Улучшения и исправления ошибок в расчётах повторений, рабочего времени и праздников;</li>
@@ -1097,7 +1097,7 @@
           <li xml:lang="ia">Distingue inter sub-repetitiones quotidian e de minutas in calendario de alarmas.</li>
           <li xml:lang="it">Vengono distinte le sotto-ripetizioni ogni giorno/ogni minuto nel calendario degli avvisi.</li>
           <li xml:lang="ka">განგაშის კალენდარში დღიური და წუთობრივი ქვე-გამეორებების გამიჯვნა.</li>
-          <li xml:lang="lv">Signālu kalendārā nošķirt ikdienas un ik minūtes apakšatārtošanās notikumus.</li>
+          <li xml:lang="lv">Signālu kalendārā nošķirt ikdienas un ik minūtes apakšatkārtošanās notikumus.</li>
           <li xml:lang="nl">Maak in de alarmkalender onderscheid tussen dagelijkse en minuutgebonden subherhalingen.</li>
           <li xml:lang="pt-BR">Diferenciar entre sub-repetições diárias e sub-repetições por minuto em um calendário de alarmes.</li>
           <li xml:lang="ru">Различия между ежедневными и ежеминутными подповторами в календаре напоминаний;</li>
@@ -1121,7 +1121,7 @@
           <li xml:lang="ia">Marca solmente como 'ManteneFormato' si le usator refusa actualisar los.</li>
           <li xml:lang="it">I calendari vengono marcati come «KeepFormat« solo se l'utente rifiuta di aggiornarli.</li>
           <li xml:lang="ka">კალენდრების 'KeepFormat'-ად მონიშვნა მხოლოდ იმ შემთხვევაში, თუ მომხმარებელი მათ განახლებაზე უარს იტყვის.</li>
-          <li xml:lang="lv">Tikai atzīmēt kalendārus kā „Paturēt formātu“, ja lietotājs izlem tos atjaunināt.</li>
+          <li xml:lang="lv">Kalendārus atzīmēt kā „Paturēt formātu“ tikai tad, ja lietotājs atsakās tos atjaunināt.</li>
           <li xml:lang="nl">Markeer agenda's alleen als 'Formaat behouden' als de gebruiker ze niet wil bijwerken.</li>
           <li xml:lang="pt-BR">Marcar os calendários como 'KeepFormat' somente se o usuário optar por não atualizá-los.</li>
           <li xml:lang="ru">Календари отмечаются как «Сохранить формат» только при отказе пользователя от их обновления;</li>
@@ -1335,7 +1335,7 @@
           <li xml:lang="ia">Preveni que le fenestras de message prende le foco de claviero quando illos emerge como popup.</li>
           <li xml:lang="it">Viene impedito alle finestre dei messaggi di prendere il fuoco quando appaiono.</li>
           <li xml:lang="ka">შეტყობინების დიალოგებისთვის კლავიატურის ფოკუსის მიღების აკრძალვა მათი ამოხტომისას.</li>
-          <li xml:lang="lv">Novērst ziņojumu logiem pārņemt tastatūras fokusu, kad tie parādās.</li>
+          <li xml:lang="lv">Novērsts, ka ziņojumu logi, parādoties, pārņem tastatūras fokusu.</li>
           <li xml:lang="nl">Voorkom dat berichtvensters de toetsenbordfocus overnemen wanneer ze verschijnen.</li>
           <li xml:lang="pt-BR">Impede que as janelas de mensagens ocupem o foco do teclado quando forem exibidas.</li>
           <li xml:lang="ru">Запретить перехват фокуса ввода окнами сообщений при их появлении;</li>
@@ -1392,7 +1392,7 @@
           <li xml:lang="ia">Implementa retro administrationes audio como plugins per permitter selection de usator. </li>
           <li xml:lang="it">Implementazione di motori audio come estensioni per permettere all'utente di scegliere tra loto.</li>
           <li xml:lang="ka">განხორციელდა აუდიოს უკანაბოლოები დამატებების სახით, რომ მომხმარებელს არჩევა შეეძლოს.</li>
-          <li xml:lang="lv">Ieviestas audioceliņa aizmugursistēmas kā spraudņi, lai ļauto tos izvēlēties lietotājam.</li>
+          <li xml:lang="lv">Audio aizmugursistēmas ieviestas kā spraudņi, lai lietotājs varētu tās izvēlēties.</li>
           <li xml:lang="nl">Implementeer audio-backends als plugins zodat de gebruiker een keuze kan maken.</li>
           <li xml:lang="pt-BR">Implementa sistemas de áudio como plugins para permitir a seleção pelo usuário.</li>
           <li xml:lang="ru">Воспроизведение звука реализовано с использованием подключаемых модулей для их выбора пользователем;</li>
@@ -1524,7 +1524,7 @@
           <li xml:lang="ia">Corrige que le tabuliero de systema monstra icone vacue de KAlarm infra XFCE.</li>
           <li xml:lang="it">Correzione dell'icona vuota di KAlarm nel vassoio di sistema in XFCE.</li>
           <li xml:lang="ka">გასწორდა სისტემურ პანელში KAlarm-ის ცარიელი ხატულას გამოჩენა XFCE-ის გარემოში.</li>
-          <li xml:lang="lv">Novērsta sistēmu ikonu joslās rādīšana tukša „KAlarm“ ikona, lietojot XFCE darbvirsmu.</li>
+          <li xml:lang="lv">Novērsts, ka sistēmas ikonu joslā, lietojot XFCE, tika rādīta tukša „KAlarm“ ikona.</li>
           <li xml:lang="nl">Los het probleem op dat het KAlarm-pictogram in het systeemvak van XFCE leeg blijft.</li>
           <li xml:lang="pt-BR">Corrigido o problema que mostra o ícone do KAlarm em branco na bandeja do sistema sob o XFCE.</li>
           <li xml:lang="ru">Исправлено отображение пустого значка KAlarm в системном лотке в XFCE;</li>
@@ -1579,7 +1579,7 @@
           <li xml:lang="ia">Monstra fenestras de alarma decorate normal sur applicationes de schermo plen sur X11.</li>
           <li xml:lang="it">Mostra finestre di avviso con decorazione normale sopra applicazioni a schermo intero su X11.</li>
           <li xml:lang="ka">X11-ზე სრულეკრანიანი აპლიკაციების ზემოთ ჩვეულებრივი დეკორირებული განგაშის ფანჯრების ჩვენება.</li>
-          <li xml:lang="lv">Rādīt normāli dekorētus signālu lodziņus X11 pilnekrāna programmās.</li>
+          <li xml:lang="lv">Rādīt parasti dekorētus signālu logus virs X11 pilnekrāna programmām.</li>
           <li xml:lang="nl">Toon normale, gedecoreerde alarmvensters over toepassingen op volledig scherm in X11.</li>
           <li xml:lang="pt-BR">Exibe janelas de alarme decoradas normais sobre aplicativos em tela cheia no X11.</li>
           <li xml:lang="ru">Вывод обычных окон сигналов с оформлением поверх полноэкранных приложений в X11;</li>
@@ -1650,7 +1650,7 @@
           <li xml:lang="ia">Corrige error de dialogo de Modifica Alarma assignante tempore si le fuso horari del usator è UTC.</li>
           <li xml:lang="it">Correzione dell'errore nella finestra Modifica avviso all'impostazione dell'orario se il fuso orario dell'utente è UTC.</li>
           <li xml:lang="ka">გასწორდა განგაშის ჩასწორების დიალოგში დროის დაყენების შეცდომა, როდესაც მომხმარებლის დროის სარტყელი UTC-ია.</li>
-          <li xml:lang="lv">Labot signāla rediģēšanas lodziņa kļūdu, norādot laiku, ja laika josla nav UTC.</li>
+          <li xml:lang="lv">Labota signāla rediģēšanas lodziņa kļūda, iestatot laiku, ja lietotāja laika josla ir UTC.</li>
           <li xml:lang="nl">Los de fout op in het dialoogvenster 'Alarm bewerken' bij het instellen van de tijd als de tijdzone van de gebruiker UTC is.</li>
           <li xml:lang="pt-BR">Corrigido o erro na caixa de diálogo para editar alarme ao definir a hora quando o fuso horário do usuário é UTC.</li>
           <li xml:lang="ru">Исправлена ошибка в диалоге «Редактирование напоминания» при установке времени, если часовой пояс пользователя — UTC;</li>
@@ -1833,7 +1833,7 @@
           <li xml:lang="ia">Corrige fracasso si chronometros (timers) de alarma de kernel es supportate.</li>
           <li xml:lang="it">Correzione di un blocco quando i timer di avviso del kernel sono supportati.</li>
           <li xml:lang="ka">გასწორდა პროგრამის ავარიული გათიშვა, თუ ბირთვის განგაშის ტაიმერების, ან მათი ფუნქციონალის მხარდაჭერა არსებობს.</li>
-          <li xml:lang="lv">Novērsta avarēšana, ja signāla taimeri nav atbalstīti kodola līmenī.</li>
+          <li xml:lang="lv">Novērsta avarēšana, ja kodols atbalsta signālu taimerus.</li>
           <li xml:lang="nl">Verhelp de crash als kernel-alarmtimers worden ondersteund.</li>
           <li xml:lang="pt-BR">Corrigida falha quando os temporizadores de alarme do kernel são suportados.</li>
           <li xml:lang="ru">Исправлено аварийное завершение при поддержке таймеров ядра;</li>
@@ -1857,7 +1857,7 @@
           <li xml:lang="ia">Corrige si Evelia ex Suspende non functiona quando on usa un evelia RTC.</li>
           <li xml:lang="it">Correzione della riattivazione dalla sospensione che non funzionava quando si usavano una riattivazione RTC.</li>
           <li xml:lang="ka">გასწორდა ძილის რეჟიმიდან გაღვიძების, ან RTC-ით გაღვიძების ფუნქციონალის შეფერხება.</li>
-          <li xml:lang="lv">Labota pamošanās no iesnaudināšanas, ja netiek izmantota RTC pamošanās.</li>
+          <li xml:lang="lv">Labota pamošanās no iesnaudināšanas, lietojot RTC pamošanos.</li>
           <li xml:lang="nl">Het probleem dat het ontwaken uit de slaapstand niet werkt bij gebruik van RTC-wake is opgelost.</li>
           <li xml:lang="pt-BR">Corrigido o problema de ativação a partir da suspensão que não funcionava ao usar a ativação por RTC.</li>
           <li xml:lang="ru">Исправлена неработающая функция пробуждения из режима ожидания при использовании пробуждения по RTC;</li>
@@ -1880,7 +1880,7 @@
           <li xml:lang="ia">Monstra ulle message de error audio immediatemente  quando on usa Essaya button durante editar un alarma.</li>
           <li xml:lang="it">Mostra un messaggio di errore audio immediatamente quando si usa il pulsante Prova mente si modifica un avviso.</li>
           <li xml:lang="ka">გამოჩნდება ნებისმიერი აუდიო შეცდომის შეტყობინება, „მოსინჯვის“ ღილაკის გამოყენებისას განგაშის ჩასწორების, ან მისი პარამეტრების შეცვლის დროს.</li>
-          <li xml:lang="lv">Parādīt skaņas kļūdas ziņojumu uzreiz, ja signāla rediģēšanas laikā tiek lietota „Izmēģināt“ poga</li>
+          <li xml:lang="lv">Parādīt skaņas kļūdas ziņojumu uzreiz, ja signāla rediģēšanas laikā tiek lietota „Izmēģināt“ poga.</li>
           <li xml:lang="nl">Geef eventuele audiofoutmeldingen direct weer wanneer u de knop 'Probeer' gebruikt tijdens het bewerken van een alarm.</li>
           <li xml:lang="pt-BR">Exibir imediatamente qualquer mensagem de erro de áudio ao usar o botão "Testar" durante a edição de um alarme.</li>
           <li xml:lang="ru">Вывод сообщения об ошибках воспроизведения звука сразу при использовании кнопки «Проверить» во время редактирования напоминания;</li>
@@ -1959,7 +1959,7 @@
           <li xml:lang="ia">Corrige repeter alarmas audio solmente reproducente un vice.</li>
           <li xml:lang="it">Correzione della ripetizione di avvisi audio riprodotti una sola vola.</li>
           <li xml:lang="ka">გასწორდა განმეორებადი ხმოვანი განგაშის მხოლოდ ერთხელ დაკვრა.</li>
-          <li xml:lang="lv">Novērsta situācija, kad  atkārtojošies skaņas signāli tiek atskaņoti tikai vienu reizi.</li>
+          <li xml:lang="lv">Novērsta situācija, kad atkārtojošies skaņas signāli tiek atskaņoti tikai vienu reizi.</li>
           <li xml:lang="nl">Los het probleem op dat herhaalde audioalarmen slechts één keer worden afgespeeld.</li>
           <li xml:lang="pt-BR">Corrigido os alarmes de áudio repetidos que só tocam uma vez.</li>
           <li xml:lang="ru">Исправлено воспроизведение повторяющихся звуковых сигналов только один раз;</li>
@@ -2182,7 +2182,7 @@
           <li xml:lang="ia">Usa libcanberra in loco de Phonon per reproducer sonos,per securitate  de thread.</li>
           <li xml:lang="it">Uso di libcanberra invece di Phonon per la riproduzione di suoni, per assicurare thread safety.</li>
           <li xml:lang="ka">libcanberra-ის გამოყენება Phonon-ის ნაცვლად ხმების დასაკრავად ნაკადების უსაფრთხოებისთვის.</li>
-          <li xml:lang="lv">Skaņu atskaņošanai „libcanberra“ vietā lietot „Phonon“.</li>
+          <li xml:lang="lv">Skaņu atskaņošanai „Phonon“ vietā lietot „libcanberra“ (pavedienu drošībai).</li>
           <li xml:lang="nl">Gebruik libcanberra in plaats van Phonon om geluiden af ​​te spelen, voor threadveiligheid.</li>
           <li xml:lang="pt-BR">Para garantir a segurança das threads, usar o libcanberra em vez do Phonon para reproduzir sons.</li>
           <li xml:lang="ru">Для воспроизведения звуков используется libcanberra вместо Phonon, что обеспечивает безопасность потоков;</li>
@@ -2284,7 +2284,7 @@
           <li xml:lang="ia">Habilita eveliar ex suspender per alarmas multiple si chronometros (timers) de alarmas de kernel de usator es supportate (solmente per Linux).</li>
           <li xml:lang="it">Abilita il risveglio dalla sospensione per avvisi multipli se i timer per gli avvisi a livello utente del kernel sono supportati (solo su Linux).</li>
           <li xml:lang="ka">მრავალი განგაშისთვის ძილის რეჟიმიდან გამოღვიძების ჩართვა, თუ მომხმარებლის ბირთვის განგაშის ტაიმერები მხარდაჭერილია (მხოლოდ Linux-ისთვის).</li>
-          <li xml:lang="lv">Ieslēgta pamodināšana un iesnaudināšana vairākiem signāliem, ja sistēma neatbalsta kodola līmeņa signālu taimerus (tikai „Linux“).</li>
+          <li xml:lang="lv">Ieslēgta pamodināšana no iesnaudināšanas vairākiem signāliem, ja tiek atbalstīti lietotāja kodola signālu taimeri (tikai „Linux“).</li>
           <li xml:lang="nl">Schakel het ontwaken uit de slaapstand in voor meerdere alarmen als de alarmtimers van de gebruikerskernel worden ondersteund (alleen Linux).</li>
           <li xml:lang="pt-BR">Habilita a função de despertar a partir da suspensão para múltiplos alarmes se os temporizadores de alarme do kernel do usuário forem suportados (somente Linux).</li>
           <li xml:lang="ru">Задействовано пробуждение из спящего режима для нескольких напоминаний при поддержке таймеров ядра пользователя (только для Linux).</li>
@@ -2307,7 +2307,7 @@
           <li xml:lang="ia">Assigna unitates per memento e cancellate-en-retardo dependente del selection de solo data in dialogo Modifica Patrono de Alarma.</li>
           <li xml:lang="it">Imposta le unità per i promemoria e annullamenti in ritardo in base allo sola selezione di date nella finestra di modifica dei modelli di avviso.</li>
           <li xml:lang="ka">შეხსენებისა და დაგვიანებული გაუქმების ერთეულების დაყენება განგაშის შაბლონის ჩასწორების დიალოგში მხოლოდ თარიღის არჩევის მიხედვით.</li>
-          <li xml:lang="lv">Noteiktas vienības atgādinājumiem un vēlai atcelšanai atkarībā no datuma tikai izvēles signāla rediģēšanas veidnes lodziņā.</li>
+          <li xml:lang="lv">Atgādinājuma un vēlās atcelšanas vienības tiek iestatītas atkarībā no „tikai datums“ izvēles signāla veidnes rediģēšanas lodziņā.</li>
           <li xml:lang="nl">Stel de eenheden voor herinnering en te late annulering in, afhankelijk van de datumselectie in het dialoogvenster Alarmsjabloon bewerken.</li>
           <li xml:lang="pt-BR">Define as unidades para lembrete e cancelamento tardio com base na seleção de data na caixa de diálogo para editar modelo de alarme.</li>
           <li xml:lang="ru">Выбор единиц измерения для напоминания и отмены с опозданием в зависимости от выбора только даты в диалоге «Изменение шаблона напоминания»;</li>
@@ -2330,7 +2330,7 @@
           <li xml:lang="ia">Remove migration de configuration de calendario de KResources pre-Akonadi.</li>
           <li xml:lang="it">Rimossa la migrazione della configurazione di calendari di tipo KResources precedenti ad Akonadi.</li>
           <li xml:lang="ka">წაიშალა Akonadi-მდელი KResources კალენდრის კონფიგურაციის მიგრაცია.</li>
-          <li xml:lang="lv">Noņemta konfigurācija „KResources“ kalendāriem pirms „Akonadi“.</li>
+          <li xml:lang="lv">Noņemta pirms-„Akonadi“ „KResources“ kalendāru konfigurācijas migrēšana.</li>
           <li xml:lang="nl">Verwijder de migratie van de KResources-kalenderconfiguratie van vóór Akonadi.</li>
           <li xml:lang="pt-BR">Remove a migração da configuração de calendário KResources pré-Akonadi.</li>
           <li xml:lang="ru">Удалён перенос конфигурации календаря KResources, используемого до Akonadi;</li>
