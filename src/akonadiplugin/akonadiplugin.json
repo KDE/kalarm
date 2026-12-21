@@ -34,6 +34,7 @@
         "Description[ta]": "Akonadi தனை சார்ந்திருக்கும் அம்சங்கள்",
         "Description[tr]": "Akonadi’yi gerektiren işlevler",
         "Description[uk]": "Функції, які потребують Akonadi",
+        "Description[uz]": "Akonadi ni talab qiladigan funksiyalar",
         "Description[zh_CN]": "需要 Akonadi 的功能",
         "Description[zh_TW]": "需要 Akonadi 的功能",
         "Name": "Akonadi Functions",
@@ -71,6 +72,7 @@
         "Name[ta]": "அக்கொணாடி அம்சங்கள்",
         "Name[tr]": "Akonadi İşlevleri",
         "Name[uk]": "Функції Akonadi",
+        "Name[uz]": "Akonadi funksiyalari",
         "Name[zh_CN]": "Akonadi 功能",
         "Name[zh_TW]": "Akonadi 功能",
         "Version": "1.0"

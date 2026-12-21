@@ -30,6 +30,7 @@
         "Description[ta]": "MPV ஒலி செருகுநிரல்",
         "Description[tr]": "MPV ses eklentisi",
         "Description[uk]": "Звуковий додаток MPV",
+        "Description[uz]": "MPV audio plagini",
         "Description[zh_CN]": "MPV 音频插件",
         "Description[zh_TW]": "MPV 音訊外掛程式",
         "Name": "MPV audio",
@@ -63,6 +64,7 @@
         "Name[tr]": "MPV Sesi",
         "Name[ug]": "MPV ئاۋاز",
         "Name[uk]": "звук MPV",
+        "Name[uz]": "MPV audio",
         "Name[zh_CN]": "MPV 音频",
         "Name[zh_TW]": "MPV 音訊",
         "Version": "1.0"
