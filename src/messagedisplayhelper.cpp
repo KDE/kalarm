@@ -55,7 +55,7 @@ using namespace KAlarmCal;
 namespace
 {
 constexpr auto FDO_SCREENSAVER_SERVICE = "org.freedesktop.ScreenSaver"_L1;
-constexpr auto FDO_SCREENSAVER_PATH = "/org/freedesktop/ScreenSaver"_L1;
+constexpr auto FDO_SCREENSAVER_PATH    = "/org/freedesktop/ScreenSaver"_L1;
 }
 
 // Error message bit masks
@@ -928,10 +928,11 @@ void MessageDisplayHelper::wakeScreen()
     // Note that this freedesktop D-Bus call to wake the screen may not work on
     // all systems. It is known to work on X11.
     QDBusConnection conn = QDBusConnection::sessionBus();
-    if (conn.interface()->isServiceRegistered(FDO_SCREENSAVER_SERVICE)) {
-      OrgFreedesktopScreenSaverInterface ssiface(FDO_SCREENSAVER_SERVICE,
-                                                 FDO_SCREENSAVER_PATH, conn);
-      ssiface.SimulateUserActivity();
+    if (conn.interface()->isServiceRegistered(FDO_SCREENSAVER_SERVICE))
+    {
+        OrgFreedesktopScreenSaverInterface ssiface(FDO_SCREENSAVER_SERVICE,
+                                                   FDO_SCREENSAVER_PATH, conn);
+        ssiface.SimulateUserActivity();
     }
 }
 
