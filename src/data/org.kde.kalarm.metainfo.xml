@@ -530,7 +530,7 @@
           <li xml:lang="ia">Monstra button de Differer in le fenestra de message de alarma quando  monstrate sur applicationes de schermo plen X11.</li>
           <li xml:lang="it">Mostra il pulsante Rinvia nella finestra di messaggio di avviso quando viene mostrata sopra le applicazioni a con decorazione normale sopra applicazioni X11 a tutto schermo.</li>
           <li xml:lang="ka">აჩვენეთ გადადება ღილაკი განგაშის შეტყობინების ფანჯარაში, როდესაც ნაჩვენებია X11 სრულ ეკრანზე აპლიკაციებზე.</li>
-          <li xml:lang="lv">Signālu ziņojumos rādīt atlikšanas pogu, kad lodziņš atveras virs X11 pilnekrāna programmām.</li>
+          <li xml:lang="lv">Signālu ziņojumos rādīt atlikšanas pogu, kad lodziņš atveras virs X11 pilnekrāna lietotnēm.</li>
           <li xml:lang="nl">Toon de knop Uitstellen in het alarmmeldingenvensters bij weergeven over toepassingen met volledig scherm in X11.</li>
           <li xml:lang="pt-BR">Exibir o botão "Adiar" na janela de mensagem de alarme quando esta for exibida sobre aplicativos em tela cheia no X11.</li>
           <li xml:lang="ru">Кнопка «Отложить» в окне сигнала, показанном поверх полноэкранных приложений X11;</li>
@@ -689,7 +689,7 @@
           <li xml:lang="ia">Provide un option in le dialogo de modification de alarmas pro superpassar le inhibition de notificationes o pro apparer sur applicationes X11 a schermo plen.</li>
           <li xml:lang="it">È disponibile un'opzione della finestra di modifica avviso per annullare l'inibizione delle notifiche o mostrare applicazioni a schermo intero in ambiente X11.</li>
           <li xml:lang="ka">განგაშის ჩასწორების დიალოგს დაემატა გაფრთხილების ჩახშობის გადაფარვის, ან X11-ის სრულეკრანიანი აპლიკაციების ზემოდან ჩვენების შესაძლებლობა.</li>
-          <li xml:lang="lv">Nodrošināta signāla rediģēšanas lodziņa opcija, lai ignorētu paziņojumu nomākšanu vai rādītu signālu virs X11 pilnekrāna programmām.</li>
+          <li xml:lang="lv">Nodrošināta signāla rediģēšanas dialoglodziņa opcija, lai ignorētu paziņojumu nomākšanu vai rādītu signālu virs X11 pilnekrāna lietotnēm.</li>
           <li xml:lang="nl">Voeg de optie 'Alarm bewerken' toe aan het dialoogvenster om de onderdrukking van meldingen op te heffen of om ze weer te geven in X11-toepassingen op volledig scherm.</li>
           <li xml:lang="pt-BR">Fornecer opção no diálogo para editar alarme para ignorar a inibição de notificações ou para exibir sobre aplicativos X11 em tela cheia.</li>
           <li xml:lang="ru">В диалог редактирования напоминания добавлен параметр переопределения подавления уведомлений или отображения поверх полноэкранных приложений в X11;</li>
@@ -712,7 +712,7 @@
           <li xml:lang="ia">Monstra optiones per Cancellation tardive/Rememoration in le dialogo  de Modificar Alarma solmente quando illos es activate.</li>
           <li xml:lang="it">Mostra solo opzioni per Annullamento per il ritardo/Promemoria nella finestra di modifica dell'avviso quando sono abilitate.</li>
           <li xml:lang="ka">მხოლოდ, გვიანი გაუქმების/შეხსენების არჩევნის ჩვენება განგაშის ჩასწორების დიალოგში, როცა ისინი ჩართულია.</li>
-          <li xml:lang="lv">Signāla rediģēšanas lodziņā vēlās atcelšanas/atgādinājuma opcijas rādīt tikai tad, kad tās ir ieslēgtas.</li>
+          <li xml:lang="lv">Signāla rediģēšanas dialoglodziņā vēlās atcelšanas/atgādinājuma opcijas rādīt tikai tad, kad tās ir ieslēgtas.</li>
           <li xml:lang="nl">Toon alleen de opties voor 'Annuleren indien te laat/Herinnering' in het dialoogvenster 'Alarm bewerken' als deze zijn ingeschakeld.</li>
           <li xml:lang="pt-BR">Exibir as opções de Cancelamento tardio/Lembrete na caixa de diálogo para editar alarme somente quando eles estiverem ativados.</li>
           <li xml:lang="ru">Реализовано отображение параметров «Отмена с опозданием»/«Напоминание» в диалоге «Редактирование напоминания» только при их включении;</li>
@@ -759,7 +759,7 @@
           <li xml:lang="ia">Meliorar le disposition del widgets de cancellation tardive e altere widgets  al basso del dialogo de modification de alarma.</li>
           <li xml:lang="it">Miglioramento della disposizione dell'annullamento per il ritardo ed altri oggetti in basso nella finestra di modifica avviso.</li>
           <li xml:lang="ka">გააუმჯობესეთ late-cancel და სხვა ვიჯეტების განლაგება Edit Alarm დიალოგის ქვედა ნაწილში.</li>
-          <li xml:lang="lv">Uzlabots vēlas atcelšanas un citu logrīku izkārtojums signāla rediģēšanas lodziņa apakšdaļā.</li>
+          <li xml:lang="lv">Uzlabots vēlas atcelšanas un citu logrīku izkārtojums signāla rediģēšanas dialoglodziņa apakšdaļā.</li>
           <li xml:lang="nl">Verbeter de lay-out van de widgets voor het annuleren indien te laat en andere widgets onderaan het dialoogvenster 'Alarm bewerken'.</li>
           <li xml:lang="pt-BR">Melhoria do layout do botão de cancelamento tardio e de outros widgets na parte inferior da caixa de diálogo para editar alarme.</li>
           <li xml:lang="ru">Улучшена компоновка виджета отмены с опозданием и других виджетов в нижней части диалога «Редактирование напоминания»;</li>
@@ -948,7 +948,7 @@
           <li xml:lang="ia">Preveni multiple dialogos de Differe Alarmas per le mesme evento.</li>
           <li xml:lang="it">Prevenzione di finestre di rinvio avviso multiple per lo stesso evento.</li>
           <li xml:lang="ka">ერთი და იმავე მოვლენისთვის მაღვიძარას გადადების მრავალი დიალოგური ფანჯრის თავიდან აცილება.</li>
-          <li xml:lang="lv">Novērst vairākus atlikta signāla lodziņus vienam un tam pašam notikumam.</li>
+          <li xml:lang="lv">Novērst vairākus atlikta signāla dialoglodziņus vienam un tam pašam notikumam.</li>
           <li xml:lang="nl">Voorkom dat er meerdere dialoogvensters voor het uitstellen van een alarm voor dezelfde gebeurtenis worden weergegeven.</li>
           <li xml:lang="pt-BR">Impedir a exibição de várias caixas de diálogo "Adiar alarme" para o mesmo evento.</li>
           <li xml:lang="ru">Запрещено появление нескольких окон отложенного сигнала для одного события;</li>
@@ -1224,7 +1224,7 @@
           <li xml:lang="ia">In dialogo de editar, non monstra aviso de alte precision si le tempore  de initio es ante nunc.</li>
           <li xml:lang="it">Nelle finestra di modifica, non mostrare avvisi di alta previsione se l'ora di inizio è prima di adesso.</li>
           <li xml:lang="ka">ჩასწორების დიალოგში მაღალი სიზუსტის გაფრთხილების ჩვენების გაუქმება, თუ დაწყების დრო მიმდინარეზე ადრინდელია.</li>
-          <li xml:lang="lv">Rediģēšanas lodziņā nerādīt augstas precizitātes brīdinājumu, ja sākuma laiks ir pirms šī brīža.</li>
+          <li xml:lang="lv">Rediģēšanas dialoglodziņā nerādīt augstas precizitātes brīdinājumu, ja sākuma laiks ir pirms šī brīža.</li>
           <li xml:lang="nl">In het bewerkingsdialoogvenster mag de waarschuwing voor hoge nauwkeurigheid niet worden weergegeven als de starttijd vóór het huidige tijdstip ligt.</li>
           <li xml:lang="pt-BR">Na caixa de diálogo de edição, não exibir o aviso de alta precisão se a hora de início for anterior à hora atual.</li>
           <li xml:lang="ru">В диалоге редактирования не выводится предупреждение о высокой точности, если время начала раньше текущего;</li>
@@ -1579,7 +1579,7 @@
           <li xml:lang="ia">Monstra fenestras de alarma decorate normal sur applicationes de schermo plen sur X11.</li>
           <li xml:lang="it">Mostra finestre di avviso con decorazione normale sopra applicazioni a schermo intero su X11.</li>
           <li xml:lang="ka">X11-ზე სრულეკრანიანი აპლიკაციების ზემოთ ჩვეულებრივი დეკორირებული განგაშის ფანჯრების ჩვენება.</li>
-          <li xml:lang="lv">Rādīt parasti dekorētus signālu logus virs X11 pilnekrāna programmām.</li>
+          <li xml:lang="lv">Rādīt parasti dekorētus signālu logus virs X11 pilnekrāna lietotnēm.</li>
           <li xml:lang="nl">Toon normale, gedecoreerde alarmvensters over toepassingen op volledig scherm in X11.</li>
           <li xml:lang="pt-BR">Exibe janelas de alarme decoradas normais sobre aplicativos em tela cheia no X11.</li>
           <li xml:lang="ru">Вывод обычных окон сигналов с оформлением поверх полноэкранных приложений в X11;</li>
@@ -1650,7 +1650,7 @@
           <li xml:lang="ia">Corrige error de dialogo de Modifica Alarma assignante tempore si le fuso horari del usator è UTC.</li>
           <li xml:lang="it">Correzione dell'errore nella finestra Modifica avviso all'impostazione dell'orario se il fuso orario dell'utente è UTC.</li>
           <li xml:lang="ka">გასწორდა განგაშის ჩასწორების დიალოგში დროის დაყენების შეცდომა, როდესაც მომხმარებლის დროის სარტყელი UTC-ია.</li>
-          <li xml:lang="lv">Labota signāla rediģēšanas lodziņa kļūda, iestatot laiku, ja lietotāja laika josla ir UTC.</li>
+          <li xml:lang="lv">Labota signāla rediģēšanas dialoglodziņa kļūda, iestatot laiku, ja lietotāja laika josla ir UTC.</li>
           <li xml:lang="nl">Los de fout op in het dialoogvenster 'Alarm bewerken' bij het instellen van de tijd als de tijdzone van de gebruiker UTC is.</li>
           <li xml:lang="pt-BR">Corrigido o erro na caixa de diálogo para editar alarme ao definir a hora quando o fuso horário do usuário é UTC.</li>
           <li xml:lang="ru">Исправлена ошибка в диалоге «Редактирование напоминания» при установке времени, если часовой пояс пользователя — UTC;</li>
@@ -2205,7 +2205,7 @@
           <li xml:lang="ia">In dialogo de Edita Alarma, permitte salveguardar si le quadrato de selection de Assigna Volumine es commutate.</li>
           <li xml:lang="it">Nella finestra di dialogo Modifica avviso, è consentito il salvataggio se la casella Imposta volume è marcata.</li>
           <li xml:lang="ka">შენახვის ნებართვა განგაშის ჩასწორების დიალოგში, თუ ხმის სიმძლავრის დაყენების მოსანიშნი ღილაკი გადართულია.</li>
-          <li xml:lang="lv">Signāla rediģēšanas lodziņā ļaut saglabāšanu, ja ir mainīta „Noteikt skaļumu“ izvēles rūts.</li>
+          <li xml:lang="lv">Signāla rediģēšanas dialoglodziņā ļaut saglabāšanu, ja ir mainīta „Noteikt skaļumu“ izvēles rūtiņa.</li>
           <li xml:lang="nl">In de dialoog Alarm bewerken moet opslaan mogelijk zijn als het keuzevakje Volume instellen wordt omgeschakeld.</li>
           <li xml:lang="pt-BR">Na caixa de diálogo para editar alarme, permitir salvar se a caixa de seleção para definir volume estiver marcada.</li>
           <li xml:lang="ru">В диалоге «Редактирование напоминания» разрешено сохранение при переключении флажка «Настроить громкость»;</li>
@@ -2307,7 +2307,7 @@
           <li xml:lang="ia">Assigna unitates per memento e cancellate-en-retardo dependente del selection de solo data in dialogo Modifica Patrono de Alarma.</li>
           <li xml:lang="it">Imposta le unità per i promemoria e annullamenti in ritardo in base allo sola selezione di date nella finestra di modifica dei modelli di avviso.</li>
           <li xml:lang="ka">შეხსენებისა და დაგვიანებული გაუქმების ერთეულების დაყენება განგაშის შაბლონის ჩასწორების დიალოგში მხოლოდ თარიღის არჩევის მიხედვით.</li>
-          <li xml:lang="lv">Atgādinājuma un vēlās atcelšanas vienības tiek iestatītas atkarībā no „tikai datums“ izvēles signāla veidnes rediģēšanas lodziņā.</li>
+          <li xml:lang="lv">Atgādinājuma un vēlās atcelšanas vienības tiek iestatītas atkarībā no „tikai datums“ izvēles signāla veidnes rediģēšanas dialoglodziņā.</li>
           <li xml:lang="nl">Stel de eenheden voor herinnering en te late annulering in, afhankelijk van de datumselectie in het dialoogvenster Alarmsjabloon bewerken.</li>
           <li xml:lang="pt-BR">Define as unidades para lembrete e cancelamento tardio com base na seleção de data na caixa de diálogo para editar modelo de alarme.</li>
           <li xml:lang="ru">Выбор единиц измерения для напоминания и отмены с опозданием в зависимости от выбора только даты в диалоге «Изменение шаблона напоминания»;</li>
