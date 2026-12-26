@@ -12,16 +12,16 @@ msgstr ""
 "Project-Id-Version: kalarm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:08+0000\n"
-"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -79,7 +79,7 @@ msgctxt "@info"
 msgid "This uses KAlarm's default time zone, set in the Configuration dialog."
 msgstr ""
 "Tiek izmantota „KAlarm“ noklusējuma laika josla, kas iestatīta "
-"konfigurācijas lodziņā."
+"konfigurācijas dialoglodziņā."
 
 #: alarmtimewidget.cpp:93
 #, kde-format
@@ -241,7 +241,7 @@ msgid ""
 "zone set in KAlarm's configuration dialog."
 msgstr ""
 "Izvēlieties laika joslu šim signālam, kas atšķiras no „KAlarm“ "
-"konfigurācijas lodziņā norādītās noklusējuma laika joslas."
+"konfigurācijas dialoglodziņā norādītās noklusējuma laika joslas."
 
 #: alarmtimewidget.cpp:228 prefdlg.cpp:804
 #, kde-format
@@ -353,12 +353,12 @@ msgstr "Autors"
 #: autostart/autostart.cpp:59
 #, kde-format
 msgid "Application to run"
-msgstr "Palaižamā programma"
+msgstr "Palaižamā lietotne"
 
 #: autostart/autostart.cpp:60
 #, kde-format
 msgid "Command line arguments to pass to application"
-msgstr "Komandrindas parametri, ko nodot programmai"
+msgstr "Komandrindas parametri, ko nodot lietotnei"
 
 #: birthdaydlg.cpp:52
 #, kde-format
@@ -407,7 +407,7 @@ msgid ""
 "Enter text to appear before the person's name in the alarm message, "
 "including any necessary trailing spaces."
 msgstr ""
-"Ierakstiet tekstu, ieskaitot vajadzīgās sekojošās atstarpes, kas parādīsies "
+"Ierakstiet tekstu, ieskaitot vajadzīgās beigu atstarpes, kas parādīsies "
 "pirms personas vārda signāla ziņojumā."
 
 #: birthdaydlg.cpp:95
@@ -558,34 +558,39 @@ msgstr "Komandrinda signāla ziņojuma teksta ģenerēšanai"
 #: commandoptions.cpp:171
 #, kde-format
 msgid "Display the alarm edit dialog to edit the specified alarm"
-msgstr "Parādīt signāla rediģēšanas lodziņu, lai rediģētu norādīto signālu"
+msgstr ""
+"Parādīt signāla rediģēšanas dialoglodziņu, lai rediģētu norādīto signālu"
 
 #: commandoptions.cpp:175
 #, kde-format
 msgid "Display the alarm edit dialog to edit a new display alarm"
-msgstr "Parādīt signāla rediģēšanas lodziņu, lai rediģētu jauno ekrāna signālu"
+msgstr ""
+"Parādīt signāla rediģēšanas dialoglodziņu, lai rediģētu jauno ekrāna signālu"
 
 #: commandoptions.cpp:178
 #, kde-format
 msgid "Display the alarm edit dialog to edit a new command alarm"
 msgstr ""
-"Parādīt signāla rediģēšanas lodziņu, lai rediģētu jauno komandas signālu"
+"Parādīt signāla rediģēšanas dialoglodziņu, lai rediģētu jauno komandas "
+"signālu"
 
 #: commandoptions.cpp:181
 #, kde-format
 msgid "Display the alarm edit dialog to edit a new email alarm"
 msgstr ""
-"Parādīt signāla rediģēšanas lodziņu, lai rediģētu jauno e-pasta signālu"
+"Parādīt signāla rediģēšanas dialoglodziņu, lai rediģētu jauno e-pasta signālu"
 
 #: commandoptions.cpp:184
 #, kde-format
 msgid "Display the alarm edit dialog to edit a new audio alarm"
-msgstr "Parādīt signāla rediģēšanas lodziņu, lai rediģētu jauno audio signālu"
+msgstr ""
+"Parādīt signāla rediģēšanas dialoglodziņu, lai rediģētu jauno audio signālu"
 
 #: commandoptions.cpp:187
 #, kde-format
 msgid "Display the alarm edit dialog, preset with a template"
-msgstr "Parādīt signāla rediģēšanas lodziņu, iepriekš aizpildītu no veidnes"
+msgstr ""
+"Parādīt signāla rediģēšanas dialoglodziņu, iepriekš aizpildītu no veidnes"
 
 #: commandoptions.cpp:191
 #, kde-format
@@ -620,7 +625,7 @@ msgstr "Izvadīt uz „stdout“ sarakstu ar ieplānotajiem signāliem"
 #: commandoptions.cpp:214
 #, kde-format
 msgid "Repeat alarm at every login"
-msgstr "Atkārtot signālu katrā ierakstīšanās reizē"
+msgstr "Atkārtot signālu katrā pierakstīšanās reizē"
 
 #: commandoptions.cpp:217
 #, kde-format
@@ -1108,7 +1113,7 @@ msgid ""
 "Defer Alarm dialog."
 msgstr ""
 "Ievadiet noklusējuma laika intervālu (minūtēs) signālu atlikšanai, ko "
-"izmanto lodziņš „Atlikt signālu“."
+"izmanto dialoglodziņš „Atlikt signālu“."
 
 #. i18n: ectx: label, entry (AskResource), group (General)
 #: data/kalarmconfig.kcfg:161
@@ -1339,7 +1344,7 @@ msgid ""
 msgstr ""
 "Jūsu e-pasta adrese, ko izmantot, akli kopējot e-pasta signālus sev. Ja "
 "vēlaties aklās kopijas sūtīt uz savu kontu datorā, kurā darbojas „KAlarm“, "
-"varat vienkārši ierakstīt savu ierakstīšanās vārdu. Ierakstiet "
+"varat vienkārši ierakstīt savu pierakstīšanās vārdu. Ierakstiet "
 "„@SystemSettings“, lai izmantotu „KMail“ programmā norādīto noklusējuma e-"
 "pasta adresi, vai arī citu e-pasta adresi."
 
@@ -1528,8 +1533,9 @@ msgid ""
 "determine whether to display alarm messages in windows or in system "
 "notifications."
 msgstr ""
-"Noklusējuma iestatījums signāla rediģēšanas lodziņā parādīšanas metodei. Tas "
-"nosaka, vai signāla ziņojumus parādīt logos vai kā sistēmas paziņojumus."
+"Noklusējuma iestatījums signāla rediģēšanas dialoglodziņā parādīšanas "
+"metodei. Tas nosaka, vai signāla ziņojumus parādīt logos vai kā sistēmas "
+"paziņojumus."
 
 #. i18n: ectx: label, entry (DefaultNoInhibit), group (Defaults)
 #: data/kalarmconfig.kcfg:309
@@ -1544,8 +1550,8 @@ msgstr "Nekad nenomākt signālu"
 msgctxt "@info:whatsthis"
 msgid "Default value in the alarm edit dialog for \"never inhibit alarm\"."
 msgstr ""
-"Noklusējuma vērtība signāla rediģēšanas lodziņā iestatījumam „Nekad nenomākt "
-"signālu“."
+"Noklusējuma vērtība signāla rediģēšanas dialoglodziņā iestatījumam „Nekad "
+"nenomākt signālu“."
 
 #. i18n: ectx: label, entry (DefaultLateCancel), group (Defaults)
 #: data/kalarmconfig.kcfg:314
@@ -1562,8 +1568,8 @@ msgid ""
 "Default value in the alarm edit dialog for late cancellation time (in "
 "minutes). 0 for no late cancellation, >0 how many minutes before cancelling."
 msgstr ""
-"Noklusējuma vērtība signāla rediģēšanas lodziņā iestatījumam „atcelt, ja "
-"nokavēts par“ laika periodam (minūtēs). Rakstiet „0“, ja neatcelt, „>0“ — "
+"Noklusējuma vērtība signāla rediģēšanas dialoglodziņā iestatījumam „atcelt, "
+"ja nokavēts par“ laika periodam (minūtēs). Rakstiet „0“, ja neatcelt, „>0“ — "
 "nokavēto minūšu skaits pirms atcelšanas."
 
 #. i18n: ectx: label, entry (DefaultAutoClose), group (Defaults)
@@ -1579,7 +1585,7 @@ msgstr "Automātiski aizvērt logu pēc „atcelt, ja nokavēts par“ laika per
 msgctxt "@info:whatsthis"
 msgid "Default setting in the alarm edit dialog for \"auto close if late\"."
 msgstr ""
-"Noklusējuma iestatījums signālu rediģēšanas lodziņā iestatījumam "
+"Noklusējuma iestatījums signālu rediģēšanas dialoglodziņā iestatījumam "
 "„Automātiski aizvērt, ja nokavēts“."
 
 #. i18n: ectx: label, entry (DefaultConfirmAck), group (Defaults)
@@ -1597,8 +1603,8 @@ msgid ""
 "Default setting in the alarm edit dialog for \"confirm alarm acknowledgement"
 "\"."
 msgstr ""
-"Noklusējuma iestatījums signālu rediģēšanas lodziņā iestatījumam „Apliecināt "
-"signāla apstiprināšanu“."
+"Noklusējuma iestatījums signālu rediģēšanas dialoglodziņā iestatījumam "
+"„Apliecināt signāla apstiprināšanu“."
 
 #. i18n: ectx: label, entry (DefaultCopyToKOrganizer), group (Defaults)
 #: data/kalarmconfig.kcfg:330
@@ -1613,8 +1619,8 @@ msgstr "Rādīt „KOrganizer“ programmā"
 msgctxt "@info:whatsthis"
 msgid "Default setting in the alarm edit dialog for \"show in KOrganizer\"."
 msgstr ""
-"Noklusējuma iestatījums signālu rediģēšanas lodziņā iestatījumam „Rādīt "
-"„KOrganizer“ programmā“."
+"Noklusējuma iestatījums signālu rediģēšanas dialoglodziņā iestatījumam "
+"„Rādīt „KOrganizer“ programmā“."
 
 #. i18n: ectx: label, entry (Base_DefaultSoundType), group (Defaults)
 #: data/kalarmconfig.kcfg:335
@@ -1628,7 +1634,7 @@ msgstr "Skaņa"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Default sound type in the alarm edit dialog."
-msgstr "Noklusējuma skaņas tips signālu rediģēšanas lodziņā."
+msgstr "Noklusējuma skaņas tips signālu rediģēšanas dialoglodziņā."
 
 #. i18n: ectx: label, entry (Base_DefaultSoundType), group (Defaults)
 #: data/kalarmconfig.kcfg:340
@@ -1649,7 +1655,7 @@ msgstr "Skaņas datne"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Default sound file path in the alarm edit dialog."
-msgstr "Noklusējuma skaņas datnes ceļš signālu rediģēšanas lodziņā."
+msgstr "Noklusējuma skaņas datnes ceļš signālu rediģēšanas dialoglodziņā."
 
 #. i18n: ectx: label, entry (Base_DefaultSoundVolume), group (Defaults)
 #: data/kalarmconfig.kcfg:350
@@ -1666,7 +1672,7 @@ msgid ""
 "Default sound volume in the alarm edit dialog. -1 to deselect volume, or 0 - "
 "100 %"
 msgstr ""
-"Noklusējuma skaļums signālu rediģēšanas lodziņā. Rakstiet „-1“, lai "
+"Noklusējuma skaļums signālu rediģēšanas dialoglodziņā. Rakstiet „-1“, lai "
 "neatzīmētu skaļumu, vai 0–100 %"
 
 #. i18n: ectx: label, entry (DefaultSoundRepeat), group (Defaults)
@@ -1682,7 +1688,8 @@ msgstr "Atkārtot skaņas datni"
 msgctxt "@info:whatsthis"
 msgid "Default setting in the alarm edit dialog for sound repetition."
 msgstr ""
-"Noklusējuma iestatījums signālu rediģēšanas lodziņā skaņas atkārtošanai."
+"Noklusējuma iestatījums signālu rediģēšanas dialoglodziņā skaņas "
+"atkārtošanai."
 
 #. i18n: ectx: label, entry (DefaultCmdScript), group (Defaults)
 #: data/kalarmconfig.kcfg:362
@@ -1697,7 +1704,7 @@ msgstr "Ierakstiet skriptu"
 msgctxt "@info:whatsthis"
 msgid "Default setting in the alarm edit dialog for command script entry."
 msgstr ""
-"Noklusējuma iestatījums signālu rediģēšanas lodziņā komandas skripta "
+"Noklusējuma iestatījums signālu rediģēšanas dialoglodziņā komandas skripta "
 "ierakstam."
 
 #. i18n: ectx: label, entry (DefaultCmdLogType), group (Defaults)
@@ -1715,8 +1722,8 @@ msgid ""
 "Default setting in the alarm edit dialog for where to send command alarm "
 "output."
 msgstr ""
-"Noklusējuma iestatījums signālu rediģēšanas lodziņā komandas signāla izvades "
-"nosūtīšanai."
+"Noklusējuma iestatījums signālu rediģēšanas dialoglodziņā komandas signāla "
+"izvades nosūtīšanai."
 
 #. i18n: ectx: label, entry (DefaultCmdLogType), group (Defaults)
 #: data/kalarmconfig.kcfg:370
@@ -1753,7 +1760,7 @@ msgctxt "@info:whatsthis"
 msgid "Default log file path for command alarms in the alarm edit dialog."
 msgstr ""
 "Noklusējuma žurnāla datnes ceļš komandas signāliem signālu rediģēšanas "
-"lodziņā."
+"dialoglodziņā."
 
 #. i18n: ectx: label, entry (DefaultEmailBcc), group (Defaults)
 #: data/kalarmconfig.kcfg:381
@@ -1769,8 +1776,8 @@ msgctxt "@info:whatsthis"
 msgid ""
 "Default setting in the alarm edit dialog for blind copying emails to self."
 msgstr ""
-"Noklusējuma iestatījums signālu rediģēšanas lodziņā e-pastu kopēšanai uz "
-"savu kontu."
+"Noklusējuma iestatījums signālu rediģēšanas dialoglodziņā e-pastu kopēšanai "
+"uz savu kontu."
 
 #. i18n: ectx: label, entry (DefaultRecurPeriod), group (Defaults)
 #: data/kalarmconfig.kcfg:386
@@ -1785,7 +1792,8 @@ msgstr "Atkārtošanās periods"
 msgctxt "@info:whatsthis"
 msgid "The default setting for the recurrence rule in the alarm edit dialog."
 msgstr ""
-"Noklusējuma iestatījums atkārtošanās noteikumam signālu rediģēšanas lodziņā."
+"Noklusējuma iestatījums atkārtošanās noteikumam signālu rediģēšanas "
+"dialoglodziņā."
 
 #. i18n: ectx: label, entry (DefaultRecurPeriod), group (Defaults)
 #: data/kalarmconfig.kcfg:389
@@ -1862,7 +1870,8 @@ msgstr "Atgādinājuma vienības"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Default reminder time units in the alarm edit dialog."
-msgstr "Noklusējuma atgādinājuma laika vienības signālu rediģēšanas lodziņā."
+msgstr ""
+"Noklusējuma atgādinājuma laika vienības signālu rediģēšanas dialoglodziņā."
 
 #. i18n: ectx: label, entry (DefaultReminderUnits), group (Defaults)
 #: data/kalarmconfig.kcfg:415
@@ -2501,7 +2510,7 @@ msgid ""
 "inhibition or active full screen applications"
 msgstr ""
 "Atzīmējiet, lai vienmēr izpildītu signālu, kad ir tā laiks, neskatoties uz "
-"paziņojumu nomākšanu vai aktīvām pilnekrāna programmām"
+"paziņojumu nomākšanu vai aktīvām pilnekrāna lietotnēm"
 
 #: editdlg.cpp:1621
 #, kde-format
@@ -2511,7 +2520,7 @@ msgid ""
 "inhibition or active full screen applications."
 msgstr ""
 "Atzīmējiet, lai vienmēr izpildītu signālu, kad ir tā laiks, neskatoties uz "
-"paziņojumu nomākšanu vai aktīvām pilnekrāna programmām."
+"paziņojumu nomākšanu vai aktīvām pilnekrāna lietotnēm."
 
 #: editdlgtypes.cpp:75
 #, kde-format
@@ -2840,7 +2849,7 @@ msgid ""
 msgstr ""
 "<para>Komandu signāliem nav atlasīts neviens terminālis.</"
 "para><para>Atlasiet to „<application>KAlarm</application>“ konfigurācijas "
-"lodziņā.</para>"
+"dialoglodziņā.</para>"
 
 #: editdlgtypes.cpp:1096
 #, kde-kuit-format
@@ -3449,7 +3458,7 @@ msgstr "Jums ir jāieslēdz veidņu kalendārs, kurā veidni saglabāt"
 #, kde-kuit-format
 msgctxt "@info Please set the 'From' email address..."
 msgid "<para>%1</para><para>Please set it in the Configuration dialog.</para>"
-msgstr "<para>%1</para><para>Iestatiet to konfigurācijas lodziņā.</para>"
+msgstr "<para>%1</para><para>Iestatiet to konfigurācijas dialoglodziņā.</para>"
 
 #: functions.cpp:1708
 #, kde-kuit-format
@@ -3813,8 +3822,8 @@ msgid ""
 msgstr ""
 "<para>Nav nevienas konfigurētas e-pasta adreses „No“ laukam (nav atrasta "
 "noklusējuma e-pasta identitāte)</para><para>Norādiet to „<application>KMail</"
-"application>“ vai „<application>KAlarm</application>“ konfigurācijas lodziņā."
-"</para>"
+"application>“ vai „<application>KAlarm</application>“ konfigurācijas "
+"dialoglodziņā.</para>"
 
 #: kamail.cpp:122
 #, kde-kuit-format
@@ -3826,7 +3835,7 @@ msgid ""
 msgstr ""
 "<para>Nav nevienas konfigurētas e-pasta adreses „No“ laukam.</"
 "para><para>Norādiet to „<application>KMail</application>“ vai "
-"„<application>KAlarm</application>“ konfigurācijas lodziņā.</para>"
+"„<application>KAlarm</application>“ konfigurācijas dialoglodziņā.</para>"
 
 #: kamail.cpp:127
 #, kde-kuit-format
@@ -3837,7 +3846,7 @@ msgid ""
 msgstr ""
 "<para>Nav konfigurēta neviena e-pasta adrese „No“ laukam.</"
 "para><para>Iestatiet to „<application>KAlarm</application>“ konfigurācijas "
-"lodziņā.</para>"
+"dialoglodziņā.</para>"
 
 #: kamail.cpp:157
 #, kde-kuit-format
@@ -4562,7 +4571,7 @@ msgstr "Apturēt skaņas atskaņošanu"
 #, kde-kuit-format
 msgctxt "@info:tooltip Locate this email in KMail"
 msgid "Locate in <application>KMail</application>"
-msgstr "Atrast „<application>KMail</application>“ programmā"
+msgstr "Atrast „<application>KMail</application>“ lietotnē"
 
 #: messagewindow.cpp:486
 #, kde-kuit-format
@@ -4570,7 +4579,7 @@ msgctxt "@info:whatsthis"
 msgid "Locate and highlight this email in <application>KMail</application>"
 msgstr ""
 "Atrast un izcelt šo e-pasta vēstuli „<application>KMail</application>“ "
-"programmā"
+"lietotnē"
 
 #: messagewindow.cpp:497
 #, kde-kuit-format
@@ -4608,7 +4617,7 @@ msgctxt "@info"
 msgid "Unable to locate this email in <application>KMail</application>"
 msgstr ""
 "Neizdevās atrast šo e-pasta vēstuli „<application>KMail</application>“ "
-"programmā"
+"lietotnē"
 
 #: newalarmaction.cpp:47
 #, kde-format
@@ -4779,7 +4788,7 @@ msgid ""
 "Start KAlarm automatically at login. This option must be checked to enable "
 "normal functioning of KAlarm."
 msgstr ""
-"Palaist „KAlarm“ automātiski pēc ierakstīšanās sistēmā. Šai opcijai jābūt "
+"Palaist „KAlarm“ automātiski pēc pierakstīšanās sistēmā. Šai opcijai jābūt "
 "atzīmētai, lai „KAlarm“ darbotos normāli."
 
 #: prefdlg.cpp:465
@@ -4872,7 +4881,7 @@ msgid ""
 "the Defer Alarm dialog."
 msgstr ""
 "Norādiet noklusējuma laiku (stundas un minūtes) signālu atlikšanai, ko "
-"izmanto „Atlikt signālu“ lodziņš."
+"izmanto „Atlikt signālu“ dialoglodziņš."
 
 #: prefdlg.cpp:529
 #, kde-format
@@ -4887,7 +4896,7 @@ msgid ""
 "Choose which application to use when a command alarm is executed in a "
 "terminal window"
 msgstr ""
-"Izvēlieties, kuru programmu izmantot, kad komandu signālus programma izpilda "
+"Izvēlieties, kuru lietotni izmantot, kad komandu signālus lietotne izpilda "
 "termināļa logā."
 
 #: prefdlg.cpp:551
@@ -5007,7 +5016,7 @@ msgid ""
 ">except if you manually start it."
 msgstr ""
 "Šī iespēja apturēs „<application>KAlarm</application>“ funkcionēšanu,<nl/"
-">izņemot, ja programmu manuāli ieslēgsiet."
+">izņemot, ja lietotni manuāli ieslēgsiet."
 
 #: prefdlg.cpp:811
 #, kde-kuit-format
@@ -5395,7 +5404,7 @@ msgid ""
 "Check to use the default email address set in <application>KMail</"
 "application>, to identify you as the sender when sending email alarms."
 msgstr ""
-"Atzīmējiet, lai programma jūsu kā sūtītāja identificēšanai, sūtot e-pasta "
+"Atzīmējiet, lai lietotne jūsu kā sūtītāja identificēšanai, sūtot e-pasta "
 "signālus, lietotu „<application>KMail</application>“ norādīto noklusējuma e-"
 "pasta adresi."
 
@@ -5439,7 +5448,7 @@ msgstr ""
 "Jūsu e-pasta adrese, kas tiks izmantota, lai sūtītu sev e-pasta signālu "
 "aklās kopijas. Ja vēlaties, lai aklās kopijas tiktu sūtītas uz jūsu kontu, "
 "kas atrodas datorā, kurā palaists „<application>KAlarm</application>“, varat "
-"vienkārši ievadīt savu ierakstīšanās lietotājvārdu."
+"vienkārši ievadīt savu pierakstīšanās lietotājvārdu."
 
 #: prefdlg.cpp:1294
 #, kde-kuit-format
@@ -5470,7 +5479,7 @@ msgid ""
 "<para>No default email address is currently set in <application>KMail</"
 "application>.</para><para>%1</para><para>%2</para>"
 msgstr ""
-"<para>„<application>KMail</application>“ programmā šobrīd nav norādīta "
+"<para>„<application>KMail</application>“ lietotnē šobrīd nav norādīta "
 "noklusējuma e-pasta adrese.</para><para>%1</para><para>%2</para>"
 
 #: prefdlg.cpp:1414
@@ -5480,7 +5489,7 @@ msgid ""
 "<para>No <application>KMail</application> identities currently exist.</"
 "para><para>%1</para><para>%2</para>"
 msgstr ""
-"<para>Šobrīd „<application>KMail</application>“ programma nesatur nevienu "
+"<para>Šobrīd „<application>KMail</application>“ lietotne nesatur nevienu "
 "identitāti.</para><para>%1</para><para>%2</para>"
 
 #: prefdlg.cpp:1432
@@ -5490,7 +5499,7 @@ msgid ""
 "The default setting for <interface>%1</interface> in the alarm edit dialog."
 msgstr ""
 "Noklusējuma iestatījums opcijai <interface>%1</interface> signālu "
-"rediģēšanas lodziņā."
+"rediģēšanas dialoglodziņā."
 
 #: prefdlg.cpp:1441 prefdlg.cpp:1906
 #, kde-format
@@ -5518,7 +5527,7 @@ msgid ""
 "dialog."
 msgstr ""
 "Noklusējuma iestatījums signāla ziņojuma parādīšanas metodei signāla "
-"rediģēšanas lodziņā."
+"rediģēšanas dialoglodziņā."
 
 #: prefdlg.cpp:1499
 #, kde-format
@@ -5588,7 +5597,8 @@ msgid ""
 "The default units for the reminder in the alarm edit dialog, for alarms due "
 "soon."
 msgstr ""
-"Noklusējuma vienības signāla rediģēšanas lodziņā drīz gaidāmiem signāliem."
+"Noklusējuma vienības signāla rediģēšanas dialoglodziņā drīz gaidāmiem "
+"signāliem."
 
 #: prefdlg.cpp:1582
 #, kde-format
@@ -5610,7 +5620,7 @@ msgid ""
 "edit dialog."
 msgstr ""
 "Noklusējuma iestatījums skaņas datnei „<interface>%1</interface>“ signālu "
-"rediģēšanas lodziņā."
+"rediģēšanas dialoglodziņā."
 
 #: prefdlg.cpp:1610
 #, kde-format
@@ -5629,7 +5639,8 @@ msgstr "Atlasiet skaņas datni"
 msgctxt "@info:whatsthis"
 msgid "Enter the default sound file to use in the alarm edit dialog."
 msgstr ""
-"Norādiet noklusējuma skaņas datni, ko lietot signāla rediģēšanas lodziņā."
+"Norādiet noklusējuma skaņas datni, ko lietot signāla rediģēšanas "
+"dialoglodziņā."
 
 #: prefdlg.cpp:1629
 #, kde-format
@@ -5638,13 +5649,13 @@ msgid ""
 "Select to set the default volume for sound files in the alarm edit dialog."
 msgstr ""
 "Atzīmējiet, lai iestatītu noklusējuma skaļumu skaņas datnēm signālu "
-"rediģēšanas lodziņā."
+"rediģēšanas dialoglodziņā."
 
 #: prefdlg.cpp:1633
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "The default volume for sound files in the alarm edit dialog."
-msgstr "Skaņas datņu noklusējuma skaļums signālu rediģēšanas lodziņā."
+msgstr "Skaņas datņu noklusējuma skaļums signālu rediģēšanas dialoglodziņā."
 
 #: prefdlg.cpp:1643
 #, kde-format
@@ -5696,7 +5707,7 @@ msgid ""
 msgstr ""
 "<para>Atzīmējiet, lai rādītu „<application>KAlarm</application>“ ikonu "
 "sistēmas ikonu joslā. Rādot to ikonu joslā, tiek nodrošināta vienkārša "
-"piekļuve programmas funkcijām un statusam.</para>"
+"piekļuve lietotnes funkcijām un statusam.</para>"
 
 #: prefdlg.cpp:1946
 #, kde-format
@@ -5946,7 +5957,7 @@ msgid ""
 "then.</para><para>Note that it will also be triggered any time "
 "<application>KAlarm</application> is restarted.</para>"
 msgstr ""
-"<para>Palaist signālu norādītajā datumā/laikā un katrā ierakstīšanās reizē "
+"<para>Palaist signālu norādītajā datumā/laikā un katrā pierakstīšanās reizē "
 "līdz tam.</para><para>Ievērojiet, ka signāls tiks palaists arī katru reizi, "
 "kad pārstartēsiet „<application>KAlarm</application>“.</para>"
 
@@ -6081,8 +6092,8 @@ msgid ""
 "Stop repeating the alarm after your first login on or after the specified "
 "end date"
 msgstr ""
-"Pārtraukt signāla atkārtošanu pēc jūsu pirmās ierakstīšanās norādītajā beigu "
-"datumā vai pēc tā"
+"Pārtraukt signāla atkārtošanu pēc jūsu pirmās pierakstīšanās norādītajā "
+"beigu datumā vai pēc tā"
 
 #: recurrenceedit.cpp:272
 #, kde-format
@@ -6137,7 +6148,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Remove the currently highlighted item from the exceptions list"
-msgstr "Izņemt pašreiz izcelto vienumu no izņēmumu saraksta"
+msgstr "Noņemt pašreiz izcelto vienumu no izņēmumu saraksta"
 
 #: recurrenceedit.cpp:326
 #, kde-format
@@ -6153,7 +6164,7 @@ msgid ""
 "holiday region in the Configuration dialog.</para>"
 msgstr ""
 "<para>Nepalaist signālu svētku dienās.</para><para>Jūs varat norādīt svētku "
-"dienu reģionu konfigurācijas lodziņā.</para>"
+"dienu reģionu konfigurācijas dialoglodziņā.</para>"
 
 #: recurrenceedit.cpp:334
 #, kde-format
@@ -6170,7 +6181,7 @@ msgid ""
 "dialog.</para>"
 msgstr ""
 "<para>Izpildīt signālus tikai darba laikā darba dienās.</para><para>Varat "
-"norādīt darba dienas un laiku konfigurācijas lodziņā.</para>"
+"norādīt darba dienas un laiku konfigurācijas dialoglodziņā.</para>"
 
 #: recurrenceedit.cpp:380
 #, kde-format
@@ -7214,16 +7225,16 @@ msgid_plural ""
 "new default calendars.</para>"
 msgstr[0] ""
 "<para>Kalendārs <resource>%2</resource> ir iestatīts kā tikai lasāms. Šis "
-"bija noklusējuma kalendārs priekš „%3“.</para><para>Izvēlieties jaunu "
-"noklusējuma kalendāru.</para>"
+"bija „%3“ noklusējuma kalendārs.</para><para>Izvēlieties jaunu noklusējuma "
+"kalendāru.</para>"
 msgstr[1] ""
 "<para>Kalendārs <resource>%2</resource> ir iestatīts kā tikai lasāms. Šis "
-"bija noklusējuma kalendārs priekš „%3“.</para><para>Izvēlieties jaunus "
-"noklusējuma kalendārus.</para>"
+"bija „%3“ noklusējuma kalendārs.</para><para>Izvēlieties jaunus noklusējuma "
+"kalendārus.</para>"
 msgstr[2] ""
 "<para>Kalendārs <resource>%2</resource> ir iestatīts kā tikai lasāms. Šis "
-"bija noklusējuma kalendārs priekš „%3“.</para><para>Izvēlieties jaunus "
-"noklusējuma kalendārus.</para>"
+"bija „%3“ noklusējuma kalendārs.</para><para>Izvēlieties jaunus noklusējuma "
+"kalendārus.</para>"
 
 #: resources/resourceselectdialog.cpp:36
 #, kde-format
@@ -7319,7 +7330,7 @@ msgstr "Neizdevās saglabāt datni <filename>%1</filename>. (%2)"
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Calendar"
-msgstr "Kalendāra konfigurācija"
+msgstr "Konfigurēt kalendāru"
 
 #. i18n: ectx: property (title), widget (QGroupBox, pathGroupBox)
 #: resources/singlefileresourceconfigdialog.ui:21
@@ -8348,7 +8359,7 @@ msgid ""
 "test alarm to check your system's capability.</note></para>"
 msgstr ""
 "<para>Šī pamodināšana atcels jebkuru jau esošu pamodināšanu, kuru iestatīja "
-"„KAlarm“ vai jebkura cita programma, jo jūsu ierīce var ieplānot tikai vienu "
+"„KAlarm“ vai jebkura cita lietotne, jo jūsu ierīce var ieplānot tikai vienu "
 "pamošanās laiku.</para><para><note>Pamošanās no iesnaudināšanas dažās "
 "ierīcēs nav atbalstīta vispār — it īpaši vecākās. Var būt arī tā, ka tiek "
 "atbalstīta tikai pamošanās laika iestatīšana maks. 24 stundas uz priekšu. "
@@ -8821,11 +8832,6 @@ msgstr "Cik minūtes pirms signāla pamodināt sistēmu no iesnaudināta stāvok
 #~ msgstr "Palaist piesakoties"
 
 #, fuzzy
-#~| msgctxt "@info:whatsthis"
-#~| msgid ""
-#~| "<para>Automatically start <application>KAlarm</application> whenever you "
-#~| "start KDE.</para><para>This option should always be checked unless you "
-#~| "intend to discontinue use of <application>KAlarm</application>.</para>"
 #~ msgctxt "@info:whatsthis"
 #~ msgid ""
 #~ "<para>Automatically start <application>KAlarm</application> whenever you "
@@ -8838,17 +8844,11 @@ msgstr "Cik minūtes pirms signāla pamodināt sistēmu no iesnaudināta stāvok
 #~ "para>"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid "Cannot open audio file: <filename>%1</filename>"
 #~ msgctxt "@info"
 #~ msgid "<para>Error opening audio file: <filename>%1</filename>"
 #~ msgstr "Nevar atvērt audio failu: <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid ""
-#~| "<para>Error playing audio file: <filename>%1</filename></para><para>%2</"
-#~| "para>"
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "<para>Could not load file <filename>%1</filename>.</para><para>%2</para>"
@@ -8902,15 +8902,11 @@ msgstr "Cik minūtes pirms signāla pamodināt sistēmu no iesnaudināta stāvok
 #~ msgstr "&1. martā"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Active Alarms"
 #~ msgctxt "@option:radio"
 #~ msgid "Acti&ve Alarms"
 #~ msgstr "Aktīvie atgādinājumi"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Alarm Templates"
 #~ msgctxt "@option:radio"
 #~ msgid "Alarm &Templates"
 #~ msgstr "Atgādinājumu sagataves"
@@ -8932,8 +8928,6 @@ msgstr "Cik minūtes pirms signāla pamodināt sistēmu no iesnaudināta stāvok
 #~ msgstr "Atlikšanas intervāls:"
 
 #, fuzzy
-#~| msgctxt "@option:radio"
-#~| msgid "Use <application>KMail</application> identities"
 #~ msgctxt "@option:radio"
 #~ msgid "Use default address from <application>KMail</application>"
 #~ msgstr "Lietot <application>KMail</application> identitātes"
@@ -8947,10 +8941,6 @@ msgstr "Cik minūtes pirms signāla pamodināt sistēmu no iesnaudināta stāvok
 #~ "message>)"
 
 #, fuzzy
-#~| msgctxt "@option:check"
-#~| msgid ""
-#~| "Copy sent emails into <application>KMail</application>'s <resource>%1</"
-#~| "resource> folder"
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Error copying sent email to <application>KMail</application> <resource>"
@@ -8997,43 +8987,31 @@ msgstr "Cik minūtes pirms signāla pamodināt sistēmu no iesnaudināta stāvok
 #~ msgstr "Labot"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Invalid collection"
 #~ msgctxt "@info"
 #~ msgid "Invalid collection"
 #~ msgstr "Nederīga kolekcija"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Failed to create alarm."
 #~ msgctxt "@info"
 #~ msgid "Failed to create alarm."
 #~ msgstr "Neizdevās izveidot atgādinājumu."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Failed to update alarm."
 #~ msgctxt "@info"
 #~ msgid "Failed to update alarm."
 #~ msgstr "Neizdevās atjaunināt atgādinājumu."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Failed to delete alarm."
 #~ msgctxt "@info"
 #~ msgid "Failed to delete alarm."
 #~ msgstr "Neizdevās dzēst atgādinājumu."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Failed to update alarm."
 #~ msgctxt "@info"
 #~ msgid "Failed to update calendar \"%1\"."
 #~ msgstr "Neizdevās atjaunināt atgādinājumu."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Failed to create new calendar resource"
 #~ msgctxt "@info"
 #~ msgid "Failed to create new calendar resource"
 #~ msgstr "Neizdevās izveidot jaunu kalendāra resursu"
@@ -9043,22 +9021,16 @@ msgstr "Cik minūtes pirms signāla pamodināt sistēmu no iesnaudināta stāvok
 #~ msgstr "%1<nl/>(%2)"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Active Alarms"
 #~ msgctxt "@info"
 #~ msgid "Active Alarms"
 #~ msgstr "Aktīvie atgādinājumi"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Archived Alarms"
 #~ msgctxt "@info"
 #~ msgid "Archived Alarms"
 #~ msgstr "Arhivētie atgādinājumi"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Alarm Templates"
 #~ msgctxt "@info"
 #~ msgid "Alarm Templates"
 #~ msgstr "Atgādinājumu sagataves"
@@ -9082,15 +9054,11 @@ msgstr "Cik minūtes pirms signāla pamodināt sistēmu no iesnaudināta stāvok
 #~ msgstr "<para>%1</para><para>%2</para>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "New configuration timed out"
 #~ msgctxt "@info"
 #~ msgid "New configuration timed out"
 #~ msgstr "Jaunajai konfigurācijai iestājās noildze"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "New configuration was corrupt"
 #~ msgctxt "@info"
 #~ msgid "New configuration was corrupt"
 #~ msgstr "Jaunā konfigurācija bija bojāta"
@@ -9133,46 +9101,32 @@ msgstr "Cik minūtes pirms signāla pamodināt sistēmu no iesnaudināta stāvok
 #~ "<list><item>%1</item><item>%2</item><item>%3</item></list></para>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Calendar Files"
 #~ msgctxt "@item:inlistbox"
 #~ msgid "Calendar Files"
 #~ msgstr "Kalendāra faili"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid "Error saving alarm"
 #~ msgid "Error loading calendar '%1'."
 #~ msgstr "Kļūda saglabājot atgādinājumu"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid "Error saving alarm"
 #~ msgid "Error saving calendar '%1'."
 #~ msgstr "Kļūda saglabājot atgādinājumu"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "File"
 #~ msgctxt "@info"
 #~ msgid "File"
 #~ msgstr "Fails"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid "Could not load calendar <filename>%1</filename>."
 #~ msgid "Could not create calendar file '%1'."
 #~ msgstr "Neizdevās ielādēt kalendāru <filename>%1</filename>."
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid "Could not load calendar <filename>%1</filename>."
 #~ msgid "Could not load file '%1'."
 #~ msgstr "Neizdevās ielādēt kalendāru <filename>%1</filename>."
 
 #, fuzzy
-#~| msgctxt "@title:group"
-#~| msgid "Alarm Type"
 #~ msgid "Alarm Type"
 #~ msgstr "Atgādinājuma tips"
 
@@ -9189,8 +9143,6 @@ msgstr "Cik minūtes pirms signāla pamodināt sistēmu no iesnaudināta stāvok
 #~ msgstr "<para>%1</para><para>%2<nl/>(%3)</para>"
 
 #, fuzzy
-#~| msgctxt "Holiday region, region language"
-#~| msgid "%1 (%2)"
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "%1\n"
@@ -9235,8 +9187,6 @@ msgstr "Cik minūtes pirms signāla pamodināt sistēmu no iesnaudināta stāvok
 #~ "<application>ktimezoned</application>.)"
 
 #, fuzzy
-#~| msgctxt "@action:button"
-#~| msgid "Delete"
 #~ msgctxt "@title:group"
 #~ msgid "Deletion"
 #~ msgstr "Dzēst"
@@ -9305,10 +9255,6 @@ msgstr "Cik minūtes pirms signāla pamodināt sistēmu no iesnaudināta stāvok
 #~ msgstr "Programmas kļūda"
 
 #, fuzzy
-#~| msgctxt "@info:shell"
-#~| msgid ""
-#~| "<icode>%1</icode>: Event <resource>%2</resource> not found, or not "
-#~| "editable"
 #~ msgctxt "@info:shell"
 #~ msgid "%1: Event <resource>%2</resource> not found"
 #~ msgstr ""
