@@ -55,7 +55,7 @@ msgid ""
 "Enter the length of time (in hours and minutes) after the current time to "
 "schedule the alarm."
 msgstr ""
-"Budilnikni rejalaştiriş uçun joriy vaqtdan keyingi vaqt oraligini (soat va "
+"Budilnikni rejalaştiriş uçun joriy vaqtdan keyingi vaqt oraliğini (soat va "
 "daqiqalarda) kiriting."
 
 #: alarmtimewidget.cpp:69
@@ -156,14 +156,14 @@ msgstr "Hozirdan boşlab vaqt:"
 msgctxt "@info:whatsthis"
 msgid "Reschedule the alarm for the specified time interval after now."
 msgstr ""
-"Budilnikni hozirdan boşlab belgilangan vaqt oraligiga qayta rejalaştiriş."
+"Budilnikni hozirdan boşlab belgilangan vaqt oraliğiga qayta rejalaştiriş."
 
 #: alarmtimewidget.cpp:140
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Schedule the alarm after the specified time interval from now."
 msgstr ""
-"Budilnikni hozirdan boşlab belgilangan vaqt oraligidan söng rejalaştiriş."
+"Budilnikni hozirdan boşlab belgilangan vaqt oraliğidan söng rejalaştiriş."
 
 #: alarmtimewidget.cpp:150 editdlg.cpp:353
 #, kde-kuit-format
@@ -1582,7 +1582,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label"
 msgid "Auto-close window after late-cancellation time"
-msgstr "Keçikiş-bekor qiliş vaqtidan söng oynani avtomatik yopiş"
+msgstr "Keçikiş sababli bekor qiliş vaqtidan söng oynani avtomatik yopiş"
 
 #. i18n: ectx: whatsthis, entry (DefaultAutoClose), group (Defaults)
 #: data/kalarmconfig.kcfg:321
@@ -2374,7 +2374,7 @@ msgid ""
 "from when the alarm is created."
 msgstr ""
 "Uşbu andozaga asoslangan budilniklarni budilnik yaratilgan paytdan boşlab "
-"belgilangan vaqt oraligidan söng boşlanadigan qilib belgilang."
+"belgilangan vaqt oraliğidan söng boşlanadigan qilib belgilang."
 
 #: editdlg.cpp:409
 #, kde-format
@@ -3921,7 +3921,7 @@ msgid ""
 msgstr ""
 "<para>Agar belgilansa, budilnik rejalaştirilgan vaqtidan söng körsatilgan "
 "davr içida işga tuşa olmasa, bekor qilinadi. Işga tuşmaslikning mumkin "
-"bölgan sabablari tizimdan çiqgan bölişingiz, X işlamayotganligi yoki "
+"bölgan sabablari tizimdan çiqqan bölişingiz, X işlamayotganligi yoki "
 "<application>KAlarm</application> işlamayotganligidir.</para><para>Agar "
 "belgilanmasa, budilnik qança keçikişidan qatʼi nazar, rejalaştirilgan "
 "vaqtidan söng birinçi imkoniyatdayoq işga tuşadi.</para>"
@@ -4173,7 +4173,7 @@ msgstr "Taqvimlarni körsatiş"
 #, kde-format
 msgctxt "@action"
 msgid "Show Date Selector"
-msgstr "Sana tanlağiçni körsatiş"
+msgstr "Sana tanlagiçni körsatiş"
 
 #: mainwindow.cpp:563
 #, kde-format
@@ -5169,7 +5169,7 @@ msgid ""
 "Add all new alarms and alarm templates to the default calendars, without "
 "prompting."
 msgstr ""
-"Barça yangi budilniklar va budilnik andozalarini sörasizdan standart "
+"Barça yangi budilniklar va budilnik andozalarini söramasdan standart "
 "taqvimlarga qöşiş."
 
 #: prefdlg.cpp:1047
@@ -5218,7 +5218,7 @@ msgstr ""
 #, kde-format
 msgctxt "@option:check"
 msgid "Discard archived alarms after:"
-msgstr "Arxivlangan budilniklarni şungaça vaqtdan söng taşlab yuboriş:"
+msgstr "Arxivlangan budilniklarni şunça vaqtdan söng taşlab yuboriş:"
 
 #: prefdlg.cpp:1078
 #, kde-format
@@ -6026,7 +6026,7 @@ msgstr "Budilnikni çeksiz takrorlaş"
 #, kde-format
 msgctxt "@option:radio"
 msgid "End after:"
-msgstr "Şungaça tugatiş:"
+msgstr "Şunçadan söng tugatiş:"
 
 #: recurrenceedit.cpp:212
 #, kde-format
