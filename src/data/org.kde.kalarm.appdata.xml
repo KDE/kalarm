@@ -498,12 +498,12 @@
         <p xml:lang="uk">Опис випуску</p>
         <p xml:lang="zh-CN">新版描述</p>
         <p xml:lang="zh-TW">發佈描述</p>
-        <li>Show a message during first run calendar migration and let the user cancel the migration if it hangs.</li>
-        <li>Fix hang: handle alarm times correctly during summer/winter time change when local time is used.</li>
-        <li>Fix calculation of the next date of the alarm when skipping a date-only alarm.</li>
-        <li>In the first alarm message window after skipping, show the after-skip time in the heading..</li>
-        <li>Fix sound not playing, and a crash, when using MPV audio.</li>
         <ul>
+          <li>Show a message during first run calendar migration and let the user cancel the migration if it hangs.</li>
+          <li>Fix hang: handle alarm times correctly during summer/winter time change when local time is used.</li>
+          <li>Fix calculation of the next date of the alarm when skipping a date-only alarm.</li>
+          <li>In the first alarm message window after skipping, show the after-skip time in the heading..</li>
+          <li>Fix sound not playing, and a crash, when using MPV audio.</li>
         </ul>
       </description>
     </release>
