@@ -2,7 +2,6 @@
 # SPDX-FileCopyrightText: none
 include(ECMMarkAsTest)
 
-find_package(Qt6DBus CONFIG REQUIRED)
 find_package(Qt6Test CONFIG REQUIRED)
 
 macro(macro_unit_tests)
