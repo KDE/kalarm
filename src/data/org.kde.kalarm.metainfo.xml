@@ -522,7 +522,6 @@
           <li>Fix calculation of the next date of the alarm when skipping a date-only alarm.</li>
           <li>In the first alarm message window after skipping, show the after-skip time in the heading..</li>
           <li>Fix sound not playing, and a crash, when using MPV audio.</li>
-        <ul>
         </ul>
       </description>
     </release>
