@@ -500,10 +500,25 @@
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
           <li>Show a message during first run calendar migration and let the user cancel the migration if it hangs.</li>
+          <li xml:lang="ca">Mostra un missatge durant la primera execució de migració del calendari i deixa que l'usuari cancel·li la migració si es penja.</li>
+          <li xml:lang="pt-BR">Mostra uma mensagem durante a migração do calendário na primeira execução e permita que o usuário cancele a migração caso ela trave.</li>
+          <li xml:lang="sl">Med prvim zagonom migracije koledarja prikaži sporočilo in uporabniku omogoči preklic migracije, če ta obtiči.</li>
           <li>Fix hang: handle alarm times correctly during summer/winter time change when local time is used.</li>
+          <li xml:lang="ca">Corregeix una penjada: gestiona correctament les hores d'alarma durant el canvi d'hora d'estiu/hivern quan s'utilitza l'hora local.</li>
+          <li xml:lang="pt-BR">Correção de travamento: trata corretamente os horários de alarmes durante a transição entre horário de verão e horário de inverno, quando o horário local é utilizado.</li>
+          <li xml:lang="sl">Odprava blokade: pravilno obravnavanje časov alarmov ob prehodu na poletni/zimski čas, kadar se uporablja lokalni čas.</li>
           <li>Fix calculation of the next date of the alarm when skipping a date-only alarm.</li>
+          <li xml:lang="ca">Corregeix el càlcul de la data següent de l'alarma quan s'omet una alarma de només data.</li>
+          <li xml:lang="pt-BR">Corrige o cálculo da próxima data do alarme ao pular um alarme definido apenas por data.</li>
+          <li xml:lang="sl">Popravi izračun naslednjega datuma alarma pri preskoku alarma, ki je vezan zgolj na datum.</li>
           <li>In the first alarm message window after skipping, show the after-skip time in the heading..</li>
+          <li xml:lang="ca">A la primera finestra de missatge d'alarma després d'ometre, mostra l'hora després d'ometre a l'encapçalament.</li>
+          <li xml:lang="pt-BR">Na primeira janela de mensagem de alarme após a omissão, exiba o horário pós-omissão no cabeçalho.</li>
+          <li xml:lang="sl">V oknu prvega alarmnega sporočila po preskoku v naslovu prikaži čas po preskoku.</li>
           <li>Fix sound not playing, and a crash, when using MPV audio.</li>
+          <li xml:lang="ca">Corregeix el so que no es reprodueix, i una fallada, quan s'utilitza l'àudio de MPV.</li>
+          <li xml:lang="pt-BR">Corrige a ausência de som e uma falha ao utilizar o áudio do MPV.</li>
+          <li xml:lang="sl">Popravi nepredvajanje zvoka in sesutje pri uporabi zvoka MPV.</li>
         </ul>
       </description>
     </release>
