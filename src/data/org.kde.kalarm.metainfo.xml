@@ -518,10 +518,40 @@
         <p xml:lang="zh-TW">發佈描述</p>
         <ul>
           <li>Show a message during first run calendar migration and let the user cancel the migration if it hangs.</li>
+          <li xml:lang="ca">Mostra un missatge durant la primera execució de migració del calendari i deixa que l'usuari cancel·li la migració si es penja.</li>
+          <li xml:lang="ka">შეტყობინების ჩვენება კალენდრის მიგრაციის პირველი გაშვებისას და მომხმარებლისთვის ნების დართვა, გააუქმოს მიგრაცია, თუ ის დაეკიდება.</li>
+          <li xml:lang="nl">Toon een bericht tijdens de eerste uitvoering van de agendamigratie en geef de gebruiker de mogelijkheid om de migratie te annuleren als deze vastloopt.</li>
+          <li xml:lang="pt-BR">Mostra uma mensagem durante a migração do calendário na primeira execução e permita que o usuário cancele a migração caso ela trave.</li>
+          <li xml:lang="sl">Med prvim zagonom migracije koledarja prikaži sporočilo in uporabniku omogoči preklic migracije, če ta obtiči.</li>
+          <li xml:lang="uk">Під час першого запуску перенесення календаря буде показано повідомлення і уможливлено скасування перенесення, якщо воно зависне.</li>
           <li>Fix hang: handle alarm times correctly during summer/winter time change when local time is used.</li>
+          <li xml:lang="ca">Corregeix una penjada: gestiona correctament les hores d'alarma durant el canvi d'hora d'estiu/hivern quan s'utilitza l'hora local.</li>
+          <li xml:lang="ka">გასწორდა გაჭედვა: განგაშის დროების სწორად აღქმა ზაფხულის/ზამთრის დროის შეცვლისას, როცა გამოიყენება ლოკალური დრო.</li>
+          <li xml:lang="nl">Vastloper verholpen: alarmtijden worden nu correct verwerkt tijdens de overgang tussen zomer- en wintertijd wanneer lokale tijd wordt gebruikt.</li>
+          <li xml:lang="pt-BR">Correção de travamento: trata corretamente os horários de alarmes durante a transição entre horário de verão e horário de inverno, quando o horário local é utilizado.</li>
+          <li xml:lang="sl">Popravek blokade: ravnaj pravilno s časom alarma med spremembo poletnega/zimskega časa, ko se uporablja lokalni čas.</li>
+          <li xml:lang="uk">Виправлено зависання: коректна обробка часу спрацювання будильника під час переходу на літній/зимовий час, якщо використано місцевий час.</li>
           <li>Fix calculation of the next date of the alarm when skipping a date-only alarm.</li>
+          <li xml:lang="ca">Corregeix el càlcul de la data següent de l'alarma quan s'omet una alarma de només data.</li>
+          <li xml:lang="ka">გასწორდა განგაშის შემდეგი თარიღის გამოცვლა, მხოლოდ, თარიღის მქონე განგაშის გამოტოვებისას.</li>
+          <li xml:lang="nl">Corrigeer de berekening van de volgende alarmdatum wanneer een alarm dat enkel op een datum is gebaseerd, wordt overgeslagen.</li>
+          <li xml:lang="pt-BR">Corrige o cálculo da próxima data do alarme ao pular um alarme definido apenas por data.</li>
+          <li xml:lang="sl">Popravi izračun naslednjega datuma alarma pri preskoku alarma, ki je vezan zgolj na datum.</li>
+          <li xml:lang="uk">Виправлено обчислення наступної дати спрацювання будильника у випадку пропуску будильника, прив'язаного лише до дати.</li>
           <li>In the first alarm message window after skipping, show the after-skip time in the heading..</li>
+          <li xml:lang="ca">A la primera finestra de missatge d'alarma després d'ometre, mostra l'hora després d'ometre a l'encapçalament.</li>
+          <li xml:lang="ka">გამოტოვების შემდეგ პირველ განგაშის ფანჯრის სათაურში ნაჩვენები იქნება გამოტოვების შემდეგი დრო.</li>
+          <li xml:lang="nl">Toon in het eerste alarmberichtvenster dat verschijnt na het overslaan, de tijd na het overslaan in de koptekst.</li>
+          <li xml:lang="pt-BR">Na primeira janela de mensagem de alarme após a omissão, exiba o horário pós-omissão no cabeçalho.</li>
+          <li xml:lang="sl">V oknu prvega alarmnega sporočila po preskoku v naslovu prikaži čas po preskoku.</li>
+          <li xml:lang="uk">У вікні першого повідомлення нагадування, що з’являється після пропуску, буде показано у заголовку час, який минув після пропуску.</li>
           <li>Fix sound not playing, and a crash, when using MPV audio.</li>
+          <li xml:lang="ca">Corregeix el so que no es reprodueix, i una fallada, quan s'utilitza l'àudio de MPV.</li>
+          <li xml:lang="ka">გასწორდა ხმის არდაკვრა და ავარიული დასრულება MPV აუდიოს გამოყენებისას.</li>
+          <li xml:lang="nl">Los een probleem op waarbij geluid niet wordt afgespeeld, evenals een crash bij het gebruik van MPV-audio.</li>
+          <li xml:lang="pt-BR">Corrige a ausência de som e uma falha ao utilizar o áudio do MPV.</li>
+          <li xml:lang="sl">Popravi nepredvajanje zvoka in sesutje pri uporabi zvoka MPV.</li>
+          <li xml:lang="uk">Реалізовано відтворення звуку і усунено аварійне завершення роботи при використанні для відтворення MPV.</li>
         </ul>
       </description>
     </release>
