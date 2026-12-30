@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: kdepim-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:08+0000\n"
-"PO-Revision-Date: 2026-12-07 17:35+0300\n"
+"PO-Revision-Date: 2026-12-30 00:03+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -25,7 +25,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 "(http: //www.transifex.com/projects/p/kdepim-k-tr/language/tr/)\n"
 "X-POOTLE-MTIME: 1413131629.000000\n"
 
@@ -58,7 +58,7 @@ msgstr "E-postalar gönderilmemiş olabilir"
 #, kde-format
 msgctxt "@info"
 msgid "Program error"
-msgstr "Uygulama hatası"
+msgstr "Program hatası"
 
 #: alarmtimewidget.cpp:43
 #, kde-format
@@ -67,7 +67,7 @@ msgid ""
 "Enter the length of time (in hours and minutes) after the current time to "
 "schedule the alarm."
 msgstr ""
-"Alarmın mevcut saatten ne kadar zaman (saat ve dakika olarak) sonraya "
+"Alarmın geçerli saatten ne kadar zaman (saat ve dakika olarak) sonraya "
 "programlanacağını girin."
 
 #: alarmtimewidget.cpp:69
@@ -77,7 +77,7 @@ msgid ""
 "If a recurrence is configured, the start date/time will be adjusted to the "
 "first recurrence on or after the entered date/time."
 msgstr ""
-"Yineleme ayarlanmış ise başlangıç zaman/tarih girilmiş zaman/tarih ten sonra "
+"Yineleme ayarlanmış ise başlangıç zaman/tarih girilmiş zaman/tarihten sonra "
 "ilk yineleme olarak ayarlanacaktır."
 
 #: alarmtimewidget.cpp:72
@@ -85,8 +85,8 @@ msgstr ""
 msgctxt "@info"
 msgid "This uses KAlarm's default time zone, set in the Configuration dialog."
 msgstr ""
-"Bu KAlarm’ın varsayılan zaman bölgesini kullanır, Yapılandırma iletişim "
-"pencerisinden ayarlayın."
+"Bu KAlarm’ın varsayılan zaman dilimini kullanır, Yapılandırma iletişim "
+"penceresinden ayarlayın."
 
 #: alarmtimewidget.cpp:93
 #, kde-format
@@ -185,7 +185,7 @@ msgstr "<para>%1</para><para>%2</para>"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Preset"
-msgstr "Önayar"
+msgstr "Hazır Ayar"
 
 #: alarmtimewidget.cpp:157
 #, kde-format
@@ -219,7 +219,7 @@ msgstr "1 hafta"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select time delay from a list of preset values"
-msgstr "Bir önayarlar değerleri listesinden zaman gecikmesi seç"
+msgstr "Hazır ayarlı değerler listesinden zaman gecikmesi seç"
 
 #: alarmtimewidget.cpp:178
 #, kde-kuit-format
@@ -247,7 +247,7 @@ msgid ""
 "zone set in KAlarm's configuration dialog."
 msgstr ""
 "Bu alarm için KAlarm’ın yapılandırma penceresindeki varsayılan zaman "
-"bölgesinden farklı bir zaman bölgesi seçin."
+"diliminden farklı bir zaman dilimi seçin."
 
 #: alarmtimewidget.cpp:228 prefdlg.cpp:804
 #, kde-format
@@ -338,7 +338,7 @@ msgstr "KAlarm Kendiliğinden Başlat"
 #: autostart/autostart.cpp:50
 #, kde-format
 msgid "KAlarm autostart at login"
-msgstr "Açılışta KAlarm uygulamasını başlat"
+msgstr "Oturum açılışında KAlarm’ı kendiliğinden başlat"
 
 #: autostart/autostart.cpp:52
 #, kde-format
@@ -370,7 +370,7 @@ msgstr "Uygulamaya geçirilecek komut satırı argümanları"
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Birthdays From KAddressBook"
-msgstr "Doğum günlerini KAdresDefteri Uygulamasından İçe Aktar"
+msgstr "KAddressBook’tan Yaş Günleri İçe Aktar"
 
 #: birthdaydlg.cpp:66 editdlg.cpp:246
 #, kde-format
@@ -404,7 +404,7 @@ msgstr "Alarm Metni"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Prefix:"
-msgstr "Önek:"
+msgstr "Ön ek:"
 
 #: birthdaydlg.cpp:91
 #, kde-format
@@ -413,14 +413,14 @@ msgid ""
 "Enter text to appear before the person's name in the alarm message, "
 "including any necessary trailing spaces."
 msgstr ""
-"Gerekli boşluklar dahil, alarm iletisinde kişinin adından önce belirecek "
+"Gerekli boşluklar dâhil, alarm iletisinde kişinin adından önce belirecek "
 "metni girin."
 
 #: birthdaydlg.cpp:95
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Suffix:"
-msgstr "Sonek:"
+msgstr "Son ek:"
 
 #: birthdaydlg.cpp:102
 #, kde-format
@@ -429,14 +429,14 @@ msgid ""
 "Enter text to appear after the person's name in the alarm message, including "
 "any necessary leading spaces."
 msgstr ""
-"Gerekli boşluklar dahil, alarm iletisinde kişinin adından sonra belirecek "
+"Gerekli boşluklar dâhil, alarm iletisinde kişinin adından sonra belirecek "
 "metni girin."
 
 #: birthdaydlg.cpp:106
 #, kde-format
 msgctxt "@title:group"
 msgid "Select Birthdays"
-msgstr "Doğumgünlerini Seç"
+msgstr "Yaş Günlerini Seç"
 
 #: birthdaydlg.cpp:136
 #, kde-kuit-format
@@ -448,9 +448,9 @@ msgid ""
 "dragging the mouse over the list, or by clicking the mouse while pressing "
 "Ctrl or Shift.</para>"
 msgstr ""
-"<para>Alarm ayarlanacak doğum günlerini seçin.<nl/>Bu liste, hakkında zaten "
-"alarm ayarlanmış olanlar haricinde <application>KAddressbook</"
-"application>’ndeki tüm doğum günlerini içerir.</para><para>Fareyi liste "
+"<para>Alarm ayarlanacak yaş günlerini seçin.<nl/>Bu liste, hakkında "
+"hâlihazırda alarm ayarlanmış olanlar dışında <application>KAddressbook</"
+"application>’ndeki tüm yaş günlerini içerir.</para><para>Fareyi liste "
 "üzerinde sürükleyerek veya Kontrol veya Üst Karakter düğmelerini basılı "
 "tutarak fareyle tıklayarak birden fazla yaş günü seçebilirsiniz.</para>"
 
@@ -525,27 +525,27 @@ msgstr "İleti görüntülendiğinde sesle uyar"
 #: commandoptions.cpp:145
 #, kde-format
 msgid "Message background color (name or hex 0xRRGGBB)"
-msgstr "İleti arka plan rengi (renk adı, ya da onaltılı 0xRRGGBB şeklinde)"
+msgstr "İleti arka plan rengi (renk adı veya on altılı 0xRRGGBB biçiminde)"
 
 #: commandoptions.cpp:149
 #, kde-format
 msgid "Message foreground color (name or hex 0xRRGGBB)"
-msgstr "İleti arka plan rengi (renk adı, ya da onaltılı 0xRRGGBB şeklinde)"
+msgstr "İleti ön plan rengi (renk adı veya on altılı 0xRRGGBB biçiminde)"
 
 #: commandoptions.cpp:153
 #, kde-format
 msgid "Cancel alarm with the specified event ID"
-msgstr "İleti belirtilen olay kimliği ile iptal et"
+msgstr "Belirtilen olay kimliğine sahip alarmı iptal et"
 
 #: commandoptions.cpp:157
 #, kde-format
 msgid "Disable the alarm"
-msgstr "Uyarıyı kapat"
+msgstr "Alarmı devre dışı bırak"
 
 #: commandoptions.cpp:160
 #, kde-format
 msgid "Disable monitoring of all alarms"
-msgstr "Bütün alarmların izlemesini kapat"
+msgstr "Tüm alarmların izlenmesini devre dışı bırak"
 
 #: commandoptions.cpp:163
 #, kde-format
@@ -565,8 +565,7 @@ msgstr "Belirtilen alarmı düzenlemek için alarm düzenleme penceresi göster"
 #: commandoptions.cpp:175
 #, kde-format
 msgid "Display the alarm edit dialog to edit a new display alarm"
-msgstr ""
-"Yeni bir görüntüleme alarmını düzenlemek için alarm düzenle penceresini aç"
+msgstr "Yeni bir görüntülü alarmı düzenlemek için alarm düzenle penceresini aç"
 
 #: commandoptions.cpp:178
 #, kde-format
@@ -576,7 +575,7 @@ msgstr "Yeni komut alarmını düzenlemek için alarm düzenleme penceresi göst
 #: commandoptions.cpp:181
 #, kde-format
 msgid "Display the alarm edit dialog to edit a new email alarm"
-msgstr "Yeni e-posta alarmonı düzenlemek için alarm düzenleme penceresi göster"
+msgstr "Yeni e-posta alarmını düzenlemek için alarm düzenleme penceresi göster"
 
 #: commandoptions.cpp:184
 #, kde-format
@@ -601,7 +600,7 @@ msgstr "E-postanın göndericisi olarak kullanılacak kimlik"
 #: commandoptions.cpp:199
 #, kde-format
 msgid "Interval between alarm repetitions"
-msgstr "Uyarı yinelemeleri arasındaki süre"
+msgstr "Alarm yinelemeleri arasındaki süre"
 
 #: commandoptions.cpp:203
 #, kde-format
@@ -611,17 +610,17 @@ msgstr "Alarmı, KOrganizer’da bir olay olarak göster"
 #: commandoptions.cpp:206
 #, kde-format
 msgid "Cancel alarm if more than 'period' late when triggered"
-msgstr "Alarm tetiklendiğinde 'dönemi' kadar gecikmişse iptal et"
+msgstr "Alarm tetiklendiğinde “süre”den daha çok gecikmişse iptal et"
 
 #: commandoptions.cpp:211
 #, kde-format
 msgid "Output list of scheduled alarms to stdout"
-msgstr "Standart çıktıya zamanlanmış alarmlar çıktısı listesi"
+msgstr "Zamanlanmış alarmların listesini stdout’a çıkar"
 
 #: commandoptions.cpp:214
 #, kde-format
 msgid "Repeat alarm at every login"
-msgstr "Her oturum açılışında uyarıyı yinele"
+msgstr "Her oturum açılışında alarmı yinele"
 
 #: commandoptions.cpp:217
 #, kde-format
@@ -641,7 +640,7 @@ msgstr "Alarm iletisini bildirim olarak göster"
 #: commandoptions.cpp:228
 #, kde-format
 msgid "Audio file to play once"
-msgstr "Çalınacak ses dosyası"
+msgstr "Bir kez çalınacak ses dosyası"
 
 #: commandoptions.cpp:232
 #, kde-format
@@ -651,7 +650,7 @@ msgstr "Yinelenerek çalınacak ses dosyası"
 #: commandoptions.cpp:236
 #, kde-format
 msgid "Specify alarm recurrence using iCalendar syntax"
-msgstr "Uyarı yinelemesini iCalendar söz dizimini kullanarak belirt"
+msgstr "Alarm yinelenmesini iCalendar söz dizimini kullanarak belirt"
 
 #: commandoptions.cpp:240
 #, kde-format
@@ -666,13 +665,12 @@ msgstr "İlk alarm yinelemesinden önce veya sonra anımsatıcıyı bir kez gös
 #: commandoptions.cpp:248
 #, kde-format
 msgid "Number of times to repeat alarm (including initial occasion)"
-msgstr ""
-"İlk görüntülenmesinden sonra uyarının kaç kez yineleneceği (ilk kez dahil)"
+msgstr "Alarmın kaç kez yineleneceği (ilk oluş dâhil)"
 
 #: commandoptions.cpp:253
 #, kde-format
 msgid "Speak the message when it is displayed"
-msgstr "Görüntülendiğinde iletiyi konuş"
+msgstr "Görüntülendiğinde iletiyi seslendir"
 
 #: commandoptions.cpp:257
 #, kde-format
@@ -700,7 +698,7 @@ msgstr "Sistem tepsisi simgesini göster"
 #: commandoptions.cpp:274
 #, kde-format
 msgid "Trigger alarm with the specified event ID"
-msgstr "Uyarıyı belirtilen olay ile çalıştır"
+msgstr "Belirtilen olay kimliğine sahip alarmı tetikle"
 
 #: commandoptions.cpp:278
 #, kde-format
@@ -715,7 +713,7 @@ msgstr "Çalınacak dosyanın ses düzeyi"
 #: commandoptions.cpp:293
 #, kde-format
 msgid "Message text to display"
-msgstr "Görüntülenecek ileti dosyası"
+msgstr "Görüntülenecek ileti metni"
 
 #: commandoptions.cpp:457
 #, kde-kuit-format
@@ -728,8 +726,7 @@ msgstr "<icode>%1</icode>: geçersiz e-posta adresi"
 msgctxt "@info:shell"
 msgid "Invalid <icode>%1</icode> parameter for date-only alarm"
 msgstr ""
-"Yalnızca gün için hazırlanan uyarı için geçersiz <icode>%1</icode> "
-"parametresi"
+"Yalnızca tarih içeren alarm için geçersiz <icode>%1</icode> parametresi"
 
 #: commandoptions.cpp:584
 #, kde-kuit-format
@@ -809,16 +806,14 @@ msgstr "Bu dosyayı yazan KAlarm sürümü."
 #, kde-format
 msgctxt "@label"
 msgid "Data storage backend"
-msgstr "Veri depolama arka planda çalışan uygulaması"
+msgstr "Veri depolama arka ucu"
 
 #. i18n: ectx: whatsthis, entry (Backend), group (General)
 #: data/kalarmconfig.kcfg:70
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Data storage backend currently used by KAlarm."
-msgstr ""
-"Veri depolama arka planda çalışan uygulaması şu anda KAlarm tarafından "
-"kullanılıyor."
+msgstr "KAlarm tarafından şu anda kullanılan veri depolama arka ucu."
 
 #. i18n: ectx: label, entry (Backend), group (General)
 #: data/kalarmconfig.kcfg:72
@@ -839,7 +834,7 @@ msgstr "Akonadi"
 #, kde-format
 msgctxt "@option"
 msgid "File Resources"
-msgstr "Dosya Özkaynakları"
+msgstr "Dosya Kaynakları"
 
 #. i18n: ectx: label, entry (UseAkonadiIfAvailable), group (General)
 #: data/kalarmconfig.kcfg:78
@@ -859,7 +854,7 @@ msgid ""
 msgstr ""
 "KAlarm’ın Akonadi eklentisinin etkinleştirilip etkinleştirilmeyeceğini "
 "seçin. Bu eklenti, yaş günü içe aktarımı, bazı e-posta işlevleri, e-posta "
-"adres defteri araması ve ilk çalıştırmada Akonadi özkaynak göçü için "
+"adres defteri araması ve ilk çalıştırmada Akonadi kaynak göçü için "
 "kullanılır."
 
 #. i18n: ectx: label, entry (Base_AudioBackend), group (General)
@@ -905,8 +900,8 @@ msgid ""
 "Select the time zone which KAlarm should use as its default for displaying "
 "and entering dates and times."
 msgstr ""
-"Tarihleri ve zamanları girmesi ve göstermesi için KAlarmın varsayılan olarak "
-"kullabileceği zaman bölgesini seçin."
+"Tarihleri ve zamanları girmesi ve göstermesi için KAlarm’ın varsayılan "
+"olarak kullanacağı zaman dilimini seçin."
 
 #. i18n: ectx: label, entry (Base_HolidayRegion), group (General)
 #: data/kalarmconfig.kcfg:97
@@ -1007,7 +1002,7 @@ msgstr ""
 msgctxt "@label"
 msgid "Auto-hide in system tray if no alarms due within period"
 msgstr ""
-"Periyod içinde zamanı dolmuş alarmlar yoksa sistem tepsisinde otomatik gizle"
+"Süre içinde zamanı gelecek alarm yoksa sistem tepsisinde otomatik gizle"
 
 #. i18n: ectx: whatsthis, entry (Base_AutoHideSystemTray), group (General)
 #: data/kalarmconfig.kcfg:131
@@ -1019,18 +1014,18 @@ msgid ""
 "alarms due within a set period of time, enter the time period in minutes.</"
 "p><p>Enter 0 to always show the system tray icon.</p>"
 msgstr ""
-"<p>Etkin bir alarm yokken, sistem bildirim alanında KAlarm’ın simgesini "
-"otomatik gizlemek için -1 girin.</p><p>Sistem bildirim alanı simgesini "
-"otomatik gizlemek için zamanın bir küme periyodunda vakti geçmiş alarm yoksa "
-"dakika olarak periyodunu girin.</p><p>Sistem bildirim simgesini her zaman "
-"göstermek için 0 girin.</p>"
+"<p>Etkin alarm yokken KAlarm’ın sistem tepsisindeki simgesini otomatik "
+"gizlemek için −1 girin.</p><p>Belirli bir süre içinde zamanı gelecek alarm "
+"yokken sistem tepsisi simgesini otomatik gizlemek için süreyi dakika "
+"türünden girin.</p><p>Sistem tepsisi simgesini her zaman göstermek için 0 "
+"girin.</p>"
 
 #. i18n: ectx: label, entry (NoAutoHideSystemTrayDesktops), group (General)
 #: data/kalarmconfig.kcfg:136
 #, kde-format
 msgctxt "@label"
 msgid "Desktops without auto-hide in system tray"
-msgstr "Sistem tepsisinde otomatik gizleme olmadan masaüstleri"
+msgstr "Sistem tepsisinde otomatik gizleme bulunmayan masaüstleri"
 
 #. i18n: ectx: whatsthis, entry (NoAutoHideSystemTrayDesktops), group (General)
 #: data/kalarmconfig.kcfg:137
@@ -1039,8 +1034,7 @@ msgctxt "@info:whatsthis"
 msgid ""
 "Desktops for which the auto-hide in system tray option is not available."
 msgstr ""
-"Sistem tepsisinde otomatik gizleme ile masaüstleri seçeneği kullanılabilir "
-"değil."
+"Sistem tepsisinde otomatik gizleme seçeneğinin kullanılamadığı masaüstleri."
 
 #. i18n: ectx: label, entry (Base_AutoStart), group (General)
 #: data/kalarmconfig.kcfg:141
@@ -1237,7 +1231,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label"
 msgid "Time-to-alarm prefix in system tray tooltip"
-msgstr "Sistem tepsisinde alarma olan zaman öneki"
+msgstr "Sistem tepsisinde alarma olan zaman ön eki"
 
 #. i18n: ectx: whatsthis, entry (TooltipTimeToPrefix), group (General)
 #: data/kalarmconfig.kcfg:201 prefdlg.cpp:2029
@@ -1370,7 +1364,7 @@ msgid ""
 "Command line to execute command alarms in a terminal window, including "
 "special codes described in the KAlarm handbook."
 msgstr ""
-"Uçbirim penceresinde KAlarm el kitabında belirtilen özel kodlar dahil, komut "
+"Uçbirim penceresinde KAlarm el kitabında belirtilen özel kodlar dâhil, komut "
 "alarmlarını yürütmek için komut satırı."
 
 #. i18n: ectx: label, entry (Base_StartOfDay), group (General)
@@ -1378,14 +1372,15 @@ msgstr ""
 #, kde-format
 msgctxt "@label"
 msgid "Start of day for date-only alarms"
-msgstr "Yalnızca günlük alarmlar için günün başlama saati"
+msgstr "Yalnızca tarih içeren alarmlar için gün başlangıcı"
 
 #. i18n: ectx: whatsthis, entry (Base_StartOfDay), group (General)
 #: data/kalarmconfig.kcfg:235
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "The earliest time of day at which a date-only alarm will be triggered."
-msgstr "Yalnızca günlük bir alarmın tetikleneceği günün en erken saati."
+msgstr ""
+"Yalnızca tarih içeren bir alarmın gün içinde tetikleneceği en erken saat."
 
 #. i18n: ectx: label, entry (Base_WorkDayStart), group (General)
 #: data/kalarmconfig.kcfg:240
@@ -1481,10 +1476,10 @@ msgid ""
 "        <li>>0 number of days to keep.</li></ul></p>\n"
 "      "
 msgstr ""
-"<p>Alarmların süresi geçktikten veya silindikten sonra kaç gün saklanacağını "
+"<p>Alarmların süresi geçtikten veya silindikten sonra kaç gün saklanacağını "
 "belirtin (hiç tetiklenmeden silinen alarmlar hariç):\n"
 "        <ul><li>0 saklama</li>\n"
-"        <li>-1 süresiz sakla</li>\n"
+"        <li>−1 süresiz sakla</li>\n"
 "        <li>>0 saklanacak gün sayısı.</li></ul></p>\n"
 "      "
 
@@ -1510,7 +1505,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label"
 msgid "Number of minutes before alarm to wake from suspend"
-msgstr "Alarmın askıya alma durumundan uyanmasına kadar geçen dakika sayısı"
+msgstr "Alarmdan kaç dakika önce askıdan uyandırılacağı"
 
 #. i18n: ectx: whatsthis, entry (WakeFromSuspendAdvance), group (General)
 #: data/kalarmconfig.kcfg:287
@@ -1521,9 +1516,9 @@ msgid ""
 "suspend. This can be used to ensure that the system is fully restored by the "
 "time the alarm triggers."
 msgstr ""
-"Sistemi askıya almaktan uyandırmak için alarm tetikleme zamanından kaç "
-"dakika önce girin. Bu, alarm tetiklendiğinde sistemin tamamen geri "
-"yüklenmesini sağlamak için kullanılabilir."
+"Sistemin, alarm tetikleme zamanından kaç dakika önce askıdan "
+"uyandırılacağını girin. Bu, alarm tetiklendiğinde sistemin tümüyle geri "
+"yüklenmiş olmasını sağlamak için kullanılabilir."
 
 #. i18n: ectx: label, entry (DefaultDisplayMethod), group (Defaults)
 #: data/kalarmconfig.kcfg:300
@@ -1600,7 +1595,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label"
 msgid "Confirm acknowledgement"
-msgstr "Bildirimi doğrula"
+msgstr "Onaylamayı doğrula"
 
 #. i18n: ectx: whatsthis, entry (DefaultConfirmAck), group (Defaults)
 #: data/kalarmconfig.kcfg:326
@@ -1618,7 +1613,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label"
 msgid "Show in KOrganizer"
-msgstr "K Organizatör içinde Göster"
+msgstr "KOrganizer’da göster"
 
 #. i18n: ectx: whatsthis, entry (DefaultCopyToKOrganizer), group (Defaults)
 #: data/kalarmconfig.kcfg:331
@@ -1647,7 +1642,7 @@ msgstr "Alarm düzenleme penceresinde varsayılan ses türü."
 #, kde-format
 msgctxt "@option"
 msgid "Play File"
-msgstr "Dosya Oynat"
+msgstr "Dosya Çal"
 
 #. i18n: ectx: label, entry (DefaultSoundFile), group (Defaults)
 #: data/kalarmconfig.kcfg:346
@@ -1668,7 +1663,7 @@ msgstr "Alarm düzenleme penceresinde varsayılan ses dosyası yolu."
 #, kde-format
 msgctxt "@label"
 msgid "Sound volume"
-msgstr "Sesi düzeyi"
+msgstr "Ses düzeyi"
 
 #. i18n: ectx: whatsthis, entry (Base_DefaultSoundVolume), group (Defaults)
 #: data/kalarmconfig.kcfg:351
@@ -1739,7 +1734,7 @@ msgstr "Çıktıyı At"
 #, kde-format
 msgctxt "@option"
 msgid "Log To File"
-msgstr "Günlük Dosyasına Kaydet"
+msgstr "Dosyaya Günlükle"
 
 #. i18n: ectx: label, entry (DefaultCmdLogType), group (Defaults)
 #: data/kalarmconfig.kcfg:372
@@ -1786,7 +1781,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label"
 msgid "Recurrence period"
-msgstr "Yineleme dönemi"
+msgstr "Yinelenme dönemi"
 
 #. i18n: ectx: whatsthis, entry (DefaultRecurPeriod), group (Defaults)
 #: data/kalarmconfig.kcfg:387 prefdlg.cpp:1512
@@ -1800,7 +1795,7 @@ msgstr "Alarm düzenleme penceresinde yineleme kuralı için varsayılan ayar."
 #, kde-format
 msgctxt "@option"
 msgid "No recurrence"
-msgstr "Yineleme yok"
+msgstr "Yinelenme yok"
 
 #. i18n: ectx: label, entry (DefaultRecurPeriod), group (Defaults)
 #: data/kalarmconfig.kcfg:390
@@ -1870,7 +1865,7 @@ msgstr "Anımsatma birimleri"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Default reminder time units in the alarm edit dialog."
-msgstr "Alarm düzenleme penceresidne varsayılan anımsatıcı zaman birimleri."
+msgstr "Alarm düzenleme penceresinde varsayılan anımsatıcı zaman birimleri."
 
 #. i18n: ectx: label, entry (DefaultReminderUnits), group (Defaults)
 #: data/kalarmconfig.kcfg:415
@@ -1995,7 +1990,7 @@ msgstr "Her bir alarmı sildiğinizde onay sorulması için işaretleyin."
 #, kde-format
 msgctxt "@label"
 msgid "Notify when remote emails are queued"
-msgstr "Uzaktaki e-postalar kuyruklandığında haber ver"
+msgstr "Uzaktaki e-postalar kuyruğa alındığında bildir"
 
 #. i18n: ectx: whatsthis, entry (Base_EmailQueuedNotify), group (Notification Messages)
 #: data/kalarmconfig.kcfg:457 prefdlg.cpp:1224
@@ -2049,8 +2044,8 @@ msgid ""
 "Select dates to show in the alarm list. Only alarms due on these dates will "
 "be shown."
 msgstr ""
-"Alarm listesinde görüntülenecek tarihleri seçin. Yalnızca bu tarihlerde "
-"süresi dolan alarmlar gösterilecektir."
+"Alarm listesinde gösterilecek tarihleri seçin. Yalnızca zamanı bu tarihlerde "
+"gelen alarmlar gösterilir."
 
 #: datepicker.cpp:56
 #, kde-format
@@ -2104,7 +2099,7 @@ msgstr "Alarmı Ertele"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Defer the alarm until the specified time."
-msgstr "Belirlenen zamana kadar uyarıyı ertele."
+msgstr "Alarmı belirtilen zamana kadar ertele."
 
 #: deferdlg.cpp:55
 #, kde-format
@@ -2175,7 +2170,7 @@ msgstr "Alarmı asla engelleme"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show in KOrganizer"
-msgstr "KOrganizer içinde Göster"
+msgstr "KOrganizer’da göster"
 
 #: editdlg.cpp:184
 #, kde-format
@@ -2304,7 +2299,7 @@ msgstr "Saat"
 #, kde-format
 msgctxt "@option:radio"
 msgid "Default time"
-msgstr "Varsayılan saat:"
+msgstr "Varsayılan saat"
 
 #: editdlg.cpp:310
 #, kde-format
@@ -2342,7 +2337,7 @@ msgstr ""
 #, kde-format
 msgctxt "@option:radio"
 msgid "Date only"
-msgstr "Yalnızca gün"
+msgstr "Yalnızca tarih"
 
 #: editdlg.cpp:335
 #, kde-kuit-format
@@ -2351,8 +2346,8 @@ msgid ""
 "Set the <interface>Any time</interface> option for alarms based on this "
 "template."
 msgstr ""
-"Bu şablonu temel alan alarmlar için <interface>Yalnızca gün</interface> "
-"seçeneğini ayarlayın."
+"Bu şablonu temel alan alarmlar için <interface>Herhangi bir zaman</"
+"interface> seçeneğini ayarlayın."
 
 #: editdlg.cpp:345
 #, kde-format
@@ -2382,7 +2377,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Check to copy the alarm into KOrganizer's calendar"
-msgstr "Alarmı KOrganizer'ün takvimine kopyalamak için işaretleyin"
+msgstr "Alarmı KOrganizer’ın takvimine kopyalamak için işaretleyin"
 
 #: editdlg.cpp:1110
 #, kde-format
@@ -2446,7 +2441,7 @@ msgid ""
 "Reminder period must be less than the recurrence interval, unless <interface>"
 "%1</interface> is checked."
 msgstr ""
-"<interface>%1</interface> denetlenmediği sürece, anımsatma süresi yineleme "
+"<interface>%1</interface> imlenmediği sürece, anımsatma süresi yineleme "
 "aralığından daha kısa olmalıdır."
 
 #: editdlg.cpp:1255
@@ -2466,8 +2461,8 @@ msgid ""
 "For a repetition within the recurrence, its period must be in units of days "
 "or weeks for a date-only alarm"
 msgstr ""
-"Yinelenme içindeki bir yineleme için yalnızca-günlük bir alarm için periyot "
-"birimi gün veya hafta olmalıdır"
+"Yalnızca tarih içeren bir alarmda, yinelenme içindeki yinelemenin süresi gün "
+"veya hafta birimiyle belirtilmelidir"
 
 #: editdlg.cpp:1293
 #, kde-format
@@ -2547,31 +2542,31 @@ msgstr "Bildirim"
 #, kde-format
 msgctxt "@option:check"
 msgid "Confirm acknowledgment"
-msgstr "Kabul etmeyi onayla"
+msgstr "Onaylamayı doğrula"
 
 #: editdlgtypes.cpp:127
 #, kde-format
 msgctxt "@title:window"
 msgid "New Display Alarm Template"
-msgstr "Yeni Alarm Görüntüleme Şablonu"
+msgstr "Yeni Görüntülü Alarm Şablonu"
 
 #: editdlgtypes.cpp:127
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Display Alarm Template"
-msgstr "Alarm Görüntüleme Şablonunu Düzenle"
+msgstr "Görüntülü Alarm Şablonunu Düzenle"
 
 #: editdlgtypes.cpp:128
 #, kde-format
 msgctxt "@title:window"
 msgid "New Display Alarm"
-msgstr "Yeni Görüntü Alarmı"
+msgstr "Yeni Görüntülü Alarm"
 
 #: editdlgtypes.cpp:128
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Display Alarm"
-msgstr "Görüntü Alarmını Düzenle"
+msgstr "Görüntülü Alarmı Düzenle"
 
 #: editdlgtypes.cpp:141
 #, kde-format
@@ -2583,7 +2578,7 @@ msgstr "Görüntüleme türü:"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Text message"
-msgstr "Metin ileti"
+msgstr "Metin iletisi"
 
 #: editdlgtypes.cpp:146
 #, kde-format
@@ -2607,11 +2602,11 @@ msgid ""
 "a text or image file.</item><item><interface>%3</interface>: the alarm will "
 "display the output from a command.</item></list></para>"
 msgstr ""
-"<para>Görüntülenmesi gereken alarmı seçin:<list><item><interface>%1</"
-"interface>: Alarm yazdığınız metin iletisini gösterecek.</"
-"item><item><interface>%2</interface>: Alarm metin veya görsel dosyasının "
-"içeriğini gösterecek.</item><item><interface>%3</interface>: Alarm komut "
-"çıktısını gösterecek.</item></list></para>"
+"<para>Alarmın ne görüntüleyeceğini seçin:<list><item><interface>%1</"
+"interface>: Alarm, yazdığınız metin iletisini görüntüler.</"
+"item><item><interface>%2</interface>: Alarm, bir metin veya görsel "
+"dosyasının içeriğini görüntüler.</item><item><interface>%3</interface>: "
+"Alarm, bir komutun çıktısını görüntüler.</item></list></para>"
 
 #: editdlgtypes.cpp:182
 #, kde-format
@@ -2678,7 +2673,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Check to be prompted for confirmation when you acknowledge the alarm."
-msgstr "Alarm bildirimlerinde onay sorulması için işaretleyin."
+msgstr "Alarmı onayladığınızda doğrulama istenmesi için imleyin."
 
 #: editdlgtypes.cpp:295
 #, kde-format
@@ -2714,7 +2709,7 @@ msgstr "Gösterilecek Metni veya Görsel Dosyasını Seç"
 #, kde-format
 msgctxt "@option:check"
 msgid "Enter a script"
-msgstr "Bir betik girin"
+msgstr "Bir betik gir"
 
 #: editdlgtypes.cpp:807
 #, kde-format
@@ -2804,7 +2799,7 @@ msgstr "Bir günlük kaydı dosyası seçin."
 #, kde-format
 msgctxt "@option:radio"
 msgid "Log to file"
-msgstr "Günlüğün kaydedileceği dosya"
+msgstr "Dosyaya günlükle"
 
 #: editdlgtypes.cpp:896
 #, kde-format
@@ -2843,7 +2838,7 @@ msgid ""
 "<para>No terminal is selected for command alarms.</para><para>Please set it "
 "in the <application>KAlarm</application> Configuration dialog.</para>"
 msgstr ""
-"<para>Komut alarmları için seçili bir uç birim yok.</para><para>Lütfen "
+"<para>Komut alarmları için seçili bir uçbirim yok.</para><para>Lütfen "
 "<application>KAlarm</application> Yapılandırma penceresinden ayarlayın.</"
 "para>"
 
@@ -2863,7 +2858,7 @@ msgstr "E-postayı kendine kopyala"
 #, kde-format
 msgctxt "@title:window"
 msgid "New Email Alarm Template"
-msgstr "Yeni  E-posta Alarmı Şablonu"
+msgstr "Yeni E-posta Alarmı Şablonu"
 
 #: editdlgtypes.cpp:1167
 #, kde-format
@@ -2937,7 +2932,7 @@ msgstr "Adres defterini aç"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select email addresses from your address book."
-msgstr "Adres defteinden e-posta adresleri seç."
+msgstr "Adres defterinden e-posta adresleri seç."
 
 #: editdlgtypes.cpp:1224
 #, kde-format
@@ -3046,7 +3041,7 @@ msgstr "E-posta bu kişiye gönderildi:<nl/>%1<nl/>Bcc: <email>%2</email>"
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Email sent to:<nl/>%1"
-msgstr "E-posta bu kişye gönderildi:<nl/>%1"
+msgstr "E-posta bu kişiye gönderildi:<nl/>%1"
 
 #: editdlgtypes.cpp:1538
 #, kde-format
@@ -3124,7 +3119,7 @@ msgid ""
 "<para>The command cannot set environment variables:</para><para><icode>%1</"
 "icode></para>"
 msgstr ""
-"<para>Komut, çevre değişkenlerini ayarlayamaz:</para><para><icode>%1</"
+"<para>Komut, ortam değişkenlerini ayarlayamaz:</para><para><icode>%1</"
 "icode></para>"
 
 #: editdlgtypes.cpp:1927
@@ -3257,7 +3252,7 @@ msgid ""
 "<para>Beginning of alarm list reached.</para><para>Continue from the end?</"
 "para>"
 msgstr ""
-"<para>Alarm listesinin başına gelindi.</para><para>Sondan sürdürülsün mi?</"
+"<para>Alarm listesinin başına gelindi.</para><para>Sondan sürdürülsün mü?</"
 "para>"
 
 #: fontcolour.cpp:53
@@ -3270,7 +3265,7 @@ msgstr "Ön plan rengi:"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select the alarm message foreground color"
-msgstr "Uyarı iletisi ön plan rengini seç"
+msgstr "Alarm iletisi ön plan rengini seç"
 
 #: fontcolour.cpp:68
 #, kde-format
@@ -3282,7 +3277,7 @@ msgstr "Arka plan rengi:"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select the alarm message background color"
-msgstr "Alarm iletisi arka alan rengini seç"
+msgstr "Alarm iletisi arka plan rengini seç"
 
 #: fontcolour.cpp:83
 #, kde-format
@@ -3296,8 +3291,8 @@ msgctxt "@info:whatsthis"
 msgid ""
 "Check to use the default font current at the time the alarm is displayed."
 msgstr ""
-"Alarm gösterildiği zamanda varsayılan mevcut yazı tipinin kullanımını "
-"denetleyin."
+"Alarm görüntülendiği sırada geçerli olan varsayılan yazı tipini kullanmak "
+"için imleyin."
 
 #: fontcolour.h:26
 #, kde-format
@@ -3321,13 +3316,13 @@ msgstr "Alarm iletisi yazı tipi ve rengini ayarla"
 msgctxt "@info:whatsthis"
 msgid ""
 "Choose the font, and foreground and background color, for the alarm message."
-msgstr "Uyarı iletisinin yazı tipini, ön plan ve arka plan rengini seçin."
+msgstr "Alarm iletisinin yazı tipini, ön plan ve arka plan rengini seçin."
 
 #: fontcolourbutton.cpp:50
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Alarm Font & Color"
-msgstr "Alarm Yazı Tipi ve Rengi"
+msgstr "Alarm Yazı Tipi ve Rengi Seç"
 
 #: functions.cpp:148
 #, kde-format
@@ -3345,7 +3340,7 @@ msgstr "Alarmları Etkinleştir"
 #, kde-format
 msgctxt "@action"
 msgid "Spread Windows"
-msgstr "Pencereleri Ayır"
+msgstr "Pencereleri Dağıt"
 
 #: functions.cpp:949
 #, kde-format
@@ -3477,7 +3472,7 @@ msgstr "Etkinleştir"
 #, kde-format
 msgctxt "@action:button"
 msgid "Keep Disabled"
-msgstr "Devre Dışı Bırak"
+msgstr "Devre Dışı Tut"
 
 #: functions.cpp:2087
 #, kde-format
@@ -3533,8 +3528,8 @@ msgctxt "@info"
 msgid ""
 "Quitting will disable alarms (once any alarm message windows are closed)."
 msgstr ""
-"Uygulamadan çıkmak uyarıları geçersiz kılacak (herhangi bir uyarı penceresi "
-"ilk kapandığında)."
+"Çıkmak, alarmları devre dışı bırakacaktır (açık alarm iletisi pencereleri "
+"kapatıldıktan sonra)."
 
 #: kalarmapp.cpp:838
 #, kde-format
@@ -3996,7 +3991,7 @@ msgstr "Hayır"
 #, kde-format
 msgctxt "@info"
 msgid "Failed to execute command (shell access not authorized)"
-msgstr "Komut yürütülemedi (kabuk erişimine için yetkilendirilmemiş)"
+msgstr "Komut yürütülemedi (kabuk erişimi için yetkilendirilmemiş)"
 
 #: lib/shellprocess.cpp:145
 #, kde-format
@@ -4140,7 +4135,7 @@ msgstr "Askıdan Uyandır…"
 #, kde-format
 msgctxt "@action"
 msgid "Show Archived Alarms"
-msgstr "Arşivlenen Alarmları Göster"
+msgstr "Arşivlenmiş Alarmları Göster"
 
 #: mainwindow.cpp:542
 #, kde-format
@@ -4170,7 +4165,7 @@ msgstr "Alarmlar İçe Aktar…"
 #, kde-format
 msgctxt "@action"
 msgid "Import Birthdays..."
-msgstr "Doğum Günleri İçe Aktar…"
+msgstr "Yaş Günleri İçe Aktar…"
 
 #: mainwindow.cpp:574
 #, kde-format
@@ -4240,7 +4235,7 @@ msgstr "Arşivlenmiş Alarmları Göster"
 #, kde-format
 msgctxt "@info"
 msgid "Import birthdays"
-msgstr "Doğum günlerini içe aktar"
+msgstr "Yaş günleri içe aktar"
 
 #: mainwindow.cpp:1296
 #, kde-format
@@ -4272,7 +4267,7 @@ msgstr "Menü çubuğunu gizle"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Display Alarm"
-msgstr "Alarmı Görüntüle"
+msgstr "Görüntülü Alarm"
 
 #: mainwindow.cpp:1606
 #, kde-format
@@ -4421,14 +4416,14 @@ msgstr[1] "%1 saat"
 msgctxt "@info '%2' is the previous message '1 hour'/'%1 hours'"
 msgid "in %2 1 minute's time"
 msgid_plural "in %2 %1 minutes' time"
-msgstr[0] "%2 iletiyi 1 dakikalık süre içinde"
-msgstr[1] "%2 iletiyi %1 dakikalık süre içinde"
+msgstr[0] "%2 1 dakika içinde"
+msgstr[1] "%2 %1 dakika içinde"
 
 #: messagedisplayhelper.cpp:850
 #, kde-format
 msgctxt "@info"
 msgid "Unable to speak message"
-msgstr "İleti okunamıyor"
+msgstr "İleti seslendirilemiyor"
 
 #: messagedisplayhelper.cpp:850
 #, kde-format
@@ -4497,7 +4492,7 @@ msgstr "Bu alarm için bu hata iletisini yeniden gösterme"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Acknowledge the alarm"
-msgstr "Uyarıyı onayla"
+msgstr "Alarmı onayla"
 
 #: messagewindow.cpp:439 resourceselector.cpp:78 templatedlg.cpp:81
 #, kde-format
@@ -4527,7 +4522,7 @@ msgstr "Ertele…"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Defer the alarm until later"
-msgstr "Belirlenen zamana kadar uyarıyı ertele"
+msgstr "Alarmı daha sonraya ertele"
 
 #: messagewindow.cpp:454
 #, kde-kuit-format
@@ -4580,13 +4575,13 @@ msgstr "<application>KAlarm</application> uygulamasını etkinleştir"
 #, kde-format
 msgctxt "@info"
 msgid "Do you really want to acknowledge this alarm?"
-msgstr "Bu alarmı kabullenmeyi gerçekten istiyor musunuz?"
+msgstr "Bu alarmı onaylamayı gerçekten istiyor musunuz?"
 
 #: messagewindow.cpp:1095
 #, kde-format
 msgctxt "@action:button"
 msgid "Acknowledge Alarm"
-msgstr "Uyarıyı Onayla"
+msgstr "Alarmı Onayla"
 
 #: messagewindow.cpp:1095
 #, kde-format
@@ -4604,13 +4599,13 @@ msgstr "Bu e-posta <application>KMail</application> içerisinde bulunamadı"
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Display Alarm Template"
-msgstr "Alarm Şablonunu Görüntüle"
+msgstr "Görüntülü Alarm Şablonu"
 
 #: newalarmaction.cpp:47
 #, kde-format
 msgctxt "@action"
 msgid "New Display Alarm"
-msgstr "Yeni Görüntü Alarmı"
+msgstr "Yeni Görüntülü Alarm"
 
 #: newalarmaction.cpp:50
 #, kde-format
@@ -4718,7 +4713,7 @@ msgstr "Alarm Varsayılanları"
 #, kde-format
 msgctxt "@title"
 msgid "Default Alarm Edit Settings"
-msgstr "Varsayılan Uyarı Düzenleme Seçenekleri"
+msgstr "Varsayılan Alarm Düzenleme Ayarları"
 
 #: prefdlg.cpp:171
 #, kde-format
@@ -4977,7 +4972,7 @@ msgstr "Bir uçbirim penceresi çağırmak için bir komut belirtilmemiş"
 msgctxt "@info"
 msgid "Command to invoke terminal window not found: <command>%1</command>"
 msgstr ""
-"Uç birim penceresini getirmek için komut bulunamadı: <command>%1</command>"
+"Uçbirim penceresini getirmek için komut bulunamadı: <command>%1</command>"
 
 #: prefdlg.cpp:755
 #, kde-kuit-format
@@ -5047,9 +5042,10 @@ msgid ""
 "alarms set to wake from suspend. This can be used to ensure that the system "
 "is fully restored by the time the alarm triggers."
 msgstr ""
-"Askıya almadan uyandıracak alarmlar için alarm tetikleme süresinden kaç "
-"dakika önce sistemin uyandırılacağını girin. Bu, alarm tetiklendiğinde "
-"sistemin tamamen geri yüklendiğinden emin olmak için kullanılabilir."
+"Askıdan uyandıracak biçimde ayarlanmış alarmlar için sistemin, alarm "
+"tetikleme zamanından kaç dakika önce uyandırılacağını girin. Bu, alarm "
+"tetiklendiğinde sistemin tümüyle geri yüklenmiş olmasını sağlamak için "
+"kullanılabilir."
 
 #: prefdlg.cpp:872
 #, kde-format
@@ -5061,7 +5057,7 @@ msgstr "dakika"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Start of day for date-only alarms:"
-msgstr "Yalnızca günlük alarmlar için günün başlama saati:"
+msgstr "Yalnızca tarih içeren alarmlar için gün başlangıcı:"
 
 #: prefdlg.cpp:893
 #, kde-kuit-format
@@ -5070,8 +5066,8 @@ msgid ""
 "<para>The earliest time of day at which a date-only alarm will be triggered."
 "</para><para>%1</para>"
 msgstr ""
-"<para>Yalnızca günlük bir alarmın tetikleneceği günün en erken saati.</"
-"para><para>%1</para>"
+"<para>Yalnızca tarih içeren bir alarmın gün içinde tetikleneceği en erken "
+"saat.</para><para>%1</para>"
 
 #: prefdlg.cpp:898
 #, kde-format
@@ -5182,7 +5178,7 @@ msgstr "Arşivlenmiş Alarmlar"
 #, kde-format
 msgctxt "@option:check"
 msgid "Keep alarms after expiry"
-msgstr "Alarmları süreleri geçtikten sonra tut"
+msgstr "Süresi dolan alarmları sakla"
 
 #: prefdlg.cpp:1063
 #, kde-format
@@ -5191,14 +5187,14 @@ msgid ""
 "Check to archive alarms after expiry or deletion (except deleted alarms "
 "which were never triggered)."
 msgstr ""
-"Alarmları geçtikten veya sindikten sonra arşivlemek için işaretleyin (hiç "
+"Alarmları geçtikten veya silindikten sonra arşivlemek için işaretleyin (hiç "
 "tetiklenmemiş ve silinmiş alarmlar hariç)."
 
 #: prefdlg.cpp:1069
 #, kde-format
 msgctxt "@option:check"
 msgid "Discard archived alarms after:"
-msgstr "Arşivlenmiş alarmları şundan sonra at:"
+msgstr "Arşivlenmiş alarmları şu kadar sonra at:"
 
 #: prefdlg.cpp:1078
 #, kde-format
@@ -5213,8 +5209,8 @@ msgid ""
 "Uncheck to store archived alarms indefinitely. Check to enter how long "
 "archived alarms should be stored."
 msgstr ""
-"Depolanmış alarmları süresiz olarak işaretle. Arşivlenmiş alarmların ne "
-"kadar süre saklanacağını girmek için işaretleyin."
+"Arşivlenmiş alarmları süresiz depolamak için imini kaldırın. Arşivlenmiş "
+"alarmların ne kadar süre depolanacağını girmek için imleyin."
 
 #: prefdlg.cpp:1085
 #, kde-format
@@ -5302,8 +5298,8 @@ msgid ""
 "if your system is configured to use <application>sendmail</application> or a "
 "sendmail compatible mail transport agent.</item></list></para>"
 msgstr ""
-"<para>%1<list><item><interface>%2</interface>: E-posta, <application>K "
-"Posta</application> ile kendiliğinden gönderilir.</item><item><interface>%3</"
+"<para>%1<list><item><interface>%2</interface>: E-posta, <application>KMail</"
+"application> ile kendiliğinden gönderilir.</item><item><interface>%3</"
 "interface>: E-posta, kendiliğinden gönderilir. Bu seçenek, sisteminiz "
 "<application>sendmail</application> veya sendmail uyumlu bir posta taşıma "
 "aracısı kullanmak için yapılandırılmışsa çalışır.</item></list></para>"
@@ -5346,7 +5342,7 @@ msgstr ""
 #, kde-format
 msgctxt "@option:check"
 msgid "Notify when remote emails are queued"
-msgstr "Uzaktaki e-postalar kuyruğa eklendiğinde bildir"
+msgstr "Uzaktaki e-postalar kuyruğa alındığında bildir"
 
 #: prefdlg.cpp:1230
 #, kde-format
@@ -5405,10 +5401,10 @@ msgid ""
 msgstr ""
 "E-posta alarmı gönderildiğinde sizi gönderici olarak tanımlayarak "
 "<application>KMail</application> uygulamasının e-posta kimliklerini "
-"kullanması için işaretleyin. Var olan e-posta alarmları için <application>K "
-"Posta</application> uygulamasının varsayılan kimliği kullanılacaktır. Yeni "
-"alarmlar için <application>KMail</application> uygulamasının kimliklerinden "
-"birini seçebilirsiniz."
+"kullanması için işaretleyin. Var olan e-posta alarmları için "
+"<application>KMail</application> uygulamasının varsayılan kimliği "
+"kullanılacaktır. Yeni alarmlar için <application>KMail</application> "
+"uygulamasının kimliklerinden birini seçebilirsiniz."
 
 #: prefdlg.cpp:1272
 #, kde-format
@@ -5437,8 +5433,8 @@ msgid ""
 "Check to use the default email address set in <application>KMail</"
 "application>, for blind copying email alarms to yourself."
 msgstr ""
-"E-posta alarmlarını kendinize gizli kopya göndermek için <application>K "
-"Posta</application>’daki e-posta adresini kullanmak için işaretleyin."
+"E-posta alarmlarını kendinize gizli kopya göndermek için <application>KMail</"
+"application>’daki e-posta adresini kullanmak için işaretleyin."
 
 #: prefdlg.cpp:1396
 #, kde-format
@@ -5459,7 +5455,7 @@ msgid ""
 "<para>No default email address is currently set in <application>KMail</"
 "application>.</para><para>%1</para><para>%2</para>"
 msgstr ""
-"<para>Şu anda <application>KMail</application>uygulamasında ayarlı bir "
+"<para>Şu anda <application>KMail</application> uygulamasında ayarlı bir "
 "varsayılan e-posta adresi yok.</para><para>%1</para><para>%2</para>"
 
 #: prefdlg.cpp:1414
@@ -5548,7 +5544,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:group"
 msgid "Display Alarms"
-msgstr "Alarmları Görüntüle"
+msgstr "Görüntülü Alarmlar"
 
 #: prefdlg.cpp:1569
 #, kde-format
@@ -5741,8 +5737,7 @@ msgstr ""
 #, kde-format
 msgctxt "@option:radio"
 msgid "Automatically hide if no alarm due within time period:"
-msgstr ""
-"Zaman periyodu içerisinde süresi dolmuş alarm yoksa kendiliğinden gizle:"
+msgstr "Şu süre içinde zamanı gelecek alarm yoksa kendiliğinden gizle:"
 
 #: prefdlg.cpp:1979
 #, kde-format
@@ -5799,7 +5794,7 @@ msgstr "Alarma kalan zamanı göster"
 #, kde-format
 msgctxt "@title:group"
 msgid "Alarm List"
-msgstr "Uyarı Listesi"
+msgstr "Alarm Listesi"
 
 #: prefdlg.cpp:2045
 #, kde-format
@@ -5829,23 +5824,24 @@ msgid ""
 "message windows in the center of the screen, but disable buttons for a short "
 "time after the window is displayed.</item></list></para>"
 msgstr ""
-"<para>Yanlışlıkla kabul olan alarmın şansını nasıl azaltacağınızı seçin:"
-"<list><item>Geçerli fare imlecini mümkün olduğunca alarm penceresinden "
-"uzakta bir konumda seçin veya</item>Pencere ekranın ortasında olsun; ancak "
-"göründükten kısa bir süre sonra düğmeler devre dışı olsun.<item></item></"
+"<para>Alarm iletilerinin yanlışlıkla onaylanma olasılığının nasıl "
+"azaltılacağını seçin:<list><item>Alarm iletisi pencerelerini geçerli fare "
+"imleci konumundan olabildiğince uzağa konumlandırın veya</item><item>Alarm "
+"iletisi pencerelerini ekranın ortasına konumlandırın; ancak pencere "
+"görüntülendikten sonra düğmeleri kısa bir süre devre dışı bırakın.</item></"
 "list></para>"
 
 #: prefdlg.cpp:2086
 #, kde-format
 msgctxt "@option:radio"
 msgid "Position windows far from mouse cursor"
-msgstr "Pencereyi fare imlecinden uzakta konumlandır"
+msgstr "Pencereleri fare imlecinden uzağa konumlandır"
 
 #: prefdlg.cpp:2090
 #, kde-format
 msgctxt "@option:radio"
 msgid "Center windows, delay activating window buttons"
-msgstr "Pencereyi ortala, pencere düğmelerini etkinleştirmeyi geciktir"
+msgstr "Pencereleri ortala, pencere düğmelerinin etkinleşmesini geciktir"
 
 #: prefdlg.cpp:2099
 #, kde-format
@@ -5985,7 +5981,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:group"
 msgid "Recurrence End"
-msgstr "Yineleme Sonu"
+msgstr "Yinelenme Sonu"
 
 #: recurrenceedit.cpp:200
 #, kde-format
@@ -6003,7 +5999,7 @@ msgstr "Alarmı sınırsız olarak yinele"
 #, kde-format
 msgctxt "@option:radio"
 msgid "End after:"
-msgstr "Sonra bitir:"
+msgstr "Şu kadar sonra bitir:"
 
 #: recurrenceedit.cpp:212
 #, kde-format
@@ -6021,13 +6017,13 @@ msgstr "Alarmın toplam kaç kere çalıştırılacağını girin"
 #, kde-format
 msgctxt "@label"
 msgid "occurrence(s)"
-msgstr "oluş(lar)"
+msgstr "kez"
 
 #: recurrenceedit.cpp:233
 #, kde-format
 msgctxt "@option:radio"
 msgid "End by:"
-msgstr "Bitiş:"
+msgstr "Bitiş tarihi:"
 
 #: recurrenceedit.cpp:236
 #, kde-kuit-format
@@ -6037,15 +6033,15 @@ msgid ""
 "applies to the main recurrence only. It does not limit any sub-repetition "
 "which will occur regardless after the last main recurrence.</note></para>"
 msgstr ""
-"<para>Belirtilen tarih/zaman için alarmı yineleyin.</para><para><note>Bu "
-"yalnızca ana yineleme içindir. Bu son ana yineleme sonrası herhangi bir alt "
-"yinelemeler için değildir.</note></para>"
+"<para>Alarmı belirtilen tarihe/saate kadar yinele.</para><para><note>Bu, "
+"yalnızca ana yinelenme için geçerlidir. Son ana yinelenmeden sonra her "
+"durumda gerçekleşecek olan alt yinelemeleri sınırlamaz.</note></para>"
 
 #: recurrenceedit.cpp:241
 #, kde-format
 msgctxt "@info"
 msgid "This uses the same time zone as the start time."
-msgstr "Bu, başlama zamanında olduğu gibi aynı  zaman bölgesini kullanır."
+msgstr "Bu, başlama zamanında olduğu gibi aynı zaman dilimini kullanır."
 
 #: recurrenceedit.cpp:243
 #, kde-kuit-format
@@ -6443,7 +6439,7 @@ msgstr "Ay seçilmedi"
 #, kde-format
 msgctxt "@option:check"
 msgid "Reminder for first recurrence only"
-msgstr "Yalnızca ilk yineleme için anımsatıcı"
+msgstr "Yalnızca ilk yinelenme için anımsatıcı"
 
 #: reminder.cpp:31
 #, kde-format
@@ -6473,7 +6469,7 @@ msgstr "Anımsatıcıyı yalnızca alarmın ilk programlandığında göster"
 #, kde-format
 msgctxt "@title:window"
 msgid "Alarm Sub-Repetition"
-msgstr "Alarm Alt Yinelenmesi"
+msgstr "Alarm Alt Yinelemesi"
 
 #: repetitionbutton.cpp:139
 #, kde-format
@@ -6501,7 +6497,7 @@ msgstr "Alarm yinelemeleri arasındaki süreyi girin"
 #, kde-format
 msgctxt "@option:radio"
 msgid "Number of repetitions:"
-msgstr "Yinelenme sayısı:"
+msgstr "Yineleme sayısı:"
 
 #: repetitionbutton.cpp:158
 #, kde-format
@@ -6524,7 +6520,7 @@ msgstr "İlk ortaya çıktıktan sonra alarmın tetikleneceği sayıyı girin"
 #, kde-format
 msgctxt "@option:radio"
 msgid "Duration:"
-msgstr "Süre: "
+msgstr "Süre:"
 
 #: repetitionbutton.cpp:174
 #, kde-format
@@ -6661,7 +6657,7 @@ msgstr " - Akonadi’nin başlaması bekleniyor…"
 #: resources/fileresourcedatamodel.cpp:415
 #, kde-format
 msgid " – Finding KAlarm Akonadi resources."
-msgstr " - KAlarm Akonadi özkaynakları bulunuyor…"
+msgstr " - KAlarm Akonadi kaynakları bulunuyor…"
 
 #: resources/fileresourcedatamodel.cpp:418
 #, kde-format
@@ -6694,13 +6690,13 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Directory Resource"
-msgstr "Dizin Özkaynağı İçe Aktar"
+msgstr "Dizin Kaynağı İçe Aktar"
 
 #: resources/migration/dirresourceimportdialog.cpp:39
 #, kde-format
 msgctxt "@title:tab"
 msgid "Import Calendar Directory Resource"
-msgstr "Takvim Dizin Özkaynağı İçe Aktar"
+msgstr "Takvim Dizin Kaynağı İçe Aktar"
 
 #: resources/migration/dirresourceimportdialog.cpp:46
 #, kde-format
@@ -6794,9 +6790,9 @@ msgid ""
 "using the contents of the directory resource below, you must import it into "
 "a KAlarm calendar file resource."
 msgstr ""
-"KAlarm, artık takvim dizin özkaynaklarını desteklemiyor. Aşağıdaki dizin "
-"özkaynaklarını kullanmayı sürdürmek için onu bir KAlarm takvim dosyası "
-"özkaynağı içine içe aktarmalısınız."
+"KAlarm, artık takvim dizin kaynaklarını desteklemiyor. Aşağıdaki dizin "
+"kaynaklarını kullanmayı sürdürmek için onu bir KAlarm takvim dosyası kaynağı "
+"içine içe aktarmalısınız."
 
 #. i18n: ectx: property (text), widget (QLabel, warning2)
 #: resources/migration/dirresourceimportdialog_intro.ui:26
@@ -6807,9 +6803,9 @@ msgid ""
 "using the contents of the directory resource below, you must import each of "
 "its alarm types into separate KAlarm calendar file resources."
 msgstr ""
-"KAlarm, artık takvim dizin özkaynaklarını desteklemiyor. Aşağıdaki dizin "
-"özkaynaklarını kullanmayı sürdürmek için onun her bir alarm türünü ayrı K "
-"Alarm takvim dosya özkaynaklarını içe aktarmalısınız."
+"KAlarm, artık takvim dizin kaynaklarını desteklemiyor. Aşağıdaki dizin "
+"kaynaklarını kullanmayı sürdürmek için onun her bir alarm türünü ayrı K "
+"Alarm takvim dosya kaynaklarını içe aktarmalısınız."
 
 #. i18n: ectx: property (text), widget (QLabel, label1)
 #. i18n: ectx: property (text), widget (QLabel, nameLabel)
@@ -6832,7 +6828,7 @@ msgstr "Takvim dizini:"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Alarm types:"
-msgstr "Alarm türü:"
+msgstr "Alarm türleri:"
 
 #. i18n: ectx: property (text), widget (QLabel, note)
 #: resources/migration/dirresourceimportdialog_intro.ui:78
@@ -6843,7 +6839,7 @@ msgid ""
 "using the Import Alarms menu option to import the calendar files contained "
 "within it."
 msgstr ""
-"Eğer sizin için daha uygunsa bu takvim dizin özkaynağını, içindeki takvim "
+"Eğer sizin için daha uygunsa bu takvim dizin kaynağını, içindeki takvim "
 "dosyalarını içe aktarmak için Alarmları İçe Aktar menü seçeneği ile daha "
 "sonra içe aktarabilirsiniz."
 
@@ -6852,7 +6848,7 @@ msgstr ""
 #, kde-format
 msgctxt "@option:radio"
 msgid "Import into existing calendar file resource"
-msgstr "Var olan takvim dosya özkaynağına içe aktar"
+msgstr "Var olan takvim dosya kaynağına içe aktar"
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, mergeResource)
 #: resources/migration/dirresourceimportdialog_type.ui:26
@@ -6860,14 +6856,14 @@ msgstr "Var olan takvim dosya özkaynağına içe aktar"
 msgctxt "@info:whatsthis"
 msgid "Select the resource to import the directory resource's alarms into."
 msgstr ""
-"Dizin özkaynaklarının alarmlarının içine içe aktarmak için özkaynağı seçin."
+"Dizin kaynaklarının alarmlarının içine içe aktarmak için kaynağı seçin."
 
 #. i18n: ectx: property (text), widget (QRadioButton, newRadio)
 #: resources/migration/dirresourceimportdialog_type.ui:49
 #, kde-format
 msgctxt "@option:radio"
 msgid "Import into new calendar file resource"
-msgstr "Yeni takvim dosyası özkaynağına içe aktar"
+msgstr "Yeni takvim dosyası kaynağına içe aktar"
 
 #. i18n: ectx: property (text), widget (QLabel, pathLabel)
 #: resources/migration/dirresourceimportdialog_type.ui:64
@@ -6884,7 +6880,7 @@ msgctxt "@info:tooltip"
 msgid ""
 "Select the file to contain this resource. The file must not already exist."
 msgstr ""
-"Bu özkaynağı içermek için dosyayı seçin. Dosya daha önceden var olmamalıdır."
+"Bu kaynağı içermek için dosyayı seçin. Dosya daha önceden var olmamalıdır."
 
 #. i18n: ectx: property (whatsThis), widget (KUrlRequester, pathRequester)
 #: resources/migration/dirresourceimportdialog_type.ui:79
@@ -6896,7 +6892,7 @@ msgid ""
 "Note that if the URL of a remote file is specified, monitoring for file "
 "changes will not work."
 msgstr ""
-"Bu özkaynağı içermek için dosyayı seçin.\n"
+"Bu kaynağı içermek için dosyayı seçin.\n"
 "Dosya daha önceden var olmamalıdır.\n"
 "Eğer uzak konumdaki bir dosya URL’si belirtilirse dosya değişikliklerini "
 "izleme çalışmayacaktır."
@@ -6906,14 +6902,14 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enter the name used to identify this resource in displays."
-msgstr "Görüntülerken bu özkaynağı tanımlamak için kullanılan adı girin."
+msgstr "Görüntülerken bu kaynağı tanımlamak için kullanılan adı girin."
 
 #. i18n: ectx: property (whatsThis), widget (KLineEdit, nameText)
 #: resources/migration/dirresourceimportdialog_type.ui:112
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Enter the name used to identify this resource in displays."
-msgstr "Görüntülerken bu özkaynağı tanımlamak için kullanılan adı girin."
+msgstr "Görüntülerken bu kaynağı tanımlamak için kullanılan adı girin."
 
 #. i18n: ectx: property (text), widget (QRadioButton, noRadio)
 #: resources/migration/dirresourceimportdialog_type.ui:137
@@ -7008,7 +7004,7 @@ msgstr "Saat"
 #, kde-format
 msgctxt "@title:column"
 msgid "Time To"
-msgstr "Zaman"
+msgstr "Kalan Süre"
 
 #: resources/resourcedatamodelbase.cpp:123
 #, kde-format
@@ -7175,7 +7171,7 @@ msgstr "%1d %2:%3"
 #, kde-format
 msgctxt "@info"
 msgid "You cannot disable your default active alarm calendar."
-msgstr "Varsayılan etkin alarm takvimini kapatamazsın."
+msgstr "Varsayılan etkin alarm takvimini kapatamazsınız."
 
 #: resources/resourcemodel.cpp:339
 #, kde-format
@@ -7185,7 +7181,7 @@ msgid ""
 "are configured to be kept."
 msgstr ""
 "Zamanı geçmiş alarmlar korunmak için yapılandırılırken varsayılan "
-"arşivlenmiş alarm takvimini kapatamazsın."
+"arşivlenmiş alarm takvimini kapatamazsınız."
 
 #: resources/resourcemodel.cpp:343
 #, kde-format
@@ -7222,7 +7218,7 @@ msgstr[1] ""
 #, kde-format
 msgctxt "@info A prompt for user to enter what to search for"
 msgid "Search"
-msgstr "Arama"
+msgstr "Ara"
 
 #: resources/resourcetype.cpp:359
 #, kde-format
@@ -7463,7 +7459,7 @@ msgstr "Alarm Şablonları"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Choose which type of data to show alarm calendars for"
-msgstr "Alarm takvimleri için gösterilecek veri tipini seçin"
+msgstr "Alarm takvimleri için gösterilecek veri türünü seçin"
 
 #: resourceselector.cpp:69
 #, kde-format
@@ -7528,7 +7524,7 @@ msgstr "Yeni bir alarm şablonu takvimi ekle"
 #, kde-format
 msgctxt "@info"
 msgid "You cannot remove your default active alarm calendar."
-msgstr "Varsayılan etkin alarm takvimini kaldıramazsın."
+msgstr "Varsayılan etkin alarm takvimini kaldıramazsınız."
 
 #: resourceselector.cpp:239
 #, kde-format
@@ -7538,7 +7534,7 @@ msgid ""
 "are configured to be kept."
 msgstr ""
 "Zamanı geçmiş alarmlar korunmak için yapılandırılmışken varsayılan "
-"arşivlenmiş alarm takvimini kaldıramazsın."
+"arşivlenmiş alarm takvimini kaldıramazsınız."
 
 #: resourceselector.cpp:254
 #, kde-format
@@ -7645,7 +7641,7 @@ msgstr "Etkin Alarmlar için Varsayılan Olarak Kullan"
 #, kde-format
 msgctxt "@action"
 msgid "Use as Default for Archived Alarms"
-msgstr "Arşivlenen Alarmlar için Varsayılan Olarak Kullan"
+msgstr "Arşivlenmiş Alarmlar için Varsayılan Olarak Kullan"
 
 #: resourceselector.cpp:375
 #, kde-format
@@ -7681,7 +7677,7 @@ msgstr ", "
 #, kde-format
 msgctxt "@info"
 msgid "Read-write"
-msgstr "Oku–yaz"
+msgstr "Okunur–yazılır"
 
 #: resourceselector.cpp:514
 #, kde-format
@@ -7746,7 +7742,7 @@ msgstr "Yinele"
 #, kde-format
 msgctxt "@option:check"
 msgid "Set volume"
-msgstr "Sesi düzeyini ayarla"
+msgstr "Ses düzeyini ayarla"
 
 #: sounddlg.cpp:54
 #, kde-format
@@ -7827,26 +7823,30 @@ msgstr "Ses dosyasının çalınacağı ses düzeyini seçin."
 #, kde-format
 msgctxt "@option:check"
 msgid "Fade"
-msgstr "Azalt"
+msgstr "Kademeli değiştir"
 
 #: sounddlg.cpp:258
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select to fade the volume when the sound file first starts to play."
-msgstr "Ses dosyası ilk çalmaya başladığında sesi azaltmak için seçin."
+msgstr ""
+"Ses dosyası çalmaya ilk başladığında ses düzeyini kademeli olarak "
+"değiştirmek için seçin."
 
 #: sounddlg.cpp:266
 #, kde-format
 msgctxt "@label:spinbox Time period over which to fade the sound"
 msgid "Fade time:"
-msgstr "Kaybolma süresi:"
+msgstr "Kademeli değişim süresi:"
 
 #: sounddlg.cpp:275
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Enter how many seconds to fade the sound before reaching the set volume."
-msgstr "Ayarlanan yüksekliğe ulaşmadan önce sesin kaç saniye solacağını girin."
+msgstr ""
+"Ayarlanan ses düzeyine ulaşmadan önce sesin kaç saniye boyunca kademeli "
+"olarak değiştirileceğini girin."
 
 #: sounddlg.cpp:282
 #, kde-format
@@ -7876,7 +7876,7 @@ msgstr "Hiçbiri"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Beep"
-msgstr "Zil"
+msgstr "Bip"
 
 #: soundpicker.cpp:45
 #, kde-format
@@ -7951,7 +7951,7 @@ msgstr "Özel Eylemler…"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set commands to execute"
-msgstr "Yürütelecek komutları girin"
+msgstr "Yürütülecek komutları girin"
 
 #: specialactions.cpp:40
 #, kde-format
@@ -8109,7 +8109,7 @@ msgstr "Kopyala"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new alarm template based on the selected template"
-msgstr "Seçili alarm şablonununu temel alan yeni bir alarm şablonu oluştur"
+msgstr "Seçili alarm şablonunu temel alan yeni bir alarm şablonu oluştur"
 
 #: templatedlg.cpp:90
 #, kde-format
@@ -8117,7 +8117,7 @@ msgctxt "@info:whatsthis"
 msgid ""
 "Create a new alarm template based on a copy of the currently highlighted "
 "template"
-msgstr "Vurgulanan alarm şablonununu temel alan yeni bir alarm şablonu oluştur"
+msgstr "Vurgulanan alarm şablonunu temel alan yeni bir alarm şablonu oluştur"
 
 #: templatedlg.cpp:95
 #, kde-format
@@ -8216,7 +8216,7 @@ msgstr "Alarm şablonu yeniden oluşturulamıyor"
 #, kde-format
 msgctxt "@info"
 msgid "Cannot reactivate archived alarm"
-msgstr "Arşvlenmiş alarm yeniden etkinleştirilemiyor"
+msgstr "Arşivlenmiş alarm yeniden etkinleştirilemiyor"
 
 #: undo.cpp:409
 #, kde-format
@@ -8318,7 +8318,7 @@ msgstr "Askıdan Uyandır"
 #, kde-format
 msgctxt "@info"
 msgid "Cannot schedule wakeup time for a date-only alarm"
-msgstr "Günlük bir alarm için uyandırma zamanı planlanamaz"
+msgstr "Yalnızca tarih içeren bir alarm için uyandırma zamanı planlanamaz"
 
 #: wakedlg.cpp:151
 #, kde-kuit-format
@@ -8387,7 +8387,7 @@ msgstr ""
 #: wakedlg.ui:61
 #, kde-format
 msgid "Use highlighted alarm"
-msgstr "Vurgulanmış alarm kullan"
+msgstr "Vurgulanan alarmı kullan"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, cancelWakeButton)
 #: wakedlg.ui:74
@@ -8422,15 +8422,15 @@ msgid ""
 "suspend. This can be used to ensure that the system is fully restored by the "
 "time the alarm triggers."
 msgstr ""
-"Sistemin alarm tetikleme zamanından kaç dakika önce Askıdan Uyandır "
-"yapılacağını girin. Bu, alarm tetiklendiğinde sistemin tümüyle geri "
-"yüklendiğinden emin olmak için kullanılabilir."
+"Sistemin, alarm tetikleme zamanından kaç dakika önce askıdan "
+"uyandırılacağını girin. Bu, alarm tetiklendiğinde sistemin tümüyle geri "
+"yüklenmiş olmasını sağlamak için kullanılabilir."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: wakedlg.ui:123
 #, kde-format
 msgid "Number of minutes before alarm to wake from suspend"
-msgstr "Sistemin alarm için kaç dakika önce Askıdan Uyandır yapılacağı"
+msgstr "Alarmdan kaç dakika önce askıdan uyandırılacağı"
 
 #~ msgctxt "@label Unique identifier"
 #~ msgid "UID"

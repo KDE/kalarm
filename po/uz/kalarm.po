@@ -143,7 +143,7 @@ msgstr ""
 #, kde-format
 msgctxt "@option:radio Defer for time interval"
 msgid "Defer for:"
-msgstr "Şungaça keyinga qoldiriş:"
+msgstr "Keyinga qoldiriş muddati:"
 
 #: alarmtimewidget.cpp:138 editdlg.cpp:342
 #, kde-format
@@ -2062,7 +2062,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:group"
 msgid "Alarm Date Selector"
-msgstr "Budilnik sanasini tanlağiç"
+msgstr "Budilnik sanasini tanlagiç"
 
 #: datepicker.cpp:88
 #, kde-format
@@ -4789,8 +4789,8 @@ msgid ""
 "Start KAlarm automatically at login. This option must be checked to enable "
 "normal functioning of KAlarm."
 msgstr ""
-"Tizimga kirişda KAlarm ni avtomatik işga tuşiriş. KAlarm ning normal "
-"işlaşini taʼminlaş uçun uşbu parametr belgilangan bölişi kerak."
+"Tizimga kirişda KAlarmni avtomatik işga tuşiriş. KAlarmning normal işlaşini "
+"taʼminlaş uçun uşbu parametr belgilangan bölişi kerak."
 
 #: prefdlg.cpp:465
 #, kde-format
@@ -4805,7 +4805,7 @@ msgid ""
 "Only run KAlarm manually, never automatically. KAlarm will only function "
 "when you manually start it."
 msgstr ""
-"KAlarm ni faqat qölda işga tuşiriş, heç qaçon avtomatik emas. KAlarm faqat "
+"KAlarmni faqat qölda işga tuşiriş, heç qaçon avtomatik emas. KAlarm faqat "
 "uni qölda işga tuşirganingizda işlaydi."
 
 #: prefdlg.cpp:471
@@ -4821,8 +4821,8 @@ msgid ""
 "Stop using KAlarm. If you later run it again, it will then resume normal "
 "functioning."
 msgstr ""
-"KAlarm dan foydalanişni töxtatiş. Agar keyinroq uni qayta işga tuşirsangiz, "
-"u normal işlaşini tiklaydi."
+"KAlarmdan foydalanişni töxtatiş. Agar keyinroq uni qayta işga tuşirsangiz, u "
+"normal işlaşini tiklaydi."
 
 #: prefdlg.cpp:477
 #, kde-format
@@ -4952,7 +4952,7 @@ msgstr ""
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable Akonadi"
-msgstr "Akonadi ni yoqiş"
+msgstr "Akonadini yoqiş"
 
 #: prefdlg.cpp:601
 #, kde-format
@@ -4962,8 +4962,8 @@ msgid ""
 "some email functions, and email address book lookup."
 msgstr ""
 "Tuğilgan kunlarni import qiliş, baʼzi e-poçta funksiyalari va e-poçta "
-"manzillar daftaridan qidiriş kabi imkoniyatlarni taqdim etiş uçun Akonadi "
-"dan foydalanişni yoqiş."
+"manzillar daftaridan qidiriş kabi imkoniyatlarni taqdim etiş uçun Akonadidan "
+"foydalanişni yoqiş."
 
 #: prefdlg.cpp:603
 #, kde-format
@@ -4973,8 +4973,8 @@ msgid ""
 "some email functions, and email address book lookup."
 msgstr ""
 "Tuğilgan kunlarni import qiliş, baʼzi e-poçta funksiyalari va e-poçta "
-"manzillar daftaridan qidiriş kabi imkoniyatlarni taqdim etiş uçun Akonadi "
-"dan foydalanişni yoqiş."
+"manzillar daftaridan qidiriş kabi imkoniyatlarni taqdim etiş uçun Akonadidan "
+"foydalanişni yoqiş."
 
 #: prefdlg.cpp:676
 #, kde-kuit-format
@@ -5147,8 +5147,8 @@ msgid ""
 "<para>Enter the event duration in hours and minutes, for alarms which are "
 "copied to KOrganizer.</para><para>%1</para>"
 msgstr ""
-"<para>KOrganizer ga nusxalanadigan budilniklar uçun tadbir davomiyligini "
-"soat va daqiqalarda kiriting.</para><para>%1</para>"
+"<para>KOrganizerga nusxalanadigan budilniklar uçun tadbir davomiyligini soat "
+"va daqiqalarda kiriting.</para><para>%1</para>"
 
 #: prefdlg.cpp:1038
 #, kde-format
@@ -5325,7 +5325,7 @@ msgstr ""
 "<para>%1<list><item><interface>%2</interface>: E-poçta <application>KMail</"
 "application> orqali avtomatik yuboriladi.</item><item><interface>%3</"
 "interface>: E-poçta avtomatik yuboriladi. Uşbu parametr faqat tizimingiz "
-"<application>sendmail</application> yoki sendmail ga mos poçta transport "
+"<application>sendmail</application> yoki sendmailga mos poçta transport "
 "agentidan foydalanişga moslangan bölsa işlaydi.</item></list></para>"
 
 #: prefdlg.cpp:1201
@@ -5339,7 +5339,7 @@ msgid ""
 msgstr ""
 "<para>%1<list><item><interface>%2</interface>: E-poçta avtomatik yuboriladi. "
 "Uşbu parametr faqat tizimingiz <application>sendmail</application> yoki "
-"sendmail ga mos poçta transport agentidan foydalanişga moslangan bölsa "
+"sendmailga mos poçta transport agentidan foydalanişga moslangan bölsa "
 "işlaydi.</item></list></para>"
 
 #: prefdlg.cpp:1212
@@ -5466,7 +5466,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info"
 msgid "No valid 'Bcc' email address is specified."
-msgstr "Heç qanday töğri 'Yaşirin nusxa (Bcc)' e-poçta manzili körsatilmagan."
+msgstr "Heç qanday töğri “Yaşirin nusxa (Bcc)” e-poçta manzili körsatilmagan."
 
 #: prefdlg.cpp:1403
 #, kde-format
@@ -5960,7 +5960,7 @@ msgid ""
 "then.</para><para>Note that it will also be triggered any time "
 "<application>KAlarm</application> is restarted.</para>"
 msgstr ""
-"<para>Budilnikni belgilangan sana/vaqtda va ungaca har safar tizimga kirişda "
+"<para>Budilnikni belgilangan sana/vaqtda va ungaça har safar tizimga kirişda "
 "işga tuşiriş.</para><para>Eʼtibor bering, u <application>KAlarm</"
 "application> qayta işga tuşirilgan istalgan vaqtda ham işga tuşadi.</para>"
 
