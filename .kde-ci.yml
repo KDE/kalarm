@@ -42,3 +42,4 @@ Dependencies:
 Options:
  require-passing-tests-on: ['@all']
  cppcheck-arguments: '--enable=warning,style,performance --inline-suppr'
+ enable-ubsan: true
