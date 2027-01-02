@@ -527,6 +527,7 @@
           <li xml:lang="lv">Pirmajā palaišanas reizē kalendāru migrēšanas laikā rādīt ziņojumu un ļaut lietotājam atcelt migrēšanu, ja tā uzkaras.</li>
           <li xml:lang="nl">Toon een bericht tijdens de eerste uitvoering van de agendamigratie en geef de gebruiker de mogelijkheid om de migratie te annuleren als deze vastloopt.</li>
           <li xml:lang="pt-BR">Mostra uma mensagem durante a migração do calendário na primeira execução e permita que o usuário cancele a migração caso ela trave.</li>
+          <li xml:lang="ru">При переносе календарей во время первого запуска показывается сообщение, а зависший перенос можно отменить;</li>
           <li xml:lang="sl">Med prvim zagonom migracije koledarja prikaži sporočilo in uporabniku omogoči preklic migracije, če ta obtiči.</li>
           <li xml:lang="tr">İlk çalıştırmadaki takvim aktarımı sırasında bir ileti gösterilir ve takılırsa kullanıcının aktarımı iptal etmesine izin verilir.</li>
           <li xml:lang="uk">Під час першого запуску перенесення календаря буде показано повідомлення і уможливлено скасування перенесення, якщо воно зависне.</li>
@@ -541,6 +542,7 @@
           <li xml:lang="lv">Novērsta uzkāršanās: pareizi apstrādāt signālu laikus, pārejot starp vasaras un ziemas laiku, ja izmanto vietējo laiku.</li>
           <li xml:lang="nl">Vastloper verholpen: alarmtijden worden nu correct verwerkt tijdens de overgang tussen zomer- en wintertijd wanneer lokale tijd wordt gebruikt.</li>
           <li xml:lang="pt-BR">Correção de travamento: trata corretamente os horários de alarmes durante a transição entre horário de verão e horário de inverno, quando o horário local é utilizado.</li>
+          <li xml:lang="ru">Исправлено зависание: время напоминаний правильно обрабатывается при переходе на летнее и зимнее время, если используется местное время;</li>
           <li xml:lang="sl">Popravek blokade: ravnaj pravilno s časom alarma med spremembo poletnega/zimskega časa, ko se uporablja lokalni čas.</li>
           <li xml:lang="tr">Takılma düzeltildi: Yerel saat kullanıldığında yaz/kış saati değişimi sırasında alarm zamanları doğru işlenir.</li>
           <li xml:lang="uk">Виправлено зависання: коректна обробка часу спрацювання будильника під час переходу на літній/зимовий час, якщо використано місцевий час.</li>
@@ -555,6 +557,7 @@
           <li xml:lang="lv">Labota signāla nākamā datuma aprēķināšana, izlaižot tikai datuma signālu.</li>
           <li xml:lang="nl">Corrigeer de berekening van de volgende alarmdatum wanneer een alarm dat enkel op een datum is gebaseerd, wordt overgeslagen.</li>
           <li xml:lang="pt-BR">Corrige o cálculo da próxima data do alarme ao pular um alarme definido apenas por data.</li>
+          <li xml:lang="ru">Исправлен расчёт следующей даты при пропуске напоминания, для которого задана только дата;</li>
           <li xml:lang="sl">Popravi izračun naslednjega datuma alarma pri preskoku alarma, ki je vezan zgolj na datum.</li>
           <li xml:lang="tr">Yalnızca tarih içeren bir alarm atlanırken alarmın bir sonraki tarihinin hesaplanması düzeltildi.</li>
           <li xml:lang="uk">Виправлено обчислення наступної дати спрацювання будильника у випадку пропуску будильника, прив'язаного лише до дати.</li>
@@ -569,6 +572,7 @@
           <li xml:lang="lv">Pirmajā signāla ziņojuma logā pēc izlaišanas virsrakstā rādīt laiku pēc izlaišanas.</li>
           <li xml:lang="nl">Toon in het eerste alarmberichtvenster dat verschijnt na het overslaan, de tijd na het overslaan in de koptekst.</li>
           <li xml:lang="pt-BR">Na primeira janela de mensagem de alarme após a omissão, exiba o horário pós-omissão no cabeçalho.</li>
+          <li xml:lang="ru">В заголовке первого окна напоминания после пропуска показывается время, до которого действовал пропуск;</li>
           <li xml:lang="sl">V oknu prvega alarmnega sporočila po preskoku v naslovu prikaži čas po preskoku.</li>
           <li xml:lang="tr">Atlamadan sonraki ilk alarm iletisi penceresinde, atlama sonrası zaman başlıkta gösterilir.</li>
           <li xml:lang="uk">У вікні першого повідомлення нагадування, що з’являється після пропуску, буде показано у заголовку час, який минув після пропуску.</li>
@@ -583,6 +587,7 @@
           <li xml:lang="lv">Novērsta kļūda, kuras dēļ neatskaņoja skaņu, un avārija, lietojot MPV audio.</li>
           <li xml:lang="nl">Los een probleem op waarbij geluid niet wordt afgespeeld, evenals een crash bij het gebruik van MPV-audio.</li>
           <li xml:lang="pt-BR">Corrige a ausência de som e uma falha ao utilizar o áudio do MPV.</li>
+          <li xml:lang="ru">Исправлены отсутствие звука и сбой приложения при воспроизведении через MPV.</li>
           <li xml:lang="sl">Popravi nepredvajanje zvoka in sesutje pri uporabi zvoka MPV.</li>
           <li xml:lang="tr">MPV sesi kullanılırken sesin çalmaması ve bir çökme düzeltildi.</li>
           <li xml:lang="uk">Реалізовано відтворення звуку і усунено аварійне завершення роботи при використанні для відтворення MPV.</li>
